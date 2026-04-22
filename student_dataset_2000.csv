@@ -1,0 +1,2001 @@
+ID,Name,Subject1,Subject2,Final ,Absences,,Attendance,Result,Eligibility,Weak_Student,Top_Score,Average_Marks
+1,Amit Kaur,13,13,10,5,,90,Pass,Eligible,Normal,Normal,12
+2,Fatima Puri,9,14,8,0,,100,Fail,Not Eligible,Weak,Normal,10.33333333
+3,Karan Rao,9,15,14,1,,98,Pass,Eligible,Normal,Normal,12.66666667
+4,Rajveer Tiwari,14,7,8,5,,90,Fail,Not Eligible,Weak,Normal,9.666666667
+5,Myra Tiwari,16,14,12,2,,96,Pass,Eligible,Normal,Normal,14
+6,Aarohi Khanna,20,20,16,6,,88,Pass,Eligible,Normal,Top,18.66666667
+7,Manpreet Kaur,17,16,18,4,,92,Pass,Eligible,Normal,Top,17
+8,Komal Kapoor,8,10,9,21,,58,Fail,Not Eligible,Weak,Normal,9
+9,Sana Rao,14,15,12,2,,96,Pass,Eligible,Normal,Normal,13.66666667
+10,Karan Khan,7,5,4,3,,94,Fail,Not Eligible,Weak,Normal,5.333333333
+11,Siddharth Joshi,10,12,10,5,,90,Pass,Eligible,Normal,Normal,10.66666667
+12,Imran Lal,15,8,10,8,,84,Pass,Eligible,Normal,Normal,11
+13,Zoya Bansal,11,11,10,5,,90,Pass,Eligible,Normal,Normal,10.66666667
+14,Priya Ansari,12,10,11,0,,100,Pass,Eligible,Normal,Normal,11
+15,Tanya Sethi,5,7,7,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+16,Atharv Jain,10,7,4,9,,82,Fail,Not Eligible,Weak,Normal,7
+17,Reyansh Qureshi,16,12,16,2,,96,Pass,Eligible,Normal,Top,14.66666667
+18,Riya Bhatia,16,20,14,5,,90,Pass,Eligible,Normal,Normal,16.66666667
+19,Shaurya Mirza,20,18,16,1,,98,Pass,Eligible,Normal,Top,18
+20,Mohammed Dhillon,4,7,10,7,,86,Pass,Eligible,Normal,Normal,7
+21,Simran Singh,16,18,16,0,,100,Pass,Eligible,Normal,Top,16.66666667
+22,Lakshmi Joshi,10,13,8,4,,92,Fail,Not Eligible,Weak,Normal,10.33333333
+23,Gurpreet Verma,18,15,16,0,,100,Pass,Eligible,Normal,Top,16.33333333
+24,Noor Kohli,11,11,14,8,,84,Pass,Eligible,Normal,Normal,12
+25,Lakshmi Puri,12,16,12,1,,98,Pass,Eligible,Normal,Normal,13.33333333
+26,Yusuf Anand,9,8,12,7,,86,Pass,Eligible,Normal,Normal,9.666666667
+27,Pooja Iyer,13,12,16,11,,78,Pass,Eligible,Normal,Top,13.66666667
+28,Kavya Kaur,5,6,2,2,,96,Fail,Not Eligible,Weak,Normal,4.333333333
+29,Rajveer Sethi,9,8,8,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+30,Vivaan Arora,11,18,14,1,,98,Pass,Eligible,Normal,Normal,14.33333333
+31,Gurpreet Reddy,6,8,6,7,,86,Fail,Not Eligible,Weak,Normal,6.666666667
+32,Zoya Sandhu,8,7,4,5,,90,Fail,Not Eligible,Weak,Normal,6.333333333
+33,Aarohi Brar,1,1,0,2,,96,Fail,Not Eligible,Weak,Normal,0.666666667
+34,Myra Singh,14,15,14,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+35,Atharv Brar,16,10,16,8,,84,Pass,Eligible,Normal,Top,14
+36,Sana Sethi,13,12,16,9,,82,Pass,Eligible,Normal,Top,13.66666667
+37,Krishna Fernandes,13,16,14,9,,82,Pass,Eligible,Normal,Normal,14.33333333
+38,Fatima Mehta,7,11,5,21,,58,Fail,Not Eligible,Weak,Normal,7.666666667
+39,Ananya Dhillon,12,14,16,0,,100,Pass,Eligible,Normal,Top,14
+40,Aadhya Reddy,15,20,14,6,,88,Pass,Eligible,Normal,Normal,16.33333333
+41,Aditya Mehta,10,11,8,0,,100,Fail,Not Eligible,Weak,Normal,9.666666667
+42,Simran Malhotra,12,7,6,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+43,Akash Yadav,4,2,0,4,,92,Fail,Not Eligible,Weak,Normal,2
+44,Sneha Khan,18,20,20,13,,74,Pass,Not Eligible,Normal,Top,19.33333333
+45,Karan Khan R.,8,10,12,1,,98,Pass,Eligible,Normal,Normal,10
+46,Lakshmi Kapoor,12,18,12,0,,100,Pass,Eligible,Normal,Normal,14
+47,Karan Jain,8,10,10,1,,98,Pass,Eligible,Normal,Normal,9.333333333
+48,Kavya Puri,20,20,20,0,,100,Pass,Eligible,Normal,Top,20
+49,Aisha Sethi,8,10,6,11,,78,Fail,Not Eligible,Weak,Normal,8
+50,Tanya Sethi B.,16,17,16,6,,88,Pass,Eligible,Normal,Top,16.33333333
+51,Karan Mirza,9,9,5,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+52,Neha Tiwari,6,5,6,7,,86,Fail,Not Eligible,Weak,Normal,5.666666667
+53,Amit Mishra,16,16,20,0,,100,Pass,Eligible,Normal,Top,17.33333333
+54,Vihaan Sheikh,13,19,12,8,,84,Pass,Eligible,Normal,Normal,14.66666667
+55,Rajveer Sethi B.,9,6,8,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+56,Siddharth Khan,9,13,15,10,,80,Pass,Eligible,Normal,Top,12.33333333
+57,Sneha Thakur,9,9,7,10,,80,Fail,Not Eligible,Weak,Normal,8.333333333
+58,Aarav Nair,4,3,6,8,,84,Fail,Not Eligible,Weak,Normal,4.333333333
+59,Yusuf D'Souza,16,10,15,10,,80,Pass,Eligible,Normal,Top,13.66666667
+60,Sana Chaudhary,6,7,10,2,,96,Pass,Eligible,Normal,Normal,7.666666667
+61,Aisha Rao,13,14,14,9,,82,Pass,Eligible,Normal,Normal,13.66666667
+62,Deepika Tiwari,17,20,20,5,,90,Pass,Eligible,Normal,Top,19
+63,Imran Puri,10,9,10,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+64,Mandeep Brar,11,13,14,4,,92,Pass,Eligible,Normal,Normal,12.66666667
+65,Simran Kaur,6,3,6,0,,100,Fail,Not Eligible,Weak,Normal,5
+66,Rehan Puri,17,14,16,2,,96,Pass,Eligible,Normal,Top,15.66666667
+67,Nikhil Arora,4,7,10,1,,98,Pass,Eligible,Normal,Normal,7
+68,Sneha Bansal,7,7,11,0,,100,Pass,Eligible,Normal,Normal,8.333333333
+69,Sneha Khan K.,9,8,10,3,,94,Pass,Eligible,Normal,Normal,9
+70,Arjun Chopra,2,2,4,7,,86,Fail,Not Eligible,Weak,Normal,2.666666667
+71,Mandeep Ansari,12,9,14,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+72,Fatima D'Souza,14,13,14,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+73,Amit Thakur,11,7,9,1,,98,Fail,Not Eligible,Weak,Normal,9
+74,Rohan Shah,15,14,14,20,,60,Pass,Not Eligible,Normal,Normal,14.33333333
+75,Jasleen Lal,17,14,18,3,,94,Pass,Eligible,Normal,Top,16.33333333
+76,Siddharth Shah,15,9,9,7,,86,Fail,Not Eligible,Weak,Normal,11
+77,Rahul Nair,14,10,16,1,,98,Pass,Eligible,Normal,Top,13.33333333
+78,Sana Kaur,5,3,7,5,,90,Fail,Not Eligible,Weak,Normal,5
+79,Navjot Anand,9,13,13,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+80,Navjot Sidhu,16,20,20,1,,98,Pass,Eligible,Normal,Top,18.66666667
+81,Siddharth Qureshi,10,9,10,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+82,Komal Saxena,17,19,19,1,,98,Pass,Eligible,Normal,Top,18.33333333
+83,Manpreet Malhotra,15,11,12,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+84,Sneha Arora,15,17,18,0,,100,Pass,Eligible,Normal,Top,16.66666667
+85,Imran Sandhu,8,2,7,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+86,Aarohi Chopra,19,18,20,3,,94,Pass,Eligible,Normal,Top,19
+87,Tanya Puri,14,13,14,2,,96,Pass,Eligible,Normal,Normal,13.66666667
+88,Aarav Ahuja,2,5,2,9,,82,Fail,Not Eligible,Weak,Normal,3
+89,Aliya Patel,17,13,12,5,,90,Pass,Eligible,Normal,Normal,14
+90,Atharv Dhillon,9,7,8,2,,96,Fail,Not Eligible,Weak,Normal,8
+91,Karan Dhillon,8,8,10,1,,98,Pass,Eligible,Normal,Normal,8.666666667
+92,Krishna Chaudhary,15,20,14,30,,40,Pass,Not Eligible,Normal,Normal,16.33333333
+93,Aarohi Rao,9,3,2,14,,72,Fail,Not Eligible,Weak,Normal,4.666666667
+94,Rohan Verma,7,4,4,0,,100,Fail,Not Eligible,Weak,Normal,5
+95,Nikhil Kaur,11,9,11,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+96,Mandeep D'Souza,12,7,8,16,,68,Fail,Not Eligible,Weak,Normal,9
+97,Ishaan Bajaj,17,17,19,14,,72,Pass,Not Eligible,Normal,Top,17.66666667
+98,Rohan Kapoor,13,11,9,5,,90,Fail,Not Eligible,Weak,Normal,11
+99,Saanvi Mirza,11,6,10,3,,94,Pass,Eligible,Normal,Normal,9
+100,Nikhil Saini,7,14,12,0,,100,Pass,Eligible,Normal,Normal,11
+101,Sneha Aggarwal,20,20,18,2,,96,Pass,Eligible,Normal,Top,19.33333333
+102,Meera Bhatia,20,18,20,7,,86,Pass,Eligible,Normal,Top,19.33333333
+103,Riya Brar,13,13,10,1,,98,Pass,Eligible,Normal,Normal,12
+104,Kavya Yadav,9,9,11,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+105,Gurpreet Bansal,16,13,16,1,,98,Pass,Eligible,Normal,Top,15
+106,Mandeep Sheikh,13,18,12,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+107,Rohan Malhotra,13,11,15,5,,90,Pass,Eligible,Normal,Top,13
+108,Gurpreet Sidhu,19,12,12,1,,98,Pass,Eligible,Normal,Normal,14.33333333
+109,Priya Sheikh,11,15,17,3,,94,Pass,Eligible,Normal,Top,14.33333333
+110,Neha D'Souza,19,19,20,6,,88,Pass,Eligible,Normal,Top,19.33333333
+111,Diya Chopra,9,12,8,6,,88,Fail,Not Eligible,Weak,Normal,9.666666667
+112,Lakshmi Sheikh,12,13,12,6,,88,Pass,Eligible,Normal,Normal,12.33333333
+113,Diya Thomas,6,5,2,8,,84,Fail,Not Eligible,Weak,Normal,4.333333333
+114,Aadhya Rao,7,6,6,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+115,Manpreet Patel,11,10,8,5,,90,Fail,Not Eligible,Weak,Normal,9.666666667
+116,Lakshmi Aggarwal,17,16,16,3,,94,Pass,Eligible,Normal,Top,16.33333333
+117,Kavya Arora,15,15,12,8,,84,Pass,Eligible,Normal,Normal,14
+118,Priya Aggarwal,10,9,8,0,,100,Fail,Not Eligible,Weak,Normal,9
+119,Baljit Chopra,15,16,14,7,,86,Pass,Eligible,Normal,Normal,15
+120,Ira Sidhu,13,13,15,1,,98,Pass,Eligible,Normal,Top,13.66666667
+121,Jasleen Mehta,9,5,6,1,,98,Fail,Not Eligible,Weak,Normal,6.666666667
+122,Krishna Joshi,5,5,9,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+123,Arjun Sandhu,5,2,2,1,,98,Fail,Not Eligible,Weak,Normal,3
+124,Aadhya Sheikh,16,16,13,5,,90,Pass,Eligible,Normal,Normal,15
+125,Rehan Mishra,15,12,16,0,,100,Pass,Eligible,Normal,Top,14.33333333
+126,Rahul Ansari,4,6,3,0,,100,Fail,Not Eligible,Weak,Normal,4.333333333
+127,Mohammed Chopra,4,8,3,3,,94,Fail,Not Eligible,Weak,Normal,5
+128,Saanvi Sheikh,7,7,11,3,,94,Pass,Eligible,Normal,Normal,8.333333333
+129,Kavya Malhotra,6,5,6,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+130,Rahul Mirza,9,2,6,4,,92,Fail,Not Eligible,Weak,Normal,5.666666667
+131,Lakshmi Fernandes,14,14,12,28,,44,Pass,Not Eligible,Normal,Normal,13.33333333
+132,Neha Qureshi,19,19,16,3,,94,Pass,Eligible,Normal,Top,18
+133,Sneha Arora C.,7,10,12,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+134,Priya Fernandes,5,0,6,0,,100,Fail,Not Eligible,Weak,Normal,3.666666667
+135,Ananya Bansal,20,20,16,5,,90,Pass,Eligible,Normal,Top,18.66666667
+136,Manpreet Dhillon,16,12,13,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+137,Jasleen Fernandes,4,6,5,3,,94,Fail,Not Eligible,Weak,Normal,5
+138,Rehan Saxena,12,15,10,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+139,Amit Anand,13,18,12,4,,92,Pass,Eligible,Normal,Normal,14.33333333
+140,Krishna Rao,8,2,8,14,,72,Fail,Not Eligible,Weak,Normal,6
+141,Sumit Shah,6,5,8,9,,82,Fail,Not Eligible,Weak,Normal,6.333333333
+142,Harpreet Yadav,12,16,12,2,,96,Pass,Eligible,Normal,Normal,13.33333333
+143,Aliya Anand,6,0,3,7,,86,Fail,Not Eligible,Weak,Normal,3
+144,Sana Sandhu,10,15,12,8,,84,Pass,Eligible,Normal,Normal,12.33333333
+145,Aadhya Thomas,12,13,10,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+146,Harpreet Khanna,16,20,20,2,,96,Pass,Eligible,Normal,Top,18.66666667
+147,Rehan Bansal,18,20,18,9,,82,Pass,Eligible,Normal,Top,18.66666667
+148,Sneha Gupta,2,6,6,2,,96,Fail,Not Eligible,Weak,Normal,4.666666667
+149,Nikhil Ansari,13,14,18,16,,68,Pass,Not Eligible,Normal,Top,15
+150,Myra Singh S.,14,14,11,3,,94,Pass,Eligible,Normal,Normal,13
+151,Riya Sharma,13,9,8,3,,94,Fail,Not Eligible,Weak,Normal,10
+152,Ananya Arora,8,9,6,9,,82,Fail,Not Eligible,Weak,Normal,7.666666667
+153,Sana Mirza,13,17,19,0,,100,Pass,Eligible,Normal,Top,16.33333333
+154,Vihaan Yadav,10,8,8,6,,88,Fail,Not Eligible,Weak,Normal,8.666666667
+155,Neha Singh,9,15,10,5,,90,Pass,Eligible,Normal,Normal,11.33333333
+156,Fatima Verma,2,6,0,1,,98,Fail,Not Eligible,Weak,Normal,2.666666667
+157,Anika Brar,16,13,12,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+158,Jasleen Ahuja,17,15,19,12,,76,Pass,Eligible,Normal,Top,17
+159,Reyansh Rao,7,4,8,11,,78,Fail,Not Eligible,Weak,Normal,6.333333333
+160,Akash Puri,10,9,12,14,,72,Pass,Not Eligible,Normal,Normal,10.33333333
+161,Rajveer Chopra,8,12,10,1,,98,Pass,Eligible,Normal,Normal,10
+162,Ira Chaudhary,5,7,8,4,,92,Fail,Not Eligible,Weak,Normal,6.666666667
+163,Baljit Saxena,18,17,18,0,,100,Pass,Eligible,Normal,Top,17.66666667
+164,Yusuf Mirza,14,7,14,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+165,Fatima Saxena,15,13,13,5,,90,Pass,Eligible,Normal,Normal,13.66666667
+166,Jasleen Mishra,11,7,6,11,,78,Fail,Not Eligible,Weak,Normal,8
+167,Sumit Gupta,11,11,9,0,,100,Fail,Not Eligible,Weak,Normal,10.33333333
+168,Aadhya Bansal,18,18,16,1,,98,Pass,Eligible,Normal,Top,17.33333333
+169,Farhan Puri,15,14,12,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+170,Aisha Chaudhary,12,9,12,8,,84,Pass,Eligible,Normal,Normal,11
+171,Riya Kapoor,20,20,20,2,,96,Pass,Eligible,Normal,Top,20
+172,Farhan Gill,17,20,20,0,,100,Pass,Eligible,Normal,Top,19
+173,Anika Mirza,11,12,8,5,,90,Fail,Not Eligible,Weak,Normal,10.33333333
+174,Harpreet Verma,9,12,12,12,,76,Pass,Eligible,Normal,Normal,11
+175,Rahul Ansari A.,10,8,11,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+176,Vivaan Gupta,7,11,6,0,,100,Fail,Not Eligible,Weak,Normal,8
+177,Noor Puri,17,19,20,4,,92,Pass,Eligible,Normal,Top,18.66666667
+178,Meera Shah,15,12,16,4,,92,Pass,Eligible,Normal,Top,14.33333333
+179,Diya Gupta,10,9,10,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+180,Akash Saini,10,10,6,2,,96,Fail,Not Eligible,Weak,Normal,8.666666667
+181,Rohan Kaur,16,18,13,0,,100,Pass,Eligible,Normal,Normal,15.66666667
+182,Myra Yadav,7,8,4,8,,84,Fail,Not Eligible,Weak,Normal,6.333333333
+183,Navjot Reddy,3,6,2,7,,86,Fail,Not Eligible,Weak,Normal,3.666666667
+184,Mandeep Sharma,7,6,4,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+185,Zoya Nair,16,14,16,7,,86,Pass,Eligible,Normal,Top,15.33333333
+186,Siddharth Bajaj,16,13,12,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+187,Atharv D'Souza,7,13,13,7,,86,Pass,Eligible,Normal,Normal,11
+188,Simran Bajaj,9,15,16,1,,98,Pass,Eligible,Normal,Top,13.33333333
+189,Jasleen Gupta,12,14,13,3,,94,Pass,Eligible,Normal,Normal,13
+190,Aarav Mehta,2,4,5,5,,90,Fail,Not Eligible,Weak,Normal,3.666666667
+191,Gurpreet Hussain,10,14,10,0,,100,Pass,Eligible,Normal,Normal,11.33333333
+192,Diya Thakur,13,15,15,2,,96,Pass,Eligible,Normal,Top,14.33333333
+193,Mandeep Bhatia,10,7,6,9,,82,Fail,Not Eligible,Weak,Normal,7.666666667
+194,Sumit Lal,17,15,18,3,,94,Pass,Eligible,Normal,Top,16.66666667
+195,Rahul Sandhu,9,6,8,2,,96,Fail,Not Eligible,Weak,Normal,7.666666667
+196,Nikhil Mishra,14,13,16,0,,100,Pass,Eligible,Normal,Top,14.33333333
+197,Imran Malhotra,15,14,12,4,,92,Pass,Eligible,Normal,Normal,13.66666667
+198,Rajveer Sethi P.,12,10,13,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+199,Nikhil Fernandes,0,3,2,2,,96,Fail,Not Eligible,Weak,Normal,1.666666667
+200,Baljit Jain,14,14,17,1,,98,Pass,Eligible,Normal,Top,15
+201,Ishaan Khanna,17,14,14,8,,84,Pass,Eligible,Normal,Normal,15
+202,Sana Sethi S.,11,12,8,4,,92,Fail,Not Eligible,Weak,Normal,10.33333333
+203,Nikhil Sheikh,13,11,13,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+204,Kabir Shah,15,16,12,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+205,Amit Verma,16,18,20,2,,96,Pass,Eligible,Normal,Top,18
+206,Anika Chopra,16,15,12,10,,80,Pass,Eligible,Normal,Normal,14.33333333
+207,Reyansh Joshi,9,12,14,5,,90,Pass,Eligible,Normal,Normal,11.66666667
+208,Gurpreet Anand,10,12,11,1,,98,Pass,Eligible,Normal,Normal,11
+209,Simran Kaur C.,10,11,14,5,,90,Pass,Eligible,Normal,Normal,11.66666667
+210,Vivaan Rao,13,9,7,1,,98,Fail,Not Eligible,Weak,Normal,9.666666667
+211,Karan Lal,13,11,8,3,,94,Fail,Not Eligible,Weak,Normal,10.66666667
+212,Neha Nair,12,16,18,6,,88,Pass,Eligible,Normal,Top,15.33333333
+213,Simran Sethi,12,17,10,2,,96,Pass,Eligible,Normal,Normal,13
+214,Riya Kapoor S.,4,7,8,6,,88,Fail,Not Eligible,Weak,Normal,6.333333333
+215,Sneha Saxena,11,10,14,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+216,Aliya Saini,9,14,8,1,,98,Fail,Not Eligible,Weak,Normal,10.33333333
+217,Rajveer Gill,6,8,6,2,,96,Fail,Not Eligible,Weak,Normal,6.666666667
+218,Mohammed Kapoor,12,8,14,3,,94,Pass,Eligible,Normal,Normal,11.33333333
+219,Fatima Lal,11,6,8,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+220,Ananya Iyer,15,15,12,0,,100,Pass,Eligible,Normal,Normal,14
+221,Deepika Qureshi,7,7,8,9,,82,Fail,Not Eligible,Weak,Normal,7.333333333
+222,Amit Bansal,10,15,10,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+223,Amit Chopra,12,17,12,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+224,Kavya Gupta,3,7,5,0,,100,Fail,Not Eligible,Weak,Normal,5
+225,Yusuf Malhotra,8,12,6,2,,96,Fail,Not Eligible,Weak,Normal,8.666666667
+226,Zoya Kohli,10,7,10,4,,92,Pass,Eligible,Normal,Normal,9
+227,Simran Shah,19,17,15,3,,94,Pass,Eligible,Normal,Top,17
+228,Kabir Gupta,8,13,14,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+229,Jasleen Joshi,5,7,7,5,,90,Fail,Not Eligible,Weak,Normal,6.333333333
+230,Aditya Qureshi,20,20,17,2,,96,Pass,Eligible,Normal,Top,19
+231,Navjot Mirza,12,7,10,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+232,Nikhil Shah,13,14,16,0,,100,Pass,Eligible,Normal,Top,14.33333333
+233,Komal Malhotra,13,11,10,5,,90,Pass,Eligible,Normal,Normal,11.33333333
+234,Imran D'Souza,17,19,15,5,,90,Pass,Eligible,Normal,Top,17
+235,Neha Jain,7,8,8,14,,72,Fail,Not Eligible,Weak,Normal,7.666666667
+236,Gurpreet Iyer,13,13,11,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+237,Sana Singh,8,10,5,5,,90,Fail,Not Eligible,Weak,Normal,7.666666667
+238,Noor Lal,12,9,12,0,,100,Pass,Eligible,Normal,Normal,11
+239,Kabir Sheikh,11,16,10,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+240,Akash Thomas,2,7,4,6,,88,Fail,Not Eligible,Weak,Normal,4.333333333
+241,Farhan Sidhu,15,15,14,2,,96,Pass,Eligible,Normal,Normal,14.66666667
+242,Baljit Sidhu,15,15,17,3,,94,Pass,Eligible,Normal,Top,15.66666667
+243,Sneha Joshi,13,15,10,5,,90,Pass,Eligible,Normal,Normal,12.66666667
+244,Yusuf Saini,6,2,8,9,,82,Fail,Not Eligible,Weak,Normal,5.333333333
+245,Aadhya Malhotra,13,10,14,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+246,Aliya Rao,11,11,12,13,,74,Pass,Not Eligible,Normal,Normal,11.33333333
+247,Sneha Mehta,8,5,8,1,,98,Fail,Not Eligible,Weak,Normal,7
+248,Pari Singh,17,15,14,0,,100,Pass,Eligible,Normal,Normal,15.33333333
+249,Aadhya Chaudhary,13,14,16,4,,92,Pass,Eligible,Normal,Top,14.33333333
+250,Fatima Malhotra,6,9,6,9,,82,Fail,Not Eligible,Weak,Normal,7
+251,Navjot Thomas,11,8,8,1,,98,Fail,Not Eligible,Weak,Normal,9
+252,Aditya Yadav,9,12,8,0,,100,Fail,Not Eligible,Weak,Normal,9.666666667
+253,Fatima Aggarwal,12,10,9,1,,98,Fail,Not Eligible,Weak,Normal,10.33333333
+254,Arjun Thakur,10,10,12,1,,98,Pass,Eligible,Normal,Normal,10.66666667
+255,Nikhil Malhotra,9,12,14,7,,86,Pass,Eligible,Normal,Normal,11.66666667
+256,Simran Sethi A.,11,14,8,5,,90,Fail,Not Eligible,Weak,Normal,11
+257,Anika Mishra,8,12,9,6,,88,Fail,Not Eligible,Weak,Normal,9.666666667
+258,Amit Singh,11,9,8,0,,100,Fail,Not Eligible,Weak,Normal,9.333333333
+259,Manpreet Arora,16,16,19,4,,92,Pass,Eligible,Normal,Top,17
+260,Zoya Patel,6,12,5,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+261,Vivaan Iyer,13,18,18,22,,56,Pass,Not Eligible,Normal,Top,16.33333333
+262,Manpreet Chaudhary,8,5,6,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+263,Yusuf Lal,16,14,16,2,,96,Pass,Eligible,Normal,Top,15.33333333
+264,Priya D'Souza,13,15,15,18,,64,Pass,Not Eligible,Normal,Top,14.33333333
+265,Gurpreet Sheikh,3,2,0,6,,88,Fail,Not Eligible,Weak,Normal,1.666666667
+266,Krishna Brar,13,10,16,1,,98,Pass,Eligible,Normal,Top,13
+267,Ishaan Malhotra,10,12,9,5,,90,Fail,Not Eligible,Weak,Normal,10.33333333
+268,Aarohi Sidhu,12,16,16,1,,98,Pass,Eligible,Normal,Top,14.66666667
+269,Farhan Mehta,16,20,16,15,,70,Pass,Not Eligible,Normal,Top,17.33333333
+270,Reyansh Anand,16,17,12,0,,100,Pass,Eligible,Normal,Normal,15
+271,Siddharth Lal,10,5,6,5,,90,Fail,Not Eligible,Weak,Normal,7
+272,Anika Saini,8,5,4,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+273,Priya Bansal,7,6,4,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+274,Ira Sethi,6,9,8,6,,88,Fail,Not Eligible,Weak,Normal,7.666666667
+275,Karan Thakur,9,8,6,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+276,Vihaan Sidhu,18,20,16,8,,84,Pass,Eligible,Normal,Top,18
+277,Sana Bansal,9,12,10,11,,78,Pass,Eligible,Normal,Normal,10.33333333
+278,Sana Joshi,8,4,7,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+279,Shaurya Iyer,12,8,11,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+280,Anika Dhillon,12,13,10,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+281,Krishna Kapoor,7,8,12,2,,96,Pass,Eligible,Normal,Normal,9
+282,Sneha Kohli,17,18,18,5,,90,Pass,Eligible,Normal,Top,17.66666667
+283,Kavya Dhillon,13,14,12,7,,86,Pass,Eligible,Normal,Normal,13
+284,Atharv Brar P.,11,4,4,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+285,Saanvi Joshi,15,18,20,11,,78,Pass,Eligible,Normal,Top,17.66666667
+286,Sana Malhotra,19,19,20,1,,98,Pass,Eligible,Normal,Top,19.33333333
+287,Amit Chopra P.,5,5,3,5,,90,Fail,Not Eligible,Weak,Normal,4.333333333
+288,Meera Anand,9,6,4,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+289,Sumit Lal P.,12,13,8,3,,94,Fail,Not Eligible,Weak,Normal,11
+290,Amit Puri,13,14,16,1,,98,Pass,Eligible,Normal,Top,14.33333333
+291,Zoya Mirza,10,4,5,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+292,Harpreet Dhillon,12,15,12,1,,98,Pass,Eligible,Normal,Normal,13
+293,Komal Bansal,11,9,11,3,,94,Pass,Eligible,Normal,Normal,10.33333333
+294,Ishaan Bansal,1,6,0,1,,98,Fail,Not Eligible,Weak,Normal,2.333333333
+295,Siddharth Shah A.,20,20,19,16,,68,Pass,Not Eligible,Normal,Top,19.66666667
+296,Fatima Joshi,18,16,18,1,,98,Pass,Eligible,Normal,Top,17.33333333
+297,Mohammed Aggarwal,15,19,13,0,,100,Pass,Eligible,Normal,Normal,15.66666667
+298,Priya Jain,11,10,10,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+299,Aditya Mehta C.,5,6,6,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+300,Sana Singh K.,10,12,12,7,,86,Pass,Eligible,Normal,Normal,11.33333333
+301,Anika Gupta,5,8,10,1,,98,Pass,Eligible,Normal,Normal,7.666666667
+302,Ira Jain,15,19,17,8,,84,Pass,Eligible,Normal,Top,17
+303,Jasleen Mirza,7,12,10,7,,86,Pass,Eligible,Normal,Normal,9.666666667
+304,Myra Sethi,9,8,8,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+305,Priya Jain A.,13,17,19,3,,94,Pass,Eligible,Normal,Top,16.33333333
+306,Mandeep Jain,10,13,12,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+307,Jasleen D'Souza,16,19,20,3,,94,Pass,Eligible,Normal,Top,18.33333333
+308,Baljit Chopra K.,10,3,8,2,,96,Fail,Not Eligible,Weak,Normal,7
+309,Shaurya Sandhu,7,1,7,1,,98,Fail,Not Eligible,Weak,Normal,5
+310,Baljit Rao,10,4,10,0,,100,Pass,Eligible,Normal,Normal,8
+311,Amit Thomas,4,5,0,4,,92,Fail,Not Eligible,Weak,Normal,3
+312,Pooja Kaur,4,2,6,1,,98,Fail,Not Eligible,Weak,Normal,4
+313,Reyansh Sandhu,13,13,9,6,,88,Fail,Not Eligible,Weak,Normal,11.66666667
+314,Jaspreet Reddy,8,8,11,3,,94,Pass,Eligible,Normal,Normal,9
+315,Pari Nair,7,7,7,4,,92,Fail,Not Eligible,Weak,Normal,7
+316,Rohan Yadav,12,17,14,1,,98,Pass,Eligible,Normal,Normal,14.33333333
+317,Saanvi Lal,13,14,14,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+318,Navjot Thomas C.,13,11,16,2,,96,Pass,Eligible,Normal,Top,13.33333333
+319,Priya Khanna,18,15,16,15,,70,Pass,Not Eligible,Normal,Top,16.33333333
+320,Krishna Khanna,9,9,12,1,,98,Pass,Eligible,Normal,Normal,10
+321,Aisha Puri,10,9,6,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+322,Rajveer Yadav,15,13,18,1,,98,Pass,Eligible,Normal,Top,15.33333333
+323,Rahul Mehta,15,12,12,0,,100,Pass,Eligible,Normal,Normal,13
+324,Navjot Joshi,14,17,18,5,,90,Pass,Eligible,Normal,Top,16.33333333
+325,Lakshmi Saxena,12,6,8,3,,94,Fail,Not Eligible,Weak,Normal,8.666666667
+326,Meera Gupta,15,19,15,13,,74,Pass,Not Eligible,Normal,Top,16.33333333
+327,Vivaan Gill,14,12,9,0,,100,Fail,Not Eligible,Weak,Normal,11.66666667
+328,Baljit Anand,6,10,8,3,,94,Fail,Not Eligible,Weak,Normal,8
+329,Sumit Puri,1,7,7,1,,98,Fail,Not Eligible,Weak,Normal,5
+330,Zoya Kaur,9,8,12,5,,90,Pass,Eligible,Normal,Normal,9.666666667
+331,Komal Nair,14,14,12,4,,92,Pass,Eligible,Normal,Normal,13.33333333
+332,Amit Gill,15,14,18,1,,98,Pass,Eligible,Normal,Top,15.66666667
+333,Priya Khan,20,20,19,0,,100,Pass,Eligible,Normal,Top,19.66666667
+334,Ira Yadav,18,18,19,1,,98,Pass,Eligible,Normal,Top,18.33333333
+335,Meera Kohli,20,17,14,5,,90,Pass,Eligible,Normal,Normal,17
+336,Riya Chopra,10,14,16,12,,76,Pass,Eligible,Normal,Top,13.33333333
+337,Noor Hussain,14,12,14,4,,92,Pass,Eligible,Normal,Normal,13.33333333
+338,Rahul Patel,5,3,7,6,,88,Fail,Not Eligible,Weak,Normal,5
+339,Mandeep Saini,7,11,8,7,,86,Fail,Not Eligible,Weak,Normal,8.666666667
+340,Akash Fernandes,15,11,17,2,,96,Pass,Eligible,Normal,Top,14.33333333
+341,Komal Saini,13,20,20,1,,98,Pass,Eligible,Normal,Top,17.66666667
+342,Manpreet Shah,12,15,18,2,,96,Pass,Eligible,Normal,Top,15
+343,Akash Reddy,11,13,8,3,,94,Fail,Not Eligible,Weak,Normal,10.66666667
+344,Simran Sandhu,7,3,9,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+345,Zoya Chopra,14,7,10,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+346,Vivaan Brar,6,4,9,25,,50,Fail,Not Eligible,Weak,Normal,6.333333333
+347,Rehan Kapoor,15,18,14,7,,86,Pass,Eligible,Normal,Normal,15.66666667
+348,Deepika Ansari,13,13,14,24,,52,Pass,Not Eligible,Normal,Normal,13.33333333
+349,Ira Sidhu S.,12,19,14,5,,90,Pass,Eligible,Normal,Normal,15
+350,Aarohi Kaur,7,13,12,3,,94,Pass,Eligible,Normal,Normal,10.66666667
+351,Meera Rao,14,18,20,2,,96,Pass,Eligible,Normal,Top,17.33333333
+352,Ira Rao,3,8,6,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+353,Rohan Thomas,14,14,10,1,,98,Pass,Eligible,Normal,Normal,12.66666667
+354,Vihaan Singh,11,6,12,4,,92,Pass,Eligible,Normal,Normal,9.666666667
+355,Komal Mehta,12,11,16,1,,98,Pass,Eligible,Normal,Top,13
+356,Yusuf Lal A.,11,17,14,1,,98,Pass,Eligible,Normal,Normal,14
+357,Aliya Thomas,10,8,8,1,,98,Fail,Not Eligible,Weak,Normal,8.666666667
+358,Reyansh Khan,10,8,11,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+359,Aditya Sethi,18,20,20,3,,94,Pass,Eligible,Normal,Top,19.33333333
+360,Aarohi Ansari,11,11,15,1,,98,Pass,Eligible,Normal,Top,12.33333333
+361,Sneha Sandhu,17,18,20,1,,98,Pass,Eligible,Normal,Top,18.33333333
+362,Rahul Chopra,18,13,18,12,,76,Pass,Eligible,Normal,Top,16.33333333
+363,Navjot Sandhu,15,19,16,1,,98,Pass,Eligible,Normal,Top,16.66666667
+364,Myra Ansari,7,13,11,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+365,Meera Iyer,16,11,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+366,Lakshmi Bajaj,15,17,15,3,,94,Pass,Eligible,Normal,Top,15.66666667
+367,Yusuf Arora,6,7,4,6,,88,Fail,Not Eligible,Weak,Normal,5.666666667
+368,Lakshmi Chaudhary,18,19,20,12,,76,Pass,Eligible,Normal,Top,19
+369,Navjot Bansal,13,13,13,1,,98,Pass,Eligible,Normal,Normal,13
+370,Simran Aggarwal,7,4,8,7,,86,Fail,Not Eligible,Weak,Normal,6.333333333
+371,Pari Reddy,10,8,7,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+372,Navjot Bajaj,16,17,16,0,,100,Pass,Eligible,Normal,Top,16.33333333
+373,Myra Rao,6,10,9,1,,98,Fail,Not Eligible,Weak,Normal,8.333333333
+374,Aisha Aggarwal,19,20,20,0,,100,Pass,Eligible,Normal,Top,19.66666667
+375,Farhan Khanna,15,13,18,23,,54,Pass,Not Eligible,Normal,Top,15.33333333
+376,Aditya Bhatia,14,14,10,7,,86,Pass,Eligible,Normal,Normal,12.66666667
+377,Sneha Patel,15,11,9,1,,98,Fail,Not Eligible,Weak,Normal,11.66666667
+378,Riya Saini,6,12,12,0,,100,Pass,Eligible,Normal,Normal,10
+379,Manpreet Sethi,13,11,16,18,,64,Pass,Not Eligible,Normal,Top,13.33333333
+380,Aarav Jain,15,14,12,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+381,Ishaan Bhatia,14,13,14,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+382,Priya Malhotra,13,16,18,4,,92,Pass,Eligible,Normal,Top,15.66666667
+383,Pooja Rao,6,5,2,2,,96,Fail,Not Eligible,Weak,Normal,4.333333333
+384,Ira Sethi K.,16,15,14,0,,100,Pass,Eligible,Normal,Normal,15
+385,Sana Brar,12,6,13,12,,76,Pass,Eligible,Normal,Normal,10.33333333
+386,Rahul Reddy,12,12,12,0,,100,Pass,Eligible,Normal,Normal,12
+387,Vihaan Mirza,20,16,16,13,,74,Pass,Not Eligible,Normal,Top,17.33333333
+388,Pari Verma,5,5,7,13,,74,Fail,Not Eligible,Weak,Normal,5.666666667
+389,Saanvi Joshi P.,12,16,15,2,,96,Pass,Eligible,Normal,Top,14.33333333
+390,Tanya Patel,20,16,20,6,,88,Pass,Eligible,Normal,Top,18.66666667
+391,Aarohi Mehta,11,15,15,17,,66,Pass,Not Eligible,Normal,Top,13.66666667
+392,Pari Verma R.,12,16,17,1,,98,Pass,Eligible,Normal,Top,15
+393,Navjot Ahuja,8,8,5,7,,86,Fail,Not Eligible,Weak,Normal,7
+394,Aadhya Yadav,16,11,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+395,Ira Hussain,12,13,14,0,,100,Pass,Eligible,Normal,Normal,13
+396,Arjun Chopra K.,8,9,6,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+397,Kabir Brar,6,3,0,0,,100,Fail,Not Eligible,Weak,Normal,3
+398,Navjot Malhotra,14,14,16,0,,100,Pass,Eligible,Normal,Top,14.66666667
+399,Sneha Ahuja,14,12,17,0,,100,Pass,Eligible,Normal,Top,14.33333333
+400,Ira Joshi,3,5,4,1,,98,Fail,Not Eligible,Weak,Normal,4
+401,Reyansh Kapoor,12,16,11,2,,96,Pass,Eligible,Normal,Normal,13
+402,Siddharth Thomas,16,17,16,3,,94,Pass,Eligible,Normal,Top,16.33333333
+403,Atharv Chopra,19,18,20,2,,96,Pass,Eligible,Normal,Top,19
+404,Neha Ansari,13,10,12,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+405,Pooja Iyer K.,6,7,10,17,,66,Pass,Not Eligible,Normal,Normal,7.666666667
+406,Farhan Yadav,19,20,20,8,,84,Pass,Eligible,Normal,Top,19.66666667
+407,Priya Saini,17,20,16,5,,90,Pass,Eligible,Normal,Top,17.66666667
+408,Navjot Verma,17,18,16,2,,96,Pass,Eligible,Normal,Top,17
+409,Aadhya Sheikh A.,15,18,14,5,,90,Pass,Eligible,Normal,Normal,15.66666667
+410,Siddharth Mishra,7,3,7,7,,86,Fail,Not Eligible,Weak,Normal,5.666666667
+411,Vihaan Sidhu P.,8,9,12,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+412,Anika Sheikh,15,16,12,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+413,Siddharth Khan R.,5,10,8,16,,68,Fail,Not Eligible,Weak,Normal,7.666666667
+414,Neha Singh A.,13,16,14,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+415,Jaspreet Sethi,7,8,10,3,,94,Pass,Eligible,Normal,Normal,8.333333333
+416,Akash Bajaj,11,13,10,2,,96,Pass,Eligible,Normal,Normal,11.33333333
+417,Aarav Chaudhary,12,12,10,2,,96,Pass,Eligible,Normal,Normal,11.33333333
+418,Myra Dhillon,17,13,19,3,,94,Pass,Eligible,Normal,Top,16.33333333
+419,Harpreet Singh,4,2,3,0,,100,Fail,Not Eligible,Weak,Normal,3
+420,Komal Kaur,11,15,10,5,,90,Pass,Eligible,Normal,Normal,12
+421,Mohammed D'Souza,10,13,16,2,,96,Pass,Eligible,Normal,Top,13
+422,Riya Rao,17,16,14,1,,98,Pass,Eligible,Normal,Normal,15.66666667
+423,Nikhil Brar,4,9,8,2,,96,Fail,Not Eligible,Weak,Normal,7
+424,Komal Reddy,14,16,12,4,,92,Pass,Eligible,Normal,Normal,14
+425,Zoya Puri,13,10,12,5,,90,Pass,Eligible,Normal,Normal,11.66666667
+426,Gurpreet Bhatia,17,16,18,4,,92,Pass,Eligible,Normal,Top,17
+427,Rajveer Kaur,8,5,6,12,,76,Fail,Not Eligible,Weak,Normal,6.333333333
+428,Rajveer Malhotra,20,16,19,0,,100,Pass,Eligible,Normal,Top,18.33333333
+429,Saanvi Kaur,15,16,18,4,,92,Pass,Eligible,Normal,Top,16.33333333
+430,Baljit Ahuja,17,15,19,5,,90,Pass,Eligible,Normal,Top,17
+431,Pooja Ansari,12,17,14,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+432,Pari Sidhu,11,6,10,15,,70,Pass,Not Eligible,Normal,Normal,9
+433,Gurpreet Patel,14,17,18,2,,96,Pass,Eligible,Normal,Top,16.33333333
+434,Gurpreet Sandhu,17,18,20,0,,100,Pass,Eligible,Normal,Top,18.33333333
+435,Baljit Verma,9,12,10,3,,94,Pass,Eligible,Normal,Normal,10.33333333
+436,Mohammed Lal,9,12,14,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+437,Baljit Kaur,10,15,8,7,,86,Fail,Not Eligible,Weak,Normal,11
+438,Kavya Puri B.,17,14,14,1,,98,Pass,Eligible,Normal,Normal,15
+439,Vivaan Sidhu,8,14,8,7,,86,Fail,Not Eligible,Weak,Normal,10
+440,Siddharth Reddy,20,20,20,0,,100,Pass,Eligible,Normal,Top,20
+441,Atharv Reddy,15,15,19,1,,98,Pass,Eligible,Normal,Top,16.33333333
+442,Manpreet Joshi,3,4,4,4,,92,Fail,Not Eligible,Weak,Normal,3.666666667
+443,Sana Jain,15,16,18,12,,76,Pass,Eligible,Normal,Top,16.33333333
+444,Diya Ansari,9,9,8,0,,100,Fail,Not Eligible,Weak,Normal,8.666666667
+445,Pari Yadav,12,10,11,4,,92,Pass,Eligible,Normal,Normal,11
+446,Ira Sidhu A.,7,2,6,3,,94,Fail,Not Eligible,Weak,Normal,5
+447,Diya Sheikh,15,16,12,10,,80,Pass,Eligible,Normal,Normal,14.33333333
+448,Sana Thomas,7,13,11,9,,82,Pass,Eligible,Normal,Normal,10.33333333
+449,Farhan Puri K.,10,15,12,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+450,Aadhya Arora,17,14,18,7,,86,Pass,Eligible,Normal,Top,16.33333333
+451,Fatima Mirza,14,15,10,0,,100,Pass,Eligible,Normal,Normal,13
+452,Sana Joshi K.,10,6,10,1,,98,Pass,Eligible,Normal,Normal,8.666666667
+453,Pooja Patel,17,14,12,5,,90,Pass,Eligible,Normal,Normal,14.33333333
+454,Ananya Malhotra,8,7,4,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+455,Saanvi Thomas,13,8,8,0,,100,Fail,Not Eligible,Weak,Normal,9.666666667
+456,Harpreet Kapoor,7,8,12,5,,90,Pass,Eligible,Normal,Normal,9
+457,Arjun Sharma,12,11,10,3,,94,Pass,Eligible,Normal,Normal,11
+458,Rahul Ahuja,1,1,0,1,,98,Fail,Not Eligible,Weak,Normal,0.666666667
+459,Noor Chopra,19,14,14,0,,100,Pass,Eligible,Normal,Normal,15.66666667
+460,Baljit Sharma,18,15,20,2,,96,Pass,Eligible,Normal,Top,17.66666667
+461,Karan Qureshi,12,14,12,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+462,Ishaan Patel,5,0,4,2,,96,Fail,Not Eligible,Weak,Normal,3
+463,Neha Bansal,14,9,10,4,,92,Pass,Eligible,Normal,Normal,11
+464,Mandeep Thomas,9,8,4,9,,82,Fail,Not Eligible,Weak,Normal,7
+465,Nikhil Chopra,11,15,13,5,,90,Pass,Eligible,Normal,Normal,13
+466,Farhan Yadav K.,17,14,14,3,,94,Pass,Eligible,Normal,Normal,15
+467,Mandeep Kapoor,0,1,0,2,,96,Fail,Not Eligible,Weak,Normal,0.333333333
+468,Imran Kohli,9,10,14,5,,90,Pass,Eligible,Normal,Normal,11
+469,Lakshmi Chaudhary S.,14,17,14,0,,100,Pass,Eligible,Normal,Normal,15
+470,Aditya Gill,15,14,18,7,,86,Pass,Eligible,Normal,Top,15.66666667
+471,Neha Sheikh,8,5,6,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+472,Krishna Jain,13,13,17,1,,98,Pass,Eligible,Normal,Top,14.33333333
+473,Rajveer Qureshi,14,9,12,5,,90,Pass,Eligible,Normal,Normal,11.66666667
+474,Meera Yadav,2,4,0,12,,76,Fail,Not Eligible,Weak,Normal,2
+475,Shaurya Dhillon,12,8,7,0,,100,Fail,Not Eligible,Weak,Normal,9
+476,Atharv Sheikh,8,9,12,15,,70,Pass,Not Eligible,Normal,Normal,9.666666667
+477,Jaspreet Bhatia,11,14,10,6,,88,Pass,Eligible,Normal,Normal,11.66666667
+478,Yusuf Tiwari,7,2,0,2,,96,Fail,Not Eligible,Weak,Normal,3
+479,Neha Tiwari P.,19,15,20,3,,94,Pass,Eligible,Normal,Top,18
+480,Anika Mehta,14,12,14,0,,100,Pass,Eligible,Normal,Normal,13.33333333
+481,Deepika Singh,13,15,18,0,,100,Pass,Eligible,Normal,Top,15.33333333
+482,Sana Sharma,6,4,8,2,,96,Fail,Not Eligible,Weak,Normal,6
+483,Aliya Shah,13,20,18,1,,98,Pass,Eligible,Normal,Top,17
+484,Siddharth Sandhu,20,20,20,8,,84,Pass,Eligible,Normal,Top,20
+485,Baljit Saini,13,14,12,8,,84,Pass,Eligible,Normal,Normal,13
+486,Vivaan Gill A.,16,16,16,1,,98,Pass,Eligible,Normal,Top,16
+487,Navjot Dhillon,15,14,14,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+488,Rajveer Aggarwal,15,11,17,7,,86,Pass,Eligible,Normal,Top,14.33333333
+489,Rehan Sandhu,19,13,17,0,,100,Pass,Eligible,Normal,Top,16.33333333
+490,Nikhil Ahuja,15,12,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+491,Siddharth Sandhu K.,18,20,16,0,,100,Pass,Eligible,Normal,Top,18
+492,Rahul Bhatia,9,10,12,18,,64,Pass,Not Eligible,Normal,Normal,10.33333333
+493,Krishna Bajaj,16,15,12,4,,92,Pass,Eligible,Normal,Normal,14.33333333
+494,Aditya Brar,15,11,12,1,,98,Pass,Eligible,Normal,Normal,12.66666667
+495,Sana Bansal S.,4,6,8,1,,98,Fail,Not Eligible,Weak,Normal,6
+496,Vihaan Iyer,14,13,12,0,,100,Pass,Eligible,Normal,Normal,13
+497,Kavya Dhillon C.,10,6,11,1,,98,Pass,Eligible,Normal,Normal,9
+498,Ananya Kaur,11,12,12,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+499,Pooja Anand,18,17,14,6,,88,Pass,Eligible,Normal,Normal,16.33333333
+500,Aarohi Gill,15,10,12,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+501,Kabir Verma,20,20,19,0,,100,Pass,Eligible,Normal,Top,19.66666667
+502,Ishaan Patel A.,6,5,4,0,,100,Fail,Not Eligible,Weak,Normal,5
+503,Aisha Gill,9,4,6,12,,76,Fail,Not Eligible,Weak,Normal,6.333333333
+504,Vihaan Verma,13,15,17,8,,84,Pass,Eligible,Normal,Top,15
+505,Krishna Arora,16,17,18,8,,84,Pass,Eligible,Normal,Top,17
+506,Priya Aggarwal A.,18,20,17,2,,96,Pass,Eligible,Normal,Top,18.33333333
+507,Aliya Nair,9,7,7,5,,90,Fail,Not Eligible,Weak,Normal,7.666666667
+508,Gurpreet Sandhu P.,16,12,11,1,,98,Pass,Eligible,Normal,Normal,13
+509,Atharv Sandhu,15,13,18,7,,86,Pass,Eligible,Normal,Top,15.33333333
+510,Ira Hussain C.,20,20,20,2,,96,Pass,Eligible,Normal,Top,20
+511,Baljit Jain C.,8,8,4,11,,78,Fail,Not Eligible,Weak,Normal,6.666666667
+512,Deepika Tiwari A.,16,16,20,2,,96,Pass,Eligible,Normal,Top,17.33333333
+513,Rajveer Rao,15,12,14,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+514,Farhan D'Souza,8,10,11,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+515,Imran Nair,17,15,12,6,,88,Pass,Eligible,Normal,Normal,14.66666667
+516,Aarohi Kohli,18,15,16,9,,82,Pass,Eligible,Normal,Top,16.33333333
+517,Zoya Aggarwal,6,6,2,1,,98,Fail,Not Eligible,Weak,Normal,4.666666667
+518,Rahul Verma,12,14,9,2,,96,Fail,Not Eligible,Weak,Normal,11.66666667
+519,Jasleen Iyer,11,14,8,0,,100,Fail,Not Eligible,Weak,Normal,11
+520,Rajveer Hussain,6,5,10,9,,82,Pass,Eligible,Normal,Normal,7
+521,Vihaan Saini,11,7,10,1,,98,Pass,Eligible,Normal,Normal,9.333333333
+522,Atharv Joshi,8,8,11,5,,90,Pass,Eligible,Normal,Normal,9
+523,Kabir Hussain,19,19,18,5,,90,Pass,Eligible,Normal,Top,18.66666667
+524,Aisha Nair,10,10,10,0,,100,Pass,Eligible,Normal,Normal,10
+525,Meera Sharma,20,16,16,4,,92,Pass,Eligible,Normal,Top,17.33333333
+526,Aliya Thakur,6,5,8,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+527,Tanya Kapoor,10,9,10,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+528,Ananya Reddy,18,17,18,1,,98,Pass,Eligible,Normal,Top,17.66666667
+529,Ishaan Thomas,18,18,16,10,,80,Pass,Eligible,Normal,Top,17.33333333
+530,Gurpreet Ahuja,11,16,16,0,,100,Pass,Eligible,Normal,Top,14.33333333
+531,Harpreet Kohli,6,11,6,8,,84,Fail,Not Eligible,Weak,Normal,7.666666667
+532,Vivaan Saxena,3,7,5,15,,70,Fail,Not Eligible,Weak,Normal,5
+533,Vihaan Arora,15,10,16,14,,72,Pass,Not Eligible,Normal,Top,13.66666667
+534,Krishna Arora P.,16,18,13,2,,96,Pass,Eligible,Normal,Normal,15.66666667
+535,Sumit Joshi,5,5,6,1,,98,Fail,Not Eligible,Weak,Normal,5.333333333
+536,Rohan Sandhu,11,13,16,1,,98,Pass,Eligible,Normal,Top,13.33333333
+537,Aadhya Chopra,13,16,18,0,,100,Pass,Eligible,Normal,Top,15.66666667
+538,Anika Sharma,13,10,12,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+539,Amit Anand K.,10,12,8,3,,94,Fail,Not Eligible,Weak,Normal,10
+540,Shaurya Chopra,15,14,18,3,,94,Pass,Eligible,Normal,Top,15.66666667
+541,Nikhil Mishra A.,8,11,10,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+542,Vivaan Mishra,8,11,10,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+543,Diya Kohli,20,15,14,5,,90,Pass,Eligible,Normal,Normal,16.33333333
+544,Zoya Puri K.,17,13,19,0,,100,Pass,Eligible,Normal,Top,16.33333333
+545,Ira Bhatia,10,10,9,3,,94,Fail,Not Eligible,Weak,Normal,9.666666667
+546,Krishna Gill,17,10,18,4,,92,Pass,Eligible,Normal,Top,15
+547,Jaspreet Kohli,6,12,7,14,,72,Fail,Not Eligible,Weak,Normal,8.333333333
+548,Mohammed Reddy,9,5,5,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+549,Krishna Mirza,2,0,1,1,,98,Fail,Not Eligible,Weak,Normal,1
+550,Meera Kapoor,14,19,20,2,,96,Pass,Eligible,Normal,Top,17.66666667
+551,Pari Tiwari,0,6,5,0,,100,Fail,Not Eligible,Weak,Normal,3.666666667
+552,Reyansh Shah,11,7,6,4,,92,Fail,Not Eligible,Weak,Normal,8
+553,Ishaan Saxena,17,17,19,5,,90,Pass,Eligible,Normal,Top,17.66666667
+554,Baljit Anand K.,2,3,2,2,,96,Fail,Not Eligible,Weak,Normal,2.333333333
+555,Jasleen Anand,10,11,10,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+556,Harpreet Tiwari,7,4,6,8,,84,Fail,Not Eligible,Weak,Normal,5.666666667
+557,Saanvi Chopra,13,8,10,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+558,Tanya Sidhu,19,17,18,6,,88,Pass,Eligible,Normal,Top,18
+559,Mandeep Ansari A.,16,15,18,7,,86,Pass,Eligible,Normal,Top,16.33333333
+560,Yusuf Saini S.,11,18,12,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+561,Komal Jain,6,1,2,1,,98,Fail,Not Eligible,Weak,Normal,3
+562,Imran Iyer,19,12,14,0,,100,Pass,Eligible,Normal,Normal,15
+563,Aditya Saini,14,14,18,2,,96,Pass,Eligible,Normal,Top,15.33333333
+564,Rehan Kaur,10,4,6,2,,96,Fail,Not Eligible,Weak,Normal,6.666666667
+565,Mandeep Sidhu,16,19,18,2,,96,Pass,Eligible,Normal,Top,17.66666667
+566,Imran Mishra,20,16,18,0,,100,Pass,Eligible,Normal,Top,18
+567,Aditya Joshi,14,15,14,5,,90,Pass,Eligible,Normal,Normal,14.33333333
+568,Diya Ansari K.,7,2,0,3,,94,Fail,Not Eligible,Weak,Normal,3
+569,Atharv Ansari,13,15,14,6,,88,Pass,Eligible,Normal,Normal,14
+570,Komal Ansari,17,20,20,9,,82,Pass,Eligible,Normal,Top,19
+571,Riya Mishra,13,14,10,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+572,Nikhil Saini P.,17,15,16,5,,90,Pass,Eligible,Normal,Top,16
+573,Harpreet Kapoor C.,20,17,18,5,,90,Pass,Eligible,Normal,Top,18.33333333
+574,Fatima Ansari,10,10,8,3,,94,Fail,Not Eligible,Weak,Normal,9.333333333
+575,Siddharth Mehta,15,16,16,5,,90,Pass,Eligible,Normal,Top,15.66666667
+576,Meera Verma,6,7,6,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+577,Sneha Gill,13,10,12,6,,88,Pass,Eligible,Normal,Normal,11.66666667
+578,Rahul Mirza P.,14,15,16,3,,94,Pass,Eligible,Normal,Top,15
+579,Sana Joshi S.,8,6,10,0,,100,Pass,Eligible,Normal,Normal,8
+580,Ananya Thomas,10,11,8,14,,72,Fail,Not Eligible,Weak,Normal,9.666666667
+581,Fatima Arora,8,10,11,7,,86,Pass,Eligible,Normal,Normal,9.666666667
+582,Myra Saini,8,9,12,9,,82,Pass,Eligible,Normal,Normal,9.666666667
+583,Harpreet Mehta,16,12,17,11,,78,Pass,Eligible,Normal,Top,15
+584,Simran Kaur S.,9,9,13,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+585,Aditya Shah,13,16,12,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+586,Komal Nair S.,11,17,15,4,,92,Pass,Eligible,Normal,Top,14.33333333
+587,Kabir Bansal,10,10,8,4,,92,Fail,Not Eligible,Weak,Normal,9.333333333
+588,Mohammed Aggarwal S.,14,8,9,4,,92,Fail,Not Eligible,Weak,Normal,10.33333333
+589,Amit Brar,3,0,0,3,,94,Fail,Not Eligible,Weak,Normal,1
+590,Meera Saini,15,19,20,1,,98,Pass,Eligible,Normal,Top,18
+591,Akash Sharma,11,10,10,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+592,Ira Jain P.,8,7,4,8,,84,Fail,Not Eligible,Weak,Normal,6.333333333
+593,Saanvi Saxena,8,8,10,10,,80,Pass,Eligible,Normal,Normal,8.666666667
+594,Atharv Arora,13,14,12,0,,100,Pass,Eligible,Normal,Normal,13
+595,Aliya Gill,12,13,8,4,,92,Fail,Not Eligible,Weak,Normal,11
+596,Mohammed Kaur,11,8,12,10,,80,Pass,Eligible,Normal,Normal,10.33333333
+597,Ananya Lal,7,7,3,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+598,Shaurya Sandhu K.,11,8,14,1,,98,Pass,Eligible,Normal,Normal,11
+599,Pooja Shah,10,13,14,5,,90,Pass,Eligible,Normal,Normal,12.33333333
+600,Nikhil Bhatia,17,16,18,8,,84,Pass,Eligible,Normal,Top,17
+601,Ishaan Jain,8,8,11,1,,98,Pass,Eligible,Normal,Normal,9
+602,Rohan Lal,8,13,10,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+603,Sneha Saxena B.,14,19,18,1,,98,Pass,Eligible,Normal,Top,17
+604,Arjun Khan,10,10,13,0,,100,Pass,Eligible,Normal,Normal,11
+605,Krishna Lal,2,5,2,3,,94,Fail,Not Eligible,Weak,Normal,3
+606,Aadhya Mishra,11,7,6,8,,84,Fail,Not Eligible,Weak,Normal,8
+607,Yusuf Gupta,16,15,18,6,,88,Pass,Eligible,Normal,Top,16.33333333
+608,Ishaan Fernandes,5,4,2,5,,90,Fail,Not Eligible,Weak,Normal,3.666666667
+609,Mohammed Arora,10,9,6,2,,96,Fail,Not Eligible,Weak,Normal,8.333333333
+610,Myra Nair,12,17,16,16,,68,Pass,Not Eligible,Normal,Top,15
+611,Diya Ahuja,10,8,6,0,,100,Fail,Not Eligible,Weak,Normal,8
+612,Meera Mehta,10,5,4,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+613,Rajveer Chaudhary,12,16,15,4,,92,Pass,Eligible,Normal,Top,14.33333333
+614,Yusuf Mirza S.,8,4,9,12,,76,Fail,Not Eligible,Weak,Normal,7
+615,Vivaan Kapoor,13,15,13,19,,62,Pass,Not Eligible,Normal,Normal,13.66666667
+616,Nikhil Arora P.,16,12,16,5,,90,Pass,Eligible,Normal,Top,14.66666667
+617,Siddharth Chaudhary,8,6,11,11,,78,Pass,Eligible,Normal,Normal,8.333333333
+618,Jasleen Mehta A.,19,15,20,9,,82,Pass,Eligible,Normal,Top,18
+619,Sana Aggarwal,13,14,12,2,,96,Pass,Eligible,Normal,Normal,13
+620,Diya Mehta,11,9,14,5,,90,Pass,Eligible,Normal,Normal,11.33333333
+621,Priya Yadav,17,19,15,9,,82,Pass,Eligible,Normal,Top,17
+622,Kavya Bansal,11,17,10,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+623,Sneha Gupta P.,7,4,10,4,,92,Pass,Eligible,Normal,Normal,7
+624,Sumit Khan,9,10,10,8,,84,Pass,Eligible,Normal,Normal,9.666666667
+625,Aisha Rao S.,7,9,9,6,,88,Fail,Not Eligible,Weak,Normal,8.333333333
+626,Shaurya Singh,16,12,10,2,,96,Pass,Eligible,Normal,Normal,12.66666667
+627,Imran Qureshi,16,16,13,0,,100,Pass,Eligible,Normal,Normal,15
+628,Mohammed Aggarwal B.,14,13,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+629,Rohan Iyer,15,20,16,6,,88,Pass,Eligible,Normal,Top,17
+630,Ishaan Fernandes K.,14,14,17,3,,94,Pass,Eligible,Normal,Top,15
+631,Rajveer Jain,16,11,18,13,,74,Pass,Not Eligible,Normal,Top,15
+632,Imran Bajaj,15,19,15,5,,90,Pass,Eligible,Normal,Top,16.33333333
+633,Kabir Thomas,14,13,18,10,,80,Pass,Eligible,Normal,Top,15
+634,Sneha Anand,12,9,10,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+635,Myra Saxena,9,13,11,9,,82,Pass,Eligible,Normal,Normal,11
+636,Navjot Bansal R.,14,16,14,1,,98,Pass,Eligible,Normal,Normal,14.66666667
+637,Jasleen Hussain,13,9,9,3,,94,Fail,Not Eligible,Weak,Normal,10.33333333
+638,Pooja Qureshi,14,12,14,4,,92,Pass,Eligible,Normal,Normal,13.33333333
+639,Rajveer Kohli,20,20,20,10,,80,Pass,Eligible,Normal,Top,20
+640,Neha Sharma,10,6,4,2,,96,Fail,Not Eligible,Weak,Normal,6.666666667
+641,Aditya Khan,18,13,16,5,,90,Pass,Eligible,Normal,Top,15.66666667
+642,Reyansh Mehta,15,13,13,7,,86,Pass,Eligible,Normal,Normal,13.66666667
+643,Vivaan Khanna,15,16,14,6,,88,Pass,Eligible,Normal,Normal,15
+644,Navjot Ahuja B.,11,10,6,13,,74,Fail,Not Eligible,Weak,Normal,9
+645,Ira Sandhu,19,20,16,0,,100,Pass,Eligible,Normal,Top,18.33333333
+646,Ananya Iyer P.,11,11,10,12,,76,Pass,Eligible,Normal,Normal,10.66666667
+647,Komal Hussain,8,6,6,1,,98,Fail,Not Eligible,Weak,Normal,6.666666667
+648,Kabir Mirza,3,4,2,6,,88,Fail,Not Eligible,Weak,Normal,3
+649,Shaurya Ahuja,14,13,12,4,,92,Pass,Eligible,Normal,Normal,13
+650,Ananya Sharma,11,15,11,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+651,Rehan Bansal P.,20,20,20,7,,86,Pass,Eligible,Normal,Top,20
+652,Navjot Khanna,12,16,18,1,,98,Pass,Eligible,Normal,Top,15.33333333
+653,Kabir Bhatia,16,20,20,2,,96,Pass,Eligible,Normal,Top,18.66666667
+654,Aarohi Rao B.,16,15,16,2,,96,Pass,Eligible,Normal,Top,15.66666667
+655,Karan Fernandes,9,4,4,5,,90,Fail,Not Eligible,Weak,Normal,5.666666667
+656,Kavya Yadav R.,9,7,4,5,,90,Fail,Not Eligible,Weak,Normal,6.666666667
+657,Pari Ahuja,20,20,20,6,,88,Pass,Eligible,Normal,Top,20
+658,Aarav Bhatia,9,7,12,8,,84,Pass,Eligible,Normal,Normal,9.333333333
+659,Kavya Aggarwal,18,20,20,0,,100,Pass,Eligible,Normal,Top,19.33333333
+660,Ishaan Joshi,17,18,20,0,,100,Pass,Eligible,Normal,Top,18.33333333
+661,Vihaan Reddy,11,10,8,1,,98,Fail,Not Eligible,Weak,Normal,9.666666667
+662,Imran Sheikh,7,7,4,6,,88,Fail,Not Eligible,Weak,Normal,6
+663,Reyansh Verma,5,5,1,0,,100,Fail,Not Eligible,Weak,Normal,3.666666667
+664,Ananya Sethi,9,11,10,2,,96,Pass,Eligible,Normal,Normal,10
+665,Kavya Qureshi,8,5,10,0,,100,Pass,Eligible,Normal,Normal,7.666666667
+666,Meera Thakur,11,10,8,2,,96,Fail,Not Eligible,Weak,Normal,9.666666667
+667,Simran Singh C.,9,12,14,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+668,Aisha Khan,5,11,6,3,,94,Fail,Not Eligible,Weak,Normal,7.333333333
+669,Atharv D'Souza K.,13,12,12,5,,90,Pass,Eligible,Normal,Normal,12.33333333
+670,Aliya Thomas R.,3,0,6,10,,80,Fail,Not Eligible,Weak,Normal,3
+671,Reyansh Kaur,17,20,20,14,,72,Pass,Not Eligible,Normal,Top,19
+672,Saanvi Reddy,15,14,14,2,,96,Pass,Eligible,Normal,Normal,14.33333333
+673,Sumit Jain,14,13,12,0,,100,Pass,Eligible,Normal,Normal,13
+674,Nikhil Kohli,17,10,18,3,,94,Pass,Eligible,Normal,Top,15
+675,Navjot Kapoor,8,10,12,15,,70,Pass,Not Eligible,Normal,Normal,10
+676,Aarohi Patel,15,12,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+677,Vihaan Iyer C.,10,8,7,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+678,Anika Bansal,12,10,7,1,,98,Fail,Not Eligible,Weak,Normal,9.666666667
+679,Farhan Rao,9,11,8,5,,90,Fail,Not Eligible,Weak,Normal,9.333333333
+680,Myra Chaudhary,6,9,8,7,,86,Fail,Not Eligible,Weak,Normal,7.666666667
+681,Gurpreet Sethi,13,16,12,11,,78,Pass,Eligible,Normal,Normal,13.66666667
+682,Rohan Mishra,17,12,12,11,,78,Pass,Eligible,Normal,Normal,13.66666667
+683,Sana Jain R.,17,16,12,4,,92,Pass,Eligible,Normal,Normal,15
+684,Manpreet Puri,13,11,13,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+685,Fatima Lal P.,11,15,17,0,,100,Pass,Eligible,Normal,Top,14.33333333
+686,Anika Jain,5,7,4,7,,86,Fail,Not Eligible,Weak,Normal,5.333333333
+687,Atharv Sidhu,15,12,16,13,,74,Pass,Not Eligible,Normal,Top,14.33333333
+688,Vivaan Rao S.,16,15,12,1,,98,Pass,Eligible,Normal,Normal,14.33333333
+689,Rahul Gupta,12,10,13,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+690,Riya Gupta,4,8,3,6,,88,Fail,Not Eligible,Weak,Normal,5
+691,Jaspreet Qureshi,14,19,14,2,,96,Pass,Eligible,Normal,Normal,15.66666667
+692,Ira Saini,6,2,8,1,,98,Fail,Not Eligible,Weak,Normal,5.333333333
+693,Aliya Rao P.,4,8,9,10,,80,Fail,Not Eligible,Weak,Normal,7
+694,Arjun Jain,14,19,14,1,,98,Pass,Eligible,Normal,Normal,15.66666667
+695,Simran Ansari,9,12,8,5,,90,Fail,Not Eligible,Weak,Normal,9.666666667
+696,Sneha Arora R.,11,17,17,3,,94,Pass,Eligible,Normal,Top,15
+697,Rajveer Joshi,7,5,4,4,,92,Fail,Not Eligible,Weak,Normal,5.333333333
+698,Mohammed Patel,10,12,7,11,,78,Fail,Not Eligible,Weak,Normal,9.666666667
+699,Reyansh Mehta B.,11,7,9,14,,72,Fail,Not Eligible,Weak,Normal,9
+700,Karan Sidhu,15,17,19,0,,100,Pass,Eligible,Normal,Top,17
+701,Imran Sandhu P.,18,13,20,1,,98,Pass,Eligible,Normal,Top,17
+702,Meera Mirza,15,19,14,1,,98,Pass,Eligible,Normal,Normal,16
+703,Ira Patel,17,18,20,8,,84,Pass,Eligible,Normal,Top,18.33333333
+704,Mandeep Singh,11,16,10,10,,80,Pass,Eligible,Normal,Normal,12.33333333
+705,Manpreet Jain,14,10,16,8,,84,Pass,Eligible,Normal,Top,13.33333333
+706,Fatima Lal R.,12,12,16,2,,96,Pass,Eligible,Normal,Top,13.33333333
+707,Yusuf Gupta R.,12,12,14,2,,96,Pass,Eligible,Normal,Normal,12.66666667
+708,Zoya D'Souza,14,8,13,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+709,Harpreet Lal,11,16,16,1,,98,Pass,Eligible,Normal,Top,14.33333333
+710,Arjun Hussain,20,16,20,0,,100,Pass,Eligible,Normal,Top,18.66666667
+711,Arjun Ahuja,7,10,10,0,,100,Pass,Eligible,Normal,Normal,9
+712,Neha Ansari P.,5,6,10,2,,96,Pass,Eligible,Normal,Normal,7
+713,Anika Thakur,13,9,13,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+714,Navjot Chaudhary,16,19,20,4,,92,Pass,Eligible,Normal,Top,18.33333333
+715,Ananya Chopra,5,3,1,6,,88,Fail,Not Eligible,Weak,Normal,3
+716,Kavya Sheikh,6,5,4,3,,94,Fail,Not Eligible,Weak,Normal,5
+717,Farhan Arora,15,9,10,2,,96,Pass,Eligible,Normal,Normal,11.33333333
+718,Amit Sharma,9,3,4,3,,94,Fail,Not Eligible,Weak,Normal,5.333333333
+719,Mandeep Brar A.,11,10,12,13,,74,Pass,Not Eligible,Normal,Normal,11
+720,Priya Thakur,15,17,16,6,,88,Pass,Eligible,Normal,Top,16
+721,Mandeep Mehta,20,20,20,0,,100,Pass,Eligible,Normal,Top,20
+722,Sana Khan,12,13,12,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+723,Farhan Anand,6,3,0,2,,96,Fail,Not Eligible,Weak,Normal,3
+724,Sumit Sharma,9,8,8,7,,86,Fail,Not Eligible,Weak,Normal,8.333333333
+725,Aarohi Khan,8,3,2,12,,76,Fail,Not Eligible,Weak,Normal,4.333333333
+726,Navjot Saxena,17,19,19,2,,96,Pass,Eligible,Normal,Top,18.33333333
+727,Aisha Tiwari,13,15,10,1,,98,Pass,Eligible,Normal,Normal,12.66666667
+728,Sneha Jain,17,20,16,3,,94,Pass,Eligible,Normal,Top,17.66666667
+729,Myra Kaur,16,15,18,16,,68,Pass,Not Eligible,Normal,Top,16.33333333
+730,Baljit Chaudhary,5,1,4,16,,68,Fail,Not Eligible,Weak,Normal,3.333333333
+731,Riya Mirza,3,9,3,1,,98,Fail,Not Eligible,Weak,Normal,5
+732,Ira Qureshi,16,12,13,8,,84,Pass,Eligible,Normal,Normal,13.66666667
+733,Sneha Khanna,14,11,12,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+734,Priya Mirza,13,12,10,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+735,Kabir Chaudhary,11,10,8,14,,72,Fail,Not Eligible,Weak,Normal,9.666666667
+736,Akash Iyer,14,13,12,6,,88,Pass,Eligible,Normal,Normal,13
+737,Yusuf Mishra,10,13,10,7,,86,Pass,Eligible,Normal,Normal,11
+738,Shaurya Malhotra,16,17,12,7,,86,Pass,Eligible,Normal,Normal,15
+739,Manpreet Gupta,13,17,15,3,,94,Pass,Eligible,Normal,Top,15
+740,Lakshmi Jain,7,10,8,6,,88,Fail,Not Eligible,Weak,Normal,8.333333333
+741,Atharv Mehta,8,3,10,2,,96,Pass,Eligible,Normal,Normal,7
+742,Kabir Dhillon,8,15,14,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+743,Arjun Sharma R.,12,14,13,1,,98,Pass,Eligible,Normal,Normal,13
+744,Ananya Yadav,16,20,19,2,,96,Pass,Eligible,Normal,Top,18.33333333
+745,Gurpreet Brar,12,14,15,1,,98,Pass,Eligible,Normal,Top,13.66666667
+746,Kabir Kohli,16,17,14,6,,88,Pass,Eligible,Normal,Normal,15.66666667
+747,Zoya Yadav,2,2,0,3,,94,Fail,Not Eligible,Weak,Normal,1.333333333
+748,Arjun Nair,9,12,8,27,,46,Fail,Not Eligible,Weak,Normal,9.666666667
+749,Sana Qureshi,8,8,8,1,,98,Fail,Not Eligible,Weak,Normal,8
+750,Sana Kohli,8,13,8,5,,90,Fail,Not Eligible,Weak,Normal,9.666666667
+751,Aditya Reddy,15,10,16,6,,88,Pass,Eligible,Normal,Top,13.66666667
+752,Ananya Saini,6,11,12,13,,74,Pass,Not Eligible,Normal,Normal,9.666666667
+753,Ananya Khanna,17,13,19,0,,100,Pass,Eligible,Normal,Top,16.33333333
+754,Deepika Saxena,11,13,16,3,,94,Pass,Eligible,Normal,Top,13.33333333
+755,Tanya Sidhu A.,11,7,7,5,,90,Fail,Not Eligible,Weak,Normal,8.333333333
+756,Rehan Arora,14,16,12,0,,100,Pass,Eligible,Normal,Normal,14
+757,Myra Rao C.,9,12,10,10,,80,Pass,Eligible,Normal,Normal,10.33333333
+758,Deepika Saini,17,19,20,2,,96,Pass,Eligible,Normal,Top,18.66666667
+759,Kabir Verma B.,13,8,10,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+760,Ishaan Singh,2,8,9,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+761,Deepika Gill,0,0,0,0,,100,Fail,Not Eligible,Weak,Normal,0
+762,Rehan Ahuja,8,8,7,6,,88,Fail,Not Eligible,Weak,Normal,7.666666667
+763,Kavya Qureshi B.,14,13,14,9,,82,Pass,Eligible,Normal,Normal,13.66666667
+764,Pari Chaudhary,17,20,18,3,,94,Pass,Eligible,Normal,Top,18.33333333
+765,Atharv Sheikh P.,16,16,20,5,,90,Pass,Eligible,Normal,Top,17.33333333
+766,Manpreet Chopra,16,20,20,1,,98,Pass,Eligible,Normal,Top,18.66666667
+767,Krishna Sidhu,8,10,5,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+768,Aisha Fernandes,19,14,18,1,,98,Pass,Eligible,Normal,Top,17
+769,Manpreet Sharma,13,13,13,0,,100,Pass,Eligible,Normal,Normal,13
+770,Neha Saxena,8,6,3,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+771,Rohan Sandhu P.,11,11,13,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+772,Krishna Brar R.,11,17,14,1,,98,Pass,Eligible,Normal,Normal,14
+773,Tanya Puri S.,8,9,6,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+774,Amit Dhillon,15,17,16,6,,88,Pass,Eligible,Normal,Top,16
+775,Gurpreet Iyer C.,14,9,10,17,,66,Pass,Not Eligible,Normal,Normal,11
+776,Aadhya Tiwari,10,15,8,1,,98,Fail,Not Eligible,Weak,Normal,11
+777,Reyansh Sharma,7,11,10,3,,94,Pass,Eligible,Normal,Normal,9.333333333
+778,Farhan Gupta,11,9,8,0,,100,Fail,Not Eligible,Weak,Normal,9.333333333
+779,Deepika Gill A.,12,9,12,8,,84,Pass,Eligible,Normal,Normal,11
+780,Shaurya Lal,13,10,14,7,,86,Pass,Eligible,Normal,Normal,12.33333333
+781,Vivaan Iyer K.,13,10,14,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+782,Saanvi Bansal,8,6,11,3,,94,Pass,Eligible,Normal,Normal,8.333333333
+783,Ananya Chaudhary,7,9,5,1,,98,Fail,Not Eligible,Weak,Normal,7
+784,Neha Bansal A.,7,9,5,2,,96,Fail,Not Eligible,Weak,Normal,7
+785,Siddharth Sharma,19,20,18,2,,96,Pass,Eligible,Normal,Top,19
+786,Krishna Yadav,8,13,8,5,,90,Fail,Not Eligible,Weak,Normal,9.666666667
+787,Myra Fernandes,12,8,14,7,,86,Pass,Eligible,Normal,Normal,11.33333333
+788,Atharv Aggarwal,8,11,14,7,,86,Pass,Eligible,Normal,Normal,11
+789,Lakshmi Khanna,11,9,12,2,,96,Pass,Eligible,Normal,Normal,10.66666667
+790,Atharv Mishra,4,10,10,4,,92,Pass,Eligible,Normal,Normal,8
+791,Manpreet Sheikh,7,7,8,6,,88,Fail,Not Eligible,Weak,Normal,7.333333333
+792,Diya Anand,15,16,14,0,,100,Pass,Eligible,Normal,Normal,15
+793,Reyansh Sidhu,10,14,8,7,,86,Fail,Not Eligible,Weak,Normal,10.66666667
+794,Simran Ahuja,17,13,11,4,,92,Pass,Eligible,Normal,Normal,13.66666667
+795,Anika Lal,6,13,12,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+796,Akash Aggarwal,12,13,10,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+797,Pari Sandhu,11,7,5,9,,82,Fail,Not Eligible,Weak,Normal,7.666666667
+798,Atharv Nair,13,6,8,0,,100,Fail,Not Eligible,Weak,Normal,9
+799,Rohan Singh,17,20,20,4,,92,Pass,Eligible,Normal,Top,19
+800,Rajveer Mishra,10,14,11,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+801,Vihaan Sharma,14,11,16,8,,84,Pass,Eligible,Normal,Top,13.66666667
+802,Aditya Saini P.,12,12,13,7,,86,Pass,Eligible,Normal,Normal,12.33333333
+803,Aditya Thakur,8,11,6,14,,72,Fail,Not Eligible,Weak,Normal,8.333333333
+804,Jaspreet Singh,10,12,15,2,,96,Pass,Eligible,Normal,Top,12.33333333
+805,Rohan Bhatia,6,12,13,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+806,Ishaan Lal,9,8,12,6,,88,Pass,Eligible,Normal,Normal,9.666666667
+807,Neha Singh B.,14,14,12,3,,94,Pass,Eligible,Normal,Normal,13.33333333
+808,Mandeep Sidhu C.,5,10,8,9,,82,Fail,Not Eligible,Weak,Normal,7.666666667
+809,Sneha Fernandes,5,5,9,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+810,Deepika Sethi,8,6,8,16,,68,Fail,Not Eligible,Weak,Normal,7.333333333
+811,Kavya Gill,12,9,14,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+812,Noor Chopra A.,11,11,10,9,,82,Pass,Eligible,Normal,Normal,10.66666667
+813,Aarav Lal,13,18,20,4,,92,Pass,Eligible,Normal,Top,17
+814,Rehan Kohli,4,3,0,3,,94,Fail,Not Eligible,Weak,Normal,2.333333333
+815,Reyansh Patel,9,10,10,8,,84,Pass,Eligible,Normal,Normal,9.666666667
+816,Krishna Kohli,20,19,16,6,,88,Pass,Eligible,Normal,Top,18.33333333
+817,Farhan Chaudhary,17,12,14,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+818,Zoya Kohli K.,15,14,16,2,,96,Pass,Eligible,Normal,Top,15
+819,Aisha Brar,7,3,1,5,,90,Fail,Not Eligible,Weak,Normal,3.666666667
+820,Amit Ahuja,13,16,18,0,,100,Pass,Eligible,Normal,Top,15.66666667
+821,Manpreet Kohli,12,12,8,5,,90,Fail,Not Eligible,Weak,Normal,10.66666667
+822,Priya Sidhu,19,20,16,1,,98,Pass,Eligible,Normal,Top,18.33333333
+823,Aadhya Gill,14,10,16,2,,96,Pass,Eligible,Normal,Top,13.33333333
+824,Krishna Gill P.,15,13,12,3,,94,Pass,Eligible,Normal,Normal,13.33333333
+825,Rohan Aggarwal,8,11,8,1,,98,Fail,Not Eligible,Weak,Normal,9
+826,Diya Lal,15,16,12,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+827,Sneha Brar,9,6,8,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+828,Aarohi Thakur,17,17,15,2,,96,Pass,Eligible,Normal,Top,16.33333333
+829,Rehan Rao,16,10,10,6,,88,Pass,Eligible,Normal,Normal,12
+830,Siddharth Thakur,13,15,10,2,,96,Pass,Eligible,Normal,Normal,12.66666667
+831,Zoya Kaur C.,9,15,11,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+832,Jaspreet Fernandes,11,16,16,4,,92,Pass,Eligible,Normal,Top,14.33333333
+833,Reyansh Sheikh,12,15,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+834,Aditya Saxena,9,11,6,3,,94,Fail,Not Eligible,Weak,Normal,8.666666667
+835,Arjun Kapoor,12,10,8,0,,100,Fail,Not Eligible,Weak,Normal,10
+836,Yusuf Ansari,14,13,16,3,,94,Pass,Eligible,Normal,Top,14.33333333
+837,Komal Singh,16,19,14,1,,98,Pass,Eligible,Normal,Normal,16.33333333
+838,Simran Dhillon,10,5,4,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+839,Jaspreet Chopra,7,5,7,5,,90,Fail,Not Eligible,Weak,Normal,6.333333333
+840,Aarohi Qureshi,14,14,18,1,,98,Pass,Eligible,Normal,Top,15.33333333
+841,Aditya Qureshi C.,20,14,20,14,,72,Pass,Not Eligible,Normal,Top,18
+842,Rahul Shah,4,7,4,0,,100,Fail,Not Eligible,Weak,Normal,5
+843,Ira Bhatia R.,5,9,6,4,,92,Fail,Not Eligible,Weak,Normal,6.666666667
+844,Neha Chopra,9,9,12,3,,94,Pass,Eligible,Normal,Normal,10
+845,Karan Ansari,18,14,14,1,,98,Pass,Eligible,Normal,Normal,15.33333333
+846,Komal Bhatia,14,18,14,5,,90,Pass,Eligible,Normal,Normal,15.33333333
+847,Baljit Joshi,11,6,6,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+848,Noor Shah,18,12,16,10,,80,Pass,Eligible,Normal,Top,15.33333333
+849,Sneha Sandhu C.,4,2,1,7,,86,Fail,Not Eligible,Weak,Normal,2.333333333
+850,Ishaan Patel B.,12,15,12,4,,92,Pass,Eligible,Normal,Normal,13
+851,Rahul Mirza A.,7,5,10,9,,82,Pass,Eligible,Normal,Normal,7.333333333
+852,Harpreet Hussain,18,17,16,9,,82,Pass,Eligible,Normal,Top,17
+853,Gurpreet Chaudhary,10,15,8,12,,76,Fail,Not Eligible,Weak,Normal,11
+854,Sneha Rao,16,13,14,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+855,Rehan Sidhu,14,18,15,2,,96,Pass,Eligible,Normal,Top,15.66666667
+856,Deepika Gupta,9,10,10,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+857,Tanya Kohli,9,3,10,0,,100,Pass,Eligible,Normal,Normal,7.333333333
+858,Riya Gupta B.,10,13,14,20,,60,Pass,Not Eligible,Normal,Normal,12.33333333
+859,Vivaan Sethi,3,5,4,2,,96,Fail,Not Eligible,Weak,Normal,4
+860,Noor Chopra S.,19,16,20,0,,100,Pass,Eligible,Normal,Top,18.33333333
+861,Aadhya Thakur,15,20,20,0,,100,Pass,Eligible,Normal,Top,18.33333333
+862,Simran Kaur B.,11,12,10,2,,96,Pass,Eligible,Normal,Normal,11
+863,Pari Sidhu A.,16,13,18,0,,100,Pass,Eligible,Normal,Top,15.66666667
+864,Pari Sheikh,19,15,14,0,,100,Pass,Eligible,Normal,Normal,16
+865,Komal Sidhu,12,12,16,4,,92,Pass,Eligible,Normal,Top,13.33333333
+866,Mohammed Ahuja,11,12,8,7,,86,Fail,Not Eligible,Weak,Normal,10.33333333
+867,Aliya Arora,4,4,2,0,,100,Fail,Not Eligible,Weak,Normal,3.333333333
+868,Komal Mehta K.,8,9,12,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+869,Kabir Kaur,17,20,14,3,,94,Pass,Eligible,Normal,Normal,17
+870,Sana Aggarwal P.,8,1,8,1,,98,Fail,Not Eligible,Weak,Normal,5.666666667
+871,Rajveer Khan,4,3,2,10,,80,Fail,Not Eligible,Weak,Normal,3
+872,Diya Thakur R.,13,11,8,1,,98,Fail,Not Eligible,Weak,Normal,10.66666667
+873,Aditya Ansari,7,10,10,12,,76,Pass,Eligible,Normal,Normal,9
+874,Aditya Singh,13,11,10,5,,90,Pass,Eligible,Normal,Normal,11.33333333
+875,Jasleen Khan,12,13,10,16,,68,Pass,Not Eligible,Normal,Normal,11.66666667
+876,Tanya Bajaj,5,2,0,7,,86,Fail,Not Eligible,Weak,Normal,2.333333333
+877,Pari Saini,20,20,20,0,,100,Pass,Eligible,Normal,Top,20
+878,Harpreet Patel,4,7,6,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+879,Jaspreet Reddy R.,13,16,12,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+880,Pooja Anand S.,15,13,16,4,,92,Pass,Eligible,Normal,Top,14.66666667
+881,Pari Mishra,0,0,3,3,,94,Fail,Not Eligible,Weak,Normal,1
+882,Amit Aggarwal,9,7,7,6,,88,Fail,Not Eligible,Weak,Normal,7.666666667
+883,Rohan Sharma,18,12,14,8,,84,Pass,Eligible,Normal,Normal,14.66666667
+884,Sneha Sandhu A.,14,16,19,8,,84,Pass,Eligible,Normal,Top,16.33333333
+885,Karan Sharma,6,4,5,1,,98,Fail,Not Eligible,Weak,Normal,5
+886,Navjot Bansal S.,4,4,5,2,,96,Fail,Not Eligible,Weak,Normal,4.333333333
+887,Meera Kohli P.,17,20,20,12,,76,Pass,Eligible,Normal,Top,19
+888,Harpreet Chaudhary,13,6,8,3,,94,Fail,Not Eligible,Weak,Normal,9
+889,Amit Dhillon S.,11,10,6,9,,82,Fail,Not Eligible,Weak,Normal,9
+890,Saanvi Kohli,13,12,16,3,,94,Pass,Eligible,Normal,Top,13.66666667
+891,Karan Kohli,12,10,8,17,,66,Fail,Not Eligible,Weak,Normal,10
+892,Diya Verma,4,7,10,9,,82,Pass,Eligible,Normal,Normal,7
+893,Kabir Anand,16,18,13,1,,98,Pass,Eligible,Normal,Normal,15.66666667
+894,Krishna Aggarwal,14,17,18,8,,84,Pass,Eligible,Normal,Top,16.33333333
+895,Saanvi Reddy P.,14,7,10,12,,76,Pass,Eligible,Normal,Normal,10.33333333
+896,Kavya Jain,10,16,17,0,,100,Pass,Eligible,Normal,Top,14.33333333
+897,Myra Chaudhary R.,13,12,10,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+898,Jaspreet Mirza,7,8,4,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+899,Komal Bhatia A.,20,17,20,3,,94,Pass,Eligible,Normal,Top,19
+900,Vivaan Singh,13,12,8,4,,92,Fail,Not Eligible,Weak,Normal,11
+901,Saanvi Qureshi,12,14,13,3,,94,Pass,Eligible,Normal,Normal,13
+902,Deepika Sidhu,11,6,8,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+903,Diya Kaur,18,14,15,3,,94,Pass,Eligible,Normal,Top,15.66666667
+904,Navjot Bansal C.,10,12,10,0,,100,Pass,Eligible,Normal,Normal,10.66666667
+905,Saanvi Thakur,13,14,10,3,,94,Pass,Eligible,Normal,Normal,12.33333333
+906,Akash Mehta,5,10,4,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+907,Priya Nair,11,12,12,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+908,Aisha Iyer,5,7,3,18,,64,Fail,Not Eligible,Weak,Normal,5
+909,Lakshmi Fernandes K.,13,13,10,3,,94,Pass,Eligible,Normal,Normal,12
+910,Akash Ansari,13,14,16,1,,98,Pass,Eligible,Normal,Top,14.33333333
+911,Rahul Shah S.,13,16,12,6,,88,Pass,Eligible,Normal,Normal,13.66666667
+912,Nikhil Arora S.,13,11,15,3,,94,Pass,Eligible,Normal,Top,13
+913,Vihaan Chaudhary,18,13,16,7,,86,Pass,Eligible,Normal,Top,15.66666667
+914,Mandeep Kohli,13,19,13,2,,96,Pass,Eligible,Normal,Normal,15
+915,Komal Singh C.,9,14,14,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+916,Sneha Yadav,12,10,15,0,,100,Pass,Eligible,Normal,Top,12.33333333
+917,Harpreet Ahuja,16,16,18,4,,92,Pass,Eligible,Normal,Top,16.66666667
+918,Myra Puri,15,12,12,5,,90,Pass,Eligible,Normal,Normal,13
+919,Vihaan D'Souza,16,13,18,1,,98,Pass,Eligible,Normal,Top,15.66666667
+920,Ishaan Sidhu,7,9,10,0,,100,Pass,Eligible,Normal,Normal,8.666666667
+921,Ishaan Mirza,14,15,18,5,,90,Pass,Eligible,Normal,Top,15.66666667
+922,Aditya Malhotra,3,3,0,7,,86,Fail,Not Eligible,Weak,Normal,2
+923,Nikhil Shah K.,8,10,8,1,,98,Fail,Not Eligible,Weak,Normal,8.666666667
+924,Noor Bansal,10,11,12,6,,88,Pass,Eligible,Normal,Normal,11
+925,Aliya Khanna,18,20,20,9,,82,Pass,Eligible,Normal,Top,19.33333333
+926,Sana Saxena,8,12,14,17,,66,Pass,Not Eligible,Normal,Normal,11.33333333
+927,Arjun Hussain P.,16,13,10,1,,98,Pass,Eligible,Normal,Normal,13
+928,Pooja Bajaj,8,9,10,2,,96,Pass,Eligible,Normal,Normal,9
+929,Neha Puri,10,11,14,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+930,Rehan Saini,17,16,14,1,,98,Pass,Eligible,Normal,Normal,15.66666667
+931,Yusuf Khan,14,8,9,6,,88,Fail,Not Eligible,Weak,Normal,10.33333333
+932,Gurpreet Khan,12,10,8,0,,100,Fail,Not Eligible,Weak,Normal,10
+933,Zoya Sandhu S.,5,6,4,3,,94,Fail,Not Eligible,Weak,Normal,5
+934,Neha Sethi,17,17,19,2,,96,Pass,Eligible,Normal,Top,17.66666667
+935,Kabir Brar P.,18,15,20,1,,98,Pass,Eligible,Normal,Top,17.66666667
+936,Rehan Puri P.,11,8,6,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+937,Komal Saini A.,0,0,4,20,,60,Fail,Not Eligible,Weak,Normal,1.333333333
+938,Lakshmi Lal,5,9,11,0,,100,Pass,Eligible,Normal,Normal,8.333333333
+939,Noor Thakur,18,13,20,7,,86,Pass,Eligible,Normal,Top,17
+940,Saanvi Thakur A.,13,18,12,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+941,Simran Chaudhary,7,8,8,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+942,Pooja Anand R.,9,10,6,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+943,Rajveer Joshi P.,20,16,18,3,,94,Pass,Eligible,Normal,Top,18
+944,Atharv Jain A.,19,16,18,0,,100,Pass,Eligible,Normal,Top,17.66666667
+945,Diya Tiwari,9,10,8,5,,90,Fail,Not Eligible,Weak,Normal,9
+946,Anika Nair,10,10,13,0,,100,Pass,Eligible,Normal,Normal,11
+947,Jaspreet Gupta,9,9,12,6,,88,Pass,Eligible,Normal,Normal,10
+948,Sneha Lal,13,12,16,6,,88,Pass,Eligible,Normal,Top,13.66666667
+949,Mohammed Reddy P.,13,11,9,0,,100,Fail,Not Eligible,Weak,Normal,11
+950,Riya Gill,8,8,11,6,,88,Pass,Eligible,Normal,Normal,9
+951,Lakshmi Puri B.,7,7,5,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+952,Neha Sharma C.,19,19,20,5,,90,Pass,Eligible,Normal,Top,19.33333333
+953,Jaspreet Mirza A.,15,18,16,2,,96,Pass,Eligible,Normal,Top,16.33333333
+954,Diya Singh,13,16,18,7,,86,Pass,Eligible,Normal,Top,15.66666667
+955,Tanya Yadav,9,15,13,5,,90,Pass,Eligible,Normal,Normal,12.33333333
+956,Kabir Bansal P.,3,2,0,0,,100,Fail,Not Eligible,Weak,Normal,1.666666667
+957,Ishaan Bhatia A.,12,10,11,1,,98,Pass,Eligible,Normal,Normal,11
+958,Aarav Thakur,5,4,4,15,,70,Fail,Not Eligible,Weak,Normal,4.333333333
+959,Amit Kaur R.,14,11,14,5,,90,Pass,Eligible,Normal,Normal,13
+960,Fatima Ansari P.,14,9,8,5,,90,Fail,Not Eligible,Weak,Normal,10.33333333
+961,Ananya Saxena,4,5,4,7,,86,Fail,Not Eligible,Weak,Normal,4.333333333
+962,Pooja Khan,17,15,16,0,,100,Pass,Eligible,Normal,Top,16
+963,Vihaan Tiwari,11,8,10,15,,70,Pass,Not Eligible,Normal,Normal,9.666666667
+964,Ananya Nair,7,4,8,19,,62,Fail,Not Eligible,Weak,Normal,6.333333333
+965,Rohan Thakur,4,5,8,7,,86,Fail,Not Eligible,Weak,Normal,5.666666667
+966,Karan Thakur R.,12,18,15,0,,100,Pass,Eligible,Normal,Top,15
+967,Vihaan Kapoor,9,5,10,0,,100,Pass,Eligible,Normal,Normal,8
+968,Amit Sharma A.,12,12,12,0,,100,Pass,Eligible,Normal,Normal,12
+969,Myra Gill,10,10,13,2,,96,Pass,Eligible,Normal,Normal,11
+970,Sana Thomas S.,12,6,13,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+971,Ira Sheikh,14,17,16,2,,96,Pass,Eligible,Normal,Top,15.66666667
+972,Saanvi Gill,4,4,5,3,,94,Fail,Not Eligible,Weak,Normal,4.333333333
+973,Myra Malhotra,14,14,12,4,,92,Pass,Eligible,Normal,Normal,13.33333333
+974,Ira Khan,4,6,7,11,,78,Fail,Not Eligible,Weak,Normal,5.666666667
+975,Amit Sheikh,12,13,12,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+976,Rohan Verma R.,14,12,16,2,,96,Pass,Eligible,Normal,Top,14
+977,Farhan Puri R.,13,13,9,0,,100,Fail,Not Eligible,Weak,Normal,11.66666667
+978,Aditya Arora,19,12,18,0,,100,Pass,Eligible,Normal,Top,16.33333333
+979,Zoya Ansari,11,13,10,6,,88,Pass,Eligible,Normal,Normal,11.33333333
+980,Rahul Kapoor,4,5,8,5,,90,Fail,Not Eligible,Weak,Normal,5.666666667
+981,Harpreet Thakur,16,14,13,5,,90,Pass,Eligible,Normal,Normal,14.33333333
+982,Fatima Chopra,16,10,16,4,,92,Pass,Eligible,Normal,Top,14
+983,Imran Bajaj A.,12,11,8,8,,84,Fail,Not Eligible,Weak,Normal,10.33333333
+984,Neha Arora,13,12,14,0,,100,Pass,Eligible,Normal,Normal,13
+985,Akash Kohli,11,7,5,4,,92,Fail,Not Eligible,Weak,Normal,7.666666667
+986,Myra Kapoor,7,10,6,7,,86,Fail,Not Eligible,Weak,Normal,7.666666667
+987,Mohammed Sheikh,8,6,5,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+988,Sana Qureshi P.,13,11,8,10,,80,Fail,Not Eligible,Weak,Normal,10.66666667
+989,Krishna Sharma,20,20,20,5,,90,Pass,Eligible,Normal,Top,20
+990,Farhan Lal,12,10,10,0,,100,Pass,Eligible,Normal,Normal,10.66666667
+991,Diya Bhatia,7,5,4,6,,88,Fail,Not Eligible,Weak,Normal,5.333333333
+992,Jasleen Malhotra,14,12,14,2,,96,Pass,Eligible,Normal,Normal,13.33333333
+993,Navjot Yadav,13,17,19,3,,94,Pass,Eligible,Normal,Top,16.33333333
+994,Riya Lal,20,19,20,0,,100,Pass,Eligible,Normal,Top,19.66666667
+995,Shaurya Shah,7,10,6,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+996,Rehan Gupta,0,2,1,1,,98,Fail,Not Eligible,Weak,Normal,1
+997,Ananya Arora P.,11,11,7,12,,76,Fail,Not Eligible,Weak,Normal,9.666666667
+998,Kabir Joshi,8,1,8,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+999,Vihaan Yadav R.,6,5,6,1,,98,Fail,Not Eligible,Weak,Normal,5.666666667
+1000,Shaurya Bansal,11,10,10,6,,88,Pass,Eligible,Normal,Normal,10.33333333
+1001,Yusuf Iyer,9,12,6,11,,78,Fail,Not Eligible,Weak,Normal,9
+1002,Reyansh Reddy,15,17,14,2,,96,Pass,Eligible,Normal,Normal,15.33333333
+1003,Atharv Dhillon R.,12,12,13,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1004,Pooja Kohli,12,15,12,0,,100,Pass,Eligible,Normal,Normal,13
+1005,Riya Dhillon,3,5,2,7,,86,Fail,Not Eligible,Weak,Normal,3.333333333
+1006,Amit Thakur B.,16,19,16,0,,100,Pass,Eligible,Normal,Top,17
+1007,Sana Bhatia,1,3,5,1,,98,Fail,Not Eligible,Weak,Normal,3
+1008,Meera Brar,14,11,12,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+1009,Rajveer Rao P.,17,20,14,0,,100,Pass,Eligible,Normal,Normal,17
+1010,Harpreet Thomas,11,12,8,2,,96,Fail,Not Eligible,Weak,Normal,10.33333333
+1011,Priya Chaudhary,11,17,17,1,,98,Pass,Eligible,Normal,Top,15
+1012,Navjot Fernandes,2,7,4,0,,100,Fail,Not Eligible,Weak,Normal,4.333333333
+1013,Aadhya Yadav R.,14,12,11,6,,88,Pass,Eligible,Normal,Normal,12.33333333
+1014,Sana Kohli R.,12,7,12,3,,94,Pass,Eligible,Normal,Normal,10.33333333
+1015,Atharv Hussain,4,8,2,9,,82,Fail,Not Eligible,Weak,Normal,4.666666667
+1016,Vihaan Ahuja,18,17,20,0,,100,Pass,Eligible,Normal,Top,18.33333333
+1017,Neha Fernandes,11,9,7,4,,92,Fail,Not Eligible,Weak,Normal,9
+1018,Myra D'Souza,17,20,20,10,,80,Pass,Eligible,Normal,Top,19
+1019,Shaurya Ahuja C.,9,8,12,6,,88,Pass,Eligible,Normal,Normal,9.666666667
+1020,Navjot Hussain,15,11,11,19,,62,Pass,Not Eligible,Normal,Normal,12.33333333
+1021,Siddharth Puri,18,14,15,1,,98,Pass,Eligible,Normal,Top,15.66666667
+1022,Fatima Tiwari,16,17,16,0,,100,Pass,Eligible,Normal,Top,16.33333333
+1023,Anika Khanna,10,4,10,6,,88,Pass,Eligible,Normal,Normal,8
+1024,Akash Puri C.,13,14,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+1025,Noor Dhillon,13,15,11,0,,100,Pass,Eligible,Normal,Normal,13
+1026,Diya Kaur R.,12,17,12,10,,80,Pass,Eligible,Normal,Normal,13.66666667
+1027,Jaspreet Qureshi A.,10,7,12,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+1028,Kavya D'Souza,20,16,18,1,,98,Pass,Eligible,Normal,Top,18
+1029,Aarav Rao,13,16,16,5,,90,Pass,Eligible,Normal,Top,15
+1030,Farhan Bansal,7,11,13,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+1031,Saanvi Kohli B.,17,14,14,3,,94,Pass,Eligible,Normal,Normal,15
+1032,Aadhya Lal,12,5,6,2,,96,Fail,Not Eligible,Weak,Normal,7.666666667
+1033,Riya Joshi,11,10,8,18,,64,Fail,Not Eligible,Weak,Normal,9.666666667
+1034,Imran Hussain,12,8,8,1,,98,Fail,Not Eligible,Weak,Normal,9.333333333
+1035,Vivaan Bansal,6,5,4,4,,92,Fail,Not Eligible,Weak,Normal,5
+1036,Vivaan Khan,8,10,7,2,,96,Fail,Not Eligible,Weak,Normal,8.333333333
+1037,Manpreet Joshi P.,8,11,8,14,,72,Fail,Not Eligible,Weak,Normal,9
+1038,Rehan Bansal B.,17,20,20,2,,96,Pass,Eligible,Normal,Top,19
+1039,Komal Saxena K.,20,18,20,2,,96,Pass,Eligible,Normal,Top,19.33333333
+1040,Shaurya Thomas,5,1,1,5,,90,Fail,Not Eligible,Weak,Normal,2.333333333
+1041,Shaurya Chopra A.,5,6,2,1,,98,Fail,Not Eligible,Weak,Normal,4.333333333
+1042,Mandeep Ansari B.,17,20,18,7,,86,Pass,Eligible,Normal,Top,18.33333333
+1043,Deepika Tiwari B.,17,14,20,2,,96,Pass,Eligible,Normal,Top,17
+1044,Gurpreet Bansal P.,13,16,10,11,,78,Pass,Eligible,Normal,Normal,13
+1045,Anika Gill,15,18,18,0,,100,Pass,Eligible,Normal,Top,17
+1046,Aarohi Khanna C.,18,20,16,1,,98,Pass,Eligible,Normal,Top,18
+1047,Noor Sidhu,11,11,9,8,,84,Fail,Not Eligible,Weak,Normal,10.33333333
+1048,Fatima Brar,9,9,7,9,,82,Fail,Not Eligible,Weak,Normal,8.333333333
+1049,Mandeep Malhotra,17,18,18,0,,100,Pass,Eligible,Normal,Top,17.66666667
+1050,Rajveer Fernandes,14,11,8,2,,96,Fail,Not Eligible,Weak,Normal,11
+1051,Aliya Tiwari,9,5,6,1,,98,Fail,Not Eligible,Weak,Normal,6.666666667
+1052,Ira Saxena,15,17,12,8,,84,Pass,Eligible,Normal,Normal,14.66666667
+1053,Saanvi Bajaj,10,9,6,7,,86,Fail,Not Eligible,Weak,Normal,8.333333333
+1054,Reyansh Mishra,16,20,15,5,,90,Pass,Eligible,Normal,Top,17
+1055,Fatima Saxena K.,17,14,12,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+1056,Diya Aggarwal,17,20,20,4,,92,Pass,Eligible,Normal,Top,19
+1057,Yusuf Mishra R.,10,4,8,3,,94,Fail,Not Eligible,Weak,Normal,7.333333333
+1058,Baljit Verma S.,0,0,0,0,,100,Fail,Not Eligible,Weak,Normal,0
+1059,Riya Sheikh,12,14,15,5,,90,Pass,Eligible,Normal,Top,13.66666667
+1060,Aarohi Mehta C.,12,17,12,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+1061,Deepika Qureshi B.,10,16,14,10,,80,Pass,Eligible,Normal,Normal,13.33333333
+1062,Aisha Mirza,9,6,8,5,,90,Fail,Not Eligible,Weak,Normal,7.666666667
+1063,Pooja Saini,19,14,12,0,,100,Pass,Eligible,Normal,Normal,15
+1064,Aadhya Saini,18,18,20,2,,96,Pass,Eligible,Normal,Top,18.66666667
+1065,Aliya Joshi,11,12,16,4,,92,Pass,Eligible,Normal,Top,13
+1066,Imran Bhatia,16,17,20,6,,88,Pass,Eligible,Normal,Top,17.66666667
+1067,Zoya Kaur K.,13,8,6,3,,94,Fail,Not Eligible,Weak,Normal,9
+1068,Saanvi Sheikh C.,10,15,16,7,,86,Pass,Eligible,Normal,Top,13.66666667
+1069,Myra Nair R.,6,8,5,9,,82,Fail,Not Eligible,Weak,Normal,6.333333333
+1070,Reyansh Sheikh B.,17,16,16,0,,100,Pass,Eligible,Normal,Top,16.33333333
+1071,Lakshmi Kaur,20,20,16,1,,98,Pass,Eligible,Normal,Top,18.66666667
+1072,Vivaan Khan P.,16,11,16,0,,100,Pass,Eligible,Normal,Top,14.33333333
+1073,Ananya Gupta,20,14,14,12,,76,Pass,Eligible,Normal,Normal,16
+1074,Karan Bajaj,12,12,13,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1075,Reyansh D'Souza,19,20,18,9,,82,Pass,Eligible,Normal,Top,19
+1076,Deepika Thomas,9,7,12,4,,92,Pass,Eligible,Normal,Normal,9.333333333
+1077,Ishaan Bajaj S.,12,14,11,11,,78,Pass,Eligible,Normal,Normal,12.33333333
+1078,Manpreet Sharma R.,9,11,14,9,,82,Pass,Eligible,Normal,Normal,11.33333333
+1079,Harpreet Saini,13,8,8,9,,82,Fail,Not Eligible,Weak,Normal,9.666666667
+1080,Ira Brar,7,13,9,2,,96,Fail,Not Eligible,Weak,Normal,9.666666667
+1081,Lakshmi Bansal,11,16,14,6,,88,Pass,Eligible,Normal,Normal,13.66666667
+1082,Navjot Thomas A.,10,14,15,0,,100,Pass,Eligible,Normal,Top,13
+1083,Aadhya Dhillon,12,12,11,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+1084,Aadhya Brar,7,6,10,13,,74,Pass,Not Eligible,Normal,Normal,7.666666667
+1085,Anika Nair A.,13,18,18,3,,94,Pass,Eligible,Normal,Top,16.33333333
+1086,Akash Malhotra,8,9,10,2,,96,Pass,Eligible,Normal,Normal,9
+1087,Rajveer Singh,9,8,10,18,,64,Pass,Not Eligible,Normal,Normal,9
+1088,Myra Iyer,4,5,2,1,,98,Fail,Not Eligible,Weak,Normal,3.666666667
+1089,Neha Thomas,7,4,8,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1090,Nikhil Anand,12,15,18,1,,98,Pass,Eligible,Normal,Top,15
+1091,Deepika Dhillon,14,13,12,0,,100,Pass,Eligible,Normal,Normal,13
+1092,Tanya Mehta,17,11,17,5,,90,Pass,Eligible,Normal,Top,15
+1093,Kabir Ahuja,8,6,4,5,,90,Fail,Not Eligible,Weak,Normal,6
+1094,Jaspreet Lal,9,12,10,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+1095,Gurpreet Aggarwal,9,10,14,0,,100,Pass,Eligible,Normal,Normal,11
+1096,Lakshmi Gupta,11,8,12,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+1097,Sana Ahuja,8,14,11,10,,80,Pass,Eligible,Normal,Normal,11
+1098,Mohammed Aggarwal K.,10,12,13,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+1099,Shaurya Kohli,11,13,15,3,,94,Pass,Eligible,Normal,Top,13
+1100,Sana Joshi P.,3,8,6,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+1101,Ira Thakur,7,9,4,0,,100,Fail,Not Eligible,Weak,Normal,6.666666667
+1102,Vivaan Patel,8,6,8,8,,84,Fail,Not Eligible,Weak,Normal,7.333333333
+1103,Rajveer Verma,12,9,12,2,,96,Pass,Eligible,Normal,Normal,11
+1104,Aarohi Sandhu,5,2,2,1,,98,Fail,Not Eligible,Weak,Normal,3
+1105,Sumit Chopra,1,4,0,2,,96,Fail,Not Eligible,Weak,Normal,1.666666667
+1106,Aarav Puri,5,2,6,5,,90,Fail,Not Eligible,Weak,Normal,4.333333333
+1107,Neha Kohli,4,10,3,21,,58,Fail,Not Eligible,Weak,Normal,5.666666667
+1108,Ira Kohli,11,12,8,8,,84,Fail,Not Eligible,Weak,Normal,10.33333333
+1109,Ishaan Sheikh,11,11,9,4,,92,Fail,Not Eligible,Weak,Normal,10.33333333
+1110,Anika Brar B.,8,5,10,1,,98,Pass,Eligible,Normal,Normal,7.666666667
+1111,Ananya Mehta,13,9,8,6,,88,Fail,Not Eligible,Weak,Normal,10
+1112,Rajveer Singh P.,16,17,14,4,,92,Pass,Eligible,Normal,Normal,15.66666667
+1113,Jaspreet Chaudhary,5,8,10,8,,84,Pass,Eligible,Normal,Normal,7.666666667
+1114,Neha Khan,14,14,13,2,,96,Pass,Eligible,Normal,Normal,13.66666667
+1115,Ananya Thakur,6,3,0,4,,92,Fail,Not Eligible,Weak,Normal,3
+1116,Jaspreet Nair,12,14,12,5,,90,Pass,Eligible,Normal,Normal,12.66666667
+1117,Aisha D'Souza,17,19,20,13,,74,Pass,Not Eligible,Normal,Top,18.66666667
+1118,Meera Qureshi,7,14,10,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+1119,Reyansh Yadav,14,17,18,1,,98,Pass,Eligible,Normal,Top,16.33333333
+1120,Imran Kapoor,19,16,20,1,,98,Pass,Eligible,Normal,Top,18.33333333
+1121,Aadhya Ansari,13,17,14,0,,100,Pass,Eligible,Normal,Normal,14.66666667
+1122,Rohan Verma B.,20,17,20,3,,94,Pass,Eligible,Normal,Top,19
+1123,Neha Brar,9,11,8,0,,100,Fail,Not Eligible,Weak,Normal,9.333333333
+1124,Farhan Tiwari,13,15,12,5,,90,Pass,Eligible,Normal,Normal,13.33333333
+1125,Vivaan Thomas,14,8,12,4,,92,Pass,Eligible,Normal,Normal,11.33333333
+1126,Yusuf Kapoor,12,13,10,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1127,Imran Thomas,14,17,12,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+1128,Imran Bajaj S.,10,9,12,10,,80,Pass,Eligible,Normal,Normal,10.33333333
+1129,Siddharth Anand,16,19,16,13,,74,Pass,Not Eligible,Normal,Top,17
+1130,Karan Shah,14,15,14,17,,66,Pass,Not Eligible,Normal,Normal,14.33333333
+1131,Kavya Sandhu,11,15,14,6,,88,Pass,Eligible,Normal,Normal,13.33333333
+1132,Shaurya Bansal P.,17,20,18,16,,68,Pass,Not Eligible,Normal,Top,18.33333333
+1133,Noor Shah C.,7,4,2,9,,82,Fail,Not Eligible,Weak,Normal,4.333333333
+1134,Nikhil Mehta,14,11,12,4,,92,Pass,Eligible,Normal,Normal,12.33333333
+1135,Saanvi Qureshi R.,3,10,6,9,,82,Fail,Not Eligible,Weak,Normal,6.333333333
+1136,Ira Sharma,17,17,17,0,,100,Pass,Eligible,Normal,Top,17
+1137,Aisha Fernandes B.,7,12,10,10,,80,Pass,Eligible,Normal,Normal,9.666666667
+1138,Deepika Ansari K.,20,15,18,10,,80,Pass,Eligible,Normal,Top,17.66666667
+1139,Aisha Lal,16,17,18,10,,80,Pass,Eligible,Normal,Top,17
+1140,Aisha Singh,13,8,10,3,,94,Pass,Eligible,Normal,Normal,10.33333333
+1141,Aarohi Sandhu P.,10,14,8,7,,86,Fail,Not Eligible,Weak,Normal,10.66666667
+1142,Sumit Ansari,4,9,4,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+1143,Rohan Qureshi,7,8,6,3,,94,Fail,Not Eligible,Weak,Normal,7
+1144,Deepika Ansari S.,15,19,18,3,,94,Pass,Eligible,Normal,Top,17.33333333
+1145,Yusuf D'Souza B.,14,12,13,1,,98,Pass,Eligible,Normal,Normal,13
+1146,Sneha Saini,16,20,20,14,,72,Pass,Not Eligible,Normal,Top,18.66666667
+1147,Noor Kohli B.,13,11,9,18,,64,Fail,Not Eligible,Weak,Normal,11
+1148,Rohan Mishra R.,15,10,8,2,,96,Fail,Not Eligible,Weak,Normal,11
+1149,Neha Anand,10,9,6,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+1150,Jaspreet Brar,16,16,19,0,,100,Pass,Eligible,Normal,Top,17
+1151,Komal Reddy B.,18,19,20,2,,96,Pass,Eligible,Normal,Top,19
+1152,Neha Reddy,10,8,9,6,,88,Fail,Not Eligible,Weak,Normal,9
+1153,Rohan Sandhu B.,9,10,8,4,,92,Fail,Not Eligible,Weak,Normal,9
+1154,Aliya Yadav,12,16,11,0,,100,Pass,Eligible,Normal,Normal,13
+1155,Atharv Bansal,14,18,18,6,,88,Pass,Eligible,Normal,Top,16.66666667
+1156,Ananya Kapoor,8,15,8,0,,100,Fail,Not Eligible,Weak,Normal,10.33333333
+1157,Rehan Yadav,9,4,2,1,,98,Fail,Not Eligible,Weak,Normal,5
+1158,Jasleen Ahuja C.,12,13,10,17,,66,Pass,Not Eligible,Normal,Normal,11.66666667
+1159,Navjot Gupta,10,12,12,10,,80,Pass,Eligible,Normal,Normal,11.33333333
+1160,Atharv Malhotra,9,14,14,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1161,Shaurya Bansal A.,19,16,18,13,,74,Pass,Not Eligible,Normal,Top,17.66666667
+1162,Aadhya Mishra P.,14,11,16,1,,98,Pass,Eligible,Normal,Top,13.66666667
+1163,Fatima Joshi C.,9,15,15,0,,100,Pass,Eligible,Normal,Top,13
+1164,Kabir Gupta K.,6,5,8,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1165,Fatima Aggarwal A.,1,3,5,3,,94,Fail,Not Eligible,Weak,Normal,3
+1166,Reyansh Kaur C.,13,15,14,0,,100,Pass,Eligible,Normal,Normal,14
+1167,Mohammed D'Souza P.,16,13,10,3,,94,Pass,Eligible,Normal,Normal,13
+1168,Baljit Nair,7,4,4,7,,86,Fail,Not Eligible,Weak,Normal,5
+1169,Akash Singh,14,9,14,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1170,Rehan Singh,14,12,11,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1171,Riya Hussain,8,5,8,17,,66,Fail,Not Eligible,Weak,Normal,7
+1172,Sumit Thakur,8,9,6,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+1173,Aditya Ansari C.,8,15,14,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1174,Ananya Nair B.,16,15,12,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+1175,Karan Joshi,10,6,5,1,,98,Fail,Not Eligible,Weak,Normal,7
+1176,Zoya Brar,16,14,13,2,,96,Pass,Eligible,Normal,Normal,14.33333333
+1177,Ishaan Saini,7,10,8,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+1178,Neha Malhotra,14,13,14,4,,92,Pass,Eligible,Normal,Normal,13.66666667
+1179,Neha Qureshi K.,16,15,14,13,,74,Pass,Not Eligible,Normal,Normal,15
+1180,Jaspreet Qureshi R.,15,11,13,3,,94,Pass,Eligible,Normal,Normal,13
+1181,Krishna Chaudhary C.,12,12,16,2,,96,Pass,Eligible,Normal,Top,13.33333333
+1182,Baljit Mehta,14,10,8,3,,94,Fail,Not Eligible,Weak,Normal,10.66666667
+1183,Simran Brar,9,7,9,1,,98,Fail,Not Eligible,Weak,Normal,8.333333333
+1184,Krishna Lal P.,11,11,14,0,,100,Pass,Eligible,Normal,Normal,12
+1185,Kabir Gill,18,16,18,4,,92,Pass,Eligible,Normal,Top,17.33333333
+1186,Riya Fernandes,15,16,16,2,,96,Pass,Eligible,Normal,Top,15.66666667
+1187,Aliya Nair B.,15,14,12,2,,96,Pass,Eligible,Normal,Normal,13.66666667
+1188,Aarav Sharma,18,15,12,0,,100,Pass,Eligible,Normal,Normal,15
+1189,Harpreet Dhillon R.,8,9,8,4,,92,Fail,Not Eligible,Weak,Normal,8.333333333
+1190,Jasleen Saini,17,17,17,0,,100,Pass,Eligible,Normal,Top,17
+1191,Atharv Sharma,16,13,10,1,,98,Pass,Eligible,Normal,Normal,13
+1192,Sumit Shah R.,17,20,20,1,,98,Pass,Eligible,Normal,Top,19
+1193,Saanvi Lal K.,11,12,10,6,,88,Pass,Eligible,Normal,Normal,11
+1194,Kavya Aggarwal K.,12,18,14,1,,98,Pass,Eligible,Normal,Normal,14.66666667
+1195,Baljit Gill,14,14,16,9,,82,Pass,Eligible,Normal,Top,14.66666667
+1196,Tanya Bajaj P.,14,16,15,0,,100,Pass,Eligible,Normal,Top,15
+1197,Priya Aggarwal P.,9,10,8,6,,88,Fail,Not Eligible,Weak,Normal,9
+1198,Jaspreet Verma,8,9,12,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+1199,Fatima Ansari K.,14,14,17,5,,90,Pass,Eligible,Normal,Top,15
+1200,Aarav Joshi,9,9,12,2,,96,Pass,Eligible,Normal,Normal,10
+1201,Rahul Jain,12,16,12,10,,80,Pass,Eligible,Normal,Normal,13.33333333
+1202,Meera Hussain,20,20,20,7,,86,Pass,Eligible,Normal,Top,20
+1203,Zoya Joshi,11,6,12,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+1204,Rohan Joshi,10,12,8,7,,86,Fail,Not Eligible,Weak,Normal,10
+1205,Gurpreet Chopra,9,13,11,2,,96,Pass,Eligible,Normal,Normal,11
+1206,Mohammed Nair,20,20,16,8,,84,Pass,Eligible,Normal,Top,18.66666667
+1207,Myra Brar,15,13,17,1,,98,Pass,Eligible,Normal,Top,15
+1208,Myra Khanna,16,9,16,1,,98,Pass,Eligible,Normal,Top,13.66666667
+1209,Reyansh Sheikh S.,7,1,7,8,,84,Fail,Not Eligible,Weak,Normal,5
+1210,Imran Fernandes,8,8,5,8,,84,Fail,Not Eligible,Weak,Normal,7
+1211,Vivaan Jain,19,15,18,0,,100,Pass,Eligible,Normal,Top,17.33333333
+1212,Aadhya Hussain,15,19,20,6,,88,Pass,Eligible,Normal,Top,18
+1213,Ishaan Shah,7,6,6,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1214,Sneha Lal S.,5,7,9,2,,96,Fail,Not Eligible,Weak,Normal,7
+1215,Simran Joshi,18,17,18,4,,92,Pass,Eligible,Normal,Top,17.66666667
+1216,Siddharth Shah S.,17,18,20,7,,86,Pass,Eligible,Normal,Top,18.33333333
+1217,Atharv Brar K.,20,20,20,14,,72,Pass,Not Eligible,Normal,Top,20
+1218,Kavya Shah,10,3,10,14,,72,Pass,Not Eligible,Normal,Normal,7.666666667
+1219,Krishna Arora C.,6,2,6,7,,86,Fail,Not Eligible,Weak,Normal,4.666666667
+1220,Nikhil Ansari B.,17,12,18,17,,66,Pass,Not Eligible,Normal,Top,15.66666667
+1221,Sneha Gill R.,11,10,12,0,,100,Pass,Eligible,Normal,Normal,11
+1222,Diya Bhatia P.,1,5,6,5,,90,Fail,Not Eligible,Weak,Normal,4
+1223,Noor Puri P.,15,14,16,7,,86,Pass,Eligible,Normal,Top,15
+1224,Vivaan Puri,5,8,4,3,,94,Fail,Not Eligible,Weak,Normal,5.666666667
+1225,Manpreet Saxena,12,17,16,7,,86,Pass,Eligible,Normal,Top,15
+1226,Mohammed Verma,13,20,16,1,,98,Pass,Eligible,Normal,Top,16.33333333
+1227,Deepika Chopra,7,6,8,1,,98,Fail,Not Eligible,Weak,Normal,7
+1228,Simran Khanna,0,0,0,2,,96,Fail,Not Eligible,Weak,Normal,0
+1229,Baljit D'Souza,13,19,15,2,,96,Pass,Eligible,Normal,Top,15.66666667
+1230,Aadhya Khan,15,10,14,3,,94,Pass,Eligible,Normal,Normal,13
+1231,Siddharth Singh,12,10,14,0,,100,Pass,Eligible,Normal,Normal,12
+1232,Komal Brar,19,18,16,0,,100,Pass,Eligible,Normal,Top,17.66666667
+1233,Neha Patel,6,11,10,4,,92,Pass,Eligible,Normal,Normal,9
+1234,Jaspreet Lal K.,15,12,16,5,,90,Pass,Eligible,Normal,Top,14.33333333
+1235,Kavya Sheikh K.,9,9,13,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+1236,Komal Dhillon,5,11,12,0,,100,Pass,Eligible,Normal,Normal,9.333333333
+1237,Karan Dhillon K.,15,15,12,4,,92,Pass,Eligible,Normal,Normal,14
+1238,Sneha Kaur,9,13,11,0,,100,Pass,Eligible,Normal,Normal,11
+1239,Saanvi Saini,13,8,8,7,,86,Fail,Not Eligible,Weak,Normal,9.666666667
+1240,Sneha Mehta C.,15,15,13,8,,84,Pass,Eligible,Normal,Normal,14.33333333
+1241,Gurpreet Sharma,17,10,16,3,,94,Pass,Eligible,Normal,Top,14.33333333
+1242,Saanvi Kohli K.,13,16,18,8,,84,Pass,Eligible,Normal,Top,15.66666667
+1243,Imran Anand,15,16,18,5,,90,Pass,Eligible,Normal,Top,16.33333333
+1244,Reyansh Thomas,12,10,13,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1245,Fatima Gill,13,14,14,5,,90,Pass,Eligible,Normal,Normal,13.66666667
+1246,Yusuf Joshi,15,9,12,4,,92,Pass,Eligible,Normal,Normal,12
+1247,Shaurya Ansari,10,13,8,15,,70,Fail,Not Eligible,Weak,Normal,10.33333333
+1248,Jaspreet Iyer,13,13,17,11,,78,Pass,Eligible,Normal,Top,14.33333333
+1249,Shaurya Khan,11,14,12,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+1250,Komal Bajaj,10,7,12,4,,92,Pass,Eligible,Normal,Normal,9.666666667
+1251,Priya Bajaj,17,20,20,0,,100,Pass,Eligible,Normal,Top,19
+1252,Aarav Bhatia C.,14,14,11,0,,100,Pass,Eligible,Normal,Normal,13
+1253,Ishaan Puri,12,10,9,1,,98,Fail,Not Eligible,Weak,Normal,10.33333333
+1254,Sneha Mirza,12,10,12,1,,98,Pass,Eligible,Normal,Normal,11.33333333
+1255,Komal Mehta C.,9,10,10,2,,96,Pass,Eligible,Normal,Normal,9.666666667
+1256,Aisha Kaur,11,13,11,6,,88,Pass,Eligible,Normal,Normal,11.66666667
+1257,Rajveer Yadav K.,4,7,2,1,,98,Fail,Not Eligible,Weak,Normal,4.333333333
+1258,Navjot Sandhu A.,11,7,11,5,,90,Pass,Eligible,Normal,Normal,9.666666667
+1259,Aliya Verma,12,7,8,7,,86,Fail,Not Eligible,Weak,Normal,9
+1260,Sumit Patel,19,20,20,0,,100,Pass,Eligible,Normal,Top,19.66666667
+1261,Amit Jain,14,19,14,7,,86,Pass,Eligible,Normal,Normal,15.66666667
+1262,Manpreet Brar,20,20,16,0,,100,Pass,Eligible,Normal,Top,18.66666667
+1263,Riya Thakur,6,5,8,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+1264,Ananya Mirza,20,20,19,4,,92,Pass,Eligible,Normal,Top,19.66666667
+1265,Simran Saxena,19,15,17,0,,100,Pass,Eligible,Normal,Top,17
+1266,Pooja Kaur S.,11,17,14,10,,80,Pass,Eligible,Normal,Normal,14
+1267,Karan Thakur P.,17,16,16,19,,62,Pass,Not Eligible,Normal,Top,16.33333333
+1268,Komal Sidhu C.,9,12,12,1,,98,Pass,Eligible,Normal,Normal,11
+1269,Mandeep Arora,20,14,20,0,,100,Pass,Eligible,Normal,Top,18
+1270,Arjun Mirza,10,14,16,11,,78,Pass,Eligible,Normal,Top,13.33333333
+1271,Komal Aggarwal,15,9,16,0,,100,Pass,Eligible,Normal,Top,13.33333333
+1272,Imran Khan,6,3,6,17,,66,Fail,Not Eligible,Weak,Normal,5
+1273,Ira Anand,13,6,6,3,,94,Fail,Not Eligible,Weak,Normal,8.333333333
+1274,Rehan Iyer,14,10,11,6,,88,Pass,Eligible,Normal,Normal,11.66666667
+1275,Lakshmi Tiwari,7,6,6,8,,84,Fail,Not Eligible,Weak,Normal,6.333333333
+1276,Rahul Rao,6,7,2,1,,98,Fail,Not Eligible,Weak,Normal,5
+1277,Fatima Hussain,9,13,8,10,,80,Fail,Not Eligible,Weak,Normal,10
+1278,Baljit Jain K.,7,13,9,5,,90,Fail,Not Eligible,Weak,Normal,9.666666667
+1279,Baljit Mirza,6,7,4,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+1280,Rehan Kohli S.,5,11,8,1,,98,Fail,Not Eligible,Weak,Normal,8
+1281,Akash Verma,19,18,20,10,,80,Pass,Eligible,Normal,Top,19
+1282,Arjun Brar,13,7,11,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+1283,Sneha Tiwari,15,16,20,7,,86,Pass,Eligible,Normal,Top,17
+1284,Noor Thomas,13,11,12,12,,76,Pass,Eligible,Normal,Normal,12
+1285,Manpreet Sidhu,9,7,4,23,,54,Fail,Not Eligible,Weak,Normal,6.666666667
+1286,Rahul Sheikh,15,12,12,1,,98,Pass,Eligible,Normal,Normal,13
+1287,Myra Chopra,14,20,19,8,,84,Pass,Eligible,Normal,Top,17.66666667
+1288,Rajveer Qureshi C.,17,14,14,0,,100,Pass,Eligible,Normal,Normal,15
+1289,Siddharth Arora,16,14,12,7,,86,Pass,Eligible,Normal,Normal,14
+1290,Jasleen Sidhu,8,2,8,4,,92,Fail,Not Eligible,Weak,Normal,6
+1291,Krishna Mehta,18,12,13,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+1292,Zoya Sidhu,6,9,10,0,,100,Pass,Eligible,Normal,Normal,8.333333333
+1293,Akash Mehta P.,19,16,20,1,,98,Pass,Eligible,Normal,Top,18.33333333
+1294,Mandeep Khan,15,10,16,2,,96,Pass,Eligible,Normal,Top,13.66666667
+1295,Farhan Brar,15,12,16,3,,94,Pass,Eligible,Normal,Top,14.33333333
+1296,Rajveer Iyer,5,5,1,4,,92,Fail,Not Eligible,Weak,Normal,3.666666667
+1297,Vihaan Bajaj,13,10,16,1,,98,Pass,Eligible,Normal,Top,13
+1298,Sneha Chaudhary,11,12,10,1,,98,Pass,Eligible,Normal,Normal,11
+1299,Zoya Gupta,15,19,18,1,,98,Pass,Eligible,Normal,Top,17.33333333
+1300,Noor Puri S.,11,11,14,1,,98,Pass,Eligible,Normal,Normal,12
+1301,Myra Saxena C.,18,14,12,1,,98,Pass,Eligible,Normal,Normal,14.66666667
+1302,Aisha Sethi S.,8,13,12,1,,98,Pass,Eligible,Normal,Normal,11
+1303,Rohan Qureshi B.,14,15,18,4,,92,Pass,Eligible,Normal,Top,15.66666667
+1304,Myra Bajaj,9,9,9,2,,96,Fail,Not Eligible,Weak,Normal,9
+1305,Mohammed Singh,1,7,3,12,,76,Fail,Not Eligible,Weak,Normal,3.666666667
+1306,Amit Rao,16,13,18,4,,92,Pass,Eligible,Normal,Top,15.66666667
+1307,Siddharth Chaudhary R.,15,14,14,2,,96,Pass,Eligible,Normal,Normal,14.33333333
+1308,Aisha Sharma,3,0,0,2,,96,Fail,Not Eligible,Weak,Normal,1
+1309,Navjot Kaur,16,15,12,18,,64,Pass,Not Eligible,Normal,Normal,14.33333333
+1310,Rohan Iyer C.,13,14,14,6,,88,Pass,Eligible,Normal,Normal,13.66666667
+1311,Myra Sethi B.,15,12,10,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1312,Akash Patel,12,9,12,13,,74,Pass,Not Eligible,Normal,Normal,11
+1313,Saanvi Dhillon,14,10,16,18,,64,Pass,Not Eligible,Normal,Top,13.33333333
+1314,Jasleen Brar,20,16,15,0,,100,Pass,Eligible,Normal,Top,17
+1315,Rehan Patel,12,13,14,4,,92,Pass,Eligible,Normal,Normal,13
+1316,Amit Yadav,6,8,11,1,,98,Pass,Eligible,Normal,Normal,8.333333333
+1317,Reyansh Bansal,11,10,14,17,,66,Pass,Not Eligible,Normal,Normal,11.66666667
+1318,Noor Aggarwal,15,14,18,7,,86,Pass,Eligible,Normal,Top,15.66666667
+1319,Jasleen Kapoor,16,18,18,3,,94,Pass,Eligible,Normal,Top,17.33333333
+1320,Riya Nair,14,16,19,5,,90,Pass,Eligible,Normal,Top,16.33333333
+1321,Komal Aggarwal K.,14,7,10,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+1322,Rohan Sidhu,19,15,19,1,,98,Pass,Eligible,Normal,Top,17.66666667
+1323,Neha Ahuja,2,3,6,0,,100,Fail,Not Eligible,Weak,Normal,3.666666667
+1324,Lakshmi Malhotra,6,10,12,2,,96,Pass,Eligible,Normal,Normal,9.333333333
+1325,Rajveer Gupta,6,9,10,2,,96,Pass,Eligible,Normal,Normal,8.333333333
+1326,Anika Aggarwal,12,13,14,0,,100,Pass,Eligible,Normal,Normal,13
+1327,Kavya Rao,8,11,14,3,,94,Pass,Eligible,Normal,Normal,11
+1328,Sumit Malhotra,16,13,14,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+1329,Vihaan Saini A.,10,9,10,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+1330,Aisha Lal R.,13,10,10,6,,88,Pass,Eligible,Normal,Normal,11
+1331,Atharv Fernandes,9,6,8,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+1332,Aarohi Gill K.,9,2,8,5,,90,Fail,Not Eligible,Weak,Normal,6.333333333
+1333,Lakshmi Shah,16,13,18,1,,98,Pass,Eligible,Normal,Top,15.66666667
+1334,Rajveer Sethi S.,9,12,12,7,,86,Pass,Eligible,Normal,Normal,11
+1335,Pari Iyer,2,1,4,2,,96,Fail,Not Eligible,Weak,Normal,2.333333333
+1336,Navjot Verma C.,14,14,14,14,,72,Pass,Not Eligible,Normal,Normal,14
+1337,Arjun Aggarwal,13,13,15,2,,96,Pass,Eligible,Normal,Top,13.66666667
+1338,Lakshmi Gill,7,8,8,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+1339,Aarav Kohli,12,15,16,19,,62,Pass,Not Eligible,Normal,Top,14.33333333
+1340,Karan Gill,0,6,5,1,,98,Fail,Not Eligible,Weak,Normal,3.666666667
+1341,Ishaan Arora,6,4,3,0,,100,Fail,Not Eligible,Weak,Normal,4.333333333
+1342,Navjot Nair,7,13,6,1,,98,Fail,Not Eligible,Weak,Normal,8.666666667
+1343,Vihaan Ahuja C.,13,9,14,0,,100,Pass,Eligible,Normal,Normal,12
+1344,Jaspreet Sharma,13,16,16,2,,96,Pass,Eligible,Normal,Top,15
+1345,Shaurya Patel,4,9,6,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+1346,Karan Chopra,10,13,10,4,,92,Pass,Eligible,Normal,Normal,11
+1347,Saanvi Bajaj B.,4,4,0,23,,54,Fail,Not Eligible,Weak,Normal,2.666666667
+1348,Kavya Kapoor,14,13,12,3,,94,Pass,Eligible,Normal,Normal,13
+1349,Aliya Kohli,16,11,10,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+1350,Noor Dhillon C.,10,8,11,4,,92,Pass,Eligible,Normal,Normal,9.666666667
+1351,Zoya Nair K.,14,14,17,2,,96,Pass,Eligible,Normal,Top,15
+1352,Nikhil Nair,20,17,20,5,,90,Pass,Eligible,Normal,Top,19
+1353,Vivaan Yadav,15,17,16,5,,90,Pass,Eligible,Normal,Top,16
+1354,Vihaan Sheikh R.,12,9,14,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1355,Lakshmi Sethi,17,11,18,7,,86,Pass,Eligible,Normal,Top,15.33333333
+1356,Pari Sandhu K.,12,14,12,3,,94,Pass,Eligible,Normal,Normal,12.66666667
+1357,Riya Verma,19,20,20,2,,96,Pass,Eligible,Normal,Top,19.66666667
+1358,Priya Iyer,14,10,8,1,,98,Fail,Not Eligible,Weak,Normal,10.66666667
+1359,Komal Patel,8,11,6,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+1360,Nikhil Yadav,20,20,18,3,,94,Pass,Eligible,Normal,Top,19.33333333
+1361,Diya Joshi,9,10,10,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+1362,Tanya Gill,10,9,6,5,,90,Fail,Not Eligible,Weak,Normal,8.333333333
+1363,Reyansh Sidhu C.,16,18,16,2,,96,Pass,Eligible,Normal,Top,16.66666667
+1364,Aditya Qureshi S.,18,14,18,5,,90,Pass,Eligible,Normal,Top,16.66666667
+1365,Kavya Mehta,10,9,8,2,,96,Fail,Not Eligible,Weak,Normal,9
+1366,Siddharth Iyer,8,7,10,0,,100,Pass,Eligible,Normal,Normal,8.333333333
+1367,Arjun Arora,11,13,9,7,,86,Fail,Not Eligible,Weak,Normal,11
+1368,Imran Khan B.,8,4,2,2,,96,Fail,Not Eligible,Weak,Normal,4.666666667
+1369,Ishaan Bansal C.,7,13,12,13,,74,Pass,Not Eligible,Normal,Normal,10.66666667
+1370,Shaurya Rao,8,7,8,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+1371,Arjun Gill,9,14,10,0,,100,Pass,Eligible,Normal,Normal,11
+1372,Aisha Tiwari R.,12,12,8,0,,100,Fail,Not Eligible,Weak,Normal,10.66666667
+1373,Karan Sandhu,7,14,8,1,,98,Fail,Not Eligible,Weak,Normal,9.666666667
+1374,Ishaan Anand,16,19,16,2,,96,Pass,Eligible,Normal,Top,17
+1375,Amit Fernandes,17,17,14,2,,96,Pass,Eligible,Normal,Normal,16
+1376,Mandeep Bajaj,9,11,14,5,,90,Pass,Eligible,Normal,Normal,11.33333333
+1377,Rahul Jain P.,8,8,8,1,,98,Fail,Not Eligible,Weak,Normal,8
+1378,Neha Fernandes B.,12,8,6,0,,100,Fail,Not Eligible,Weak,Normal,8.666666667
+1379,Gurpreet Saxena,15,9,11,12,,76,Pass,Eligible,Normal,Normal,11.66666667
+1380,Mandeep Sidhu R.,14,13,14,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+1381,Farhan Fernandes,19,19,15,1,,98,Pass,Eligible,Normal,Top,17.66666667
+1382,Meera Arora,12,12,11,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+1383,Aliya Khan,20,18,20,3,,94,Pass,Eligible,Normal,Top,19.33333333
+1384,Kabir Sidhu,13,7,7,10,,80,Fail,Not Eligible,Weak,Normal,9
+1385,Vihaan Iyer A.,8,8,5,0,,100,Fail,Not Eligible,Weak,Normal,7
+1386,Navjot Reddy B.,11,7,11,6,,88,Pass,Eligible,Normal,Normal,9.666666667
+1387,Saanvi Joshi R.,14,12,13,1,,98,Pass,Eligible,Normal,Normal,13
+1388,Diya Chaudhary,13,17,17,2,,96,Pass,Eligible,Normal,Top,15.66666667
+1389,Harpreet Sidhu,6,4,8,0,,100,Fail,Not Eligible,Weak,Normal,6
+1390,Ira Brar S.,11,14,16,0,,100,Pass,Eligible,Normal,Top,13.66666667
+1391,Meera Nair,11,11,13,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+1392,Atharv Hussain K.,14,14,13,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+1393,Yusuf Jain,11,13,14,17,,66,Pass,Not Eligible,Normal,Normal,12.66666667
+1394,Anika Ahuja,7,7,4,2,,96,Fail,Not Eligible,Weak,Normal,6
+1395,Vivaan Kaur,5,9,7,7,,86,Fail,Not Eligible,Weak,Normal,7
+1396,Lakshmi Thomas,14,19,20,5,,90,Pass,Eligible,Normal,Top,17.66666667
+1397,Anika Sheikh A.,8,5,6,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+1398,Aliya Saini R.,6,0,1,1,,98,Fail,Not Eligible,Weak,Normal,2.333333333
+1399,Riya Mirza B.,13,9,7,0,,100,Fail,Not Eligible,Weak,Normal,9.666666667
+1400,Krishna Ansari,19,19,20,6,,88,Pass,Eligible,Normal,Top,19.33333333
+1401,Fatima Malhotra P.,17,20,18,5,,90,Pass,Eligible,Normal,Top,18.33333333
+1402,Simran Puri,9,9,9,6,,88,Fail,Not Eligible,Weak,Normal,9
+1403,Lakshmi Thomas S.,20,18,17,1,,98,Pass,Eligible,Normal,Top,18.33333333
+1404,Karan D'Souza,15,15,11,21,,58,Pass,Not Eligible,Normal,Normal,13.66666667
+1405,Aisha Aggarwal A.,17,20,20,5,,90,Pass,Eligible,Normal,Top,19
+1406,Meera Brar B.,14,17,14,6,,88,Pass,Eligible,Normal,Normal,15
+1407,Rohan Aggarwal B.,10,8,7,1,,98,Fail,Not Eligible,Weak,Normal,8.333333333
+1408,Tanya Nair,14,10,12,20,,60,Pass,Not Eligible,Normal,Normal,12
+1409,Yusuf Sandhu,0,1,0,1,,98,Fail,Not Eligible,Weak,Normal,0.333333333
+1410,Ira Kaur,14,12,14,0,,100,Pass,Eligible,Normal,Normal,13.33333333
+1411,Siddharth Chaudhary K.,8,11,6,5,,90,Fail,Not Eligible,Weak,Normal,8.333333333
+1412,Farhan Gupta A.,8,14,7,2,,96,Fail,Not Eligible,Weak,Normal,9.666666667
+1413,Jaspreet Fernandes C.,15,18,18,2,,96,Pass,Eligible,Normal,Top,17
+1414,Noor Arora,9,9,10,5,,90,Pass,Eligible,Normal,Normal,9.333333333
+1415,Ira Thakur A.,20,17,14,3,,94,Pass,Eligible,Normal,Normal,17
+1416,Pooja Gill,12,8,6,4,,92,Fail,Not Eligible,Weak,Normal,8.666666667
+1417,Yusuf Bhatia,13,9,12,3,,94,Pass,Eligible,Normal,Normal,11.33333333
+1418,Akash Khan,20,20,20,2,,96,Pass,Eligible,Normal,Top,20
+1419,Rohan Sharma R.,16,20,14,17,,66,Pass,Not Eligible,Normal,Normal,16.66666667
+1420,Tanya Bansal,11,12,10,4,,92,Pass,Eligible,Normal,Normal,11
+1421,Priya D'Souza P.,13,10,14,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+1422,Rohan Hussain,6,12,13,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+1423,Gurpreet Malhotra,11,13,10,11,,78,Pass,Eligible,Normal,Normal,11.33333333
+1424,Shaurya Chaudhary,19,20,18,1,,98,Pass,Eligible,Normal,Top,19
+1425,Mohammed Fernandes,15,20,14,0,,100,Pass,Eligible,Normal,Normal,16.33333333
+1426,Rehan Bansal K.,12,9,10,6,,88,Pass,Eligible,Normal,Normal,10.33333333
+1427,Nikhil Chaudhary,19,15,20,5,,90,Pass,Eligible,Normal,Top,18
+1428,Gurpreet Malhotra S.,12,11,10,13,,74,Pass,Not Eligible,Normal,Normal,11
+1429,Deepika Anand,17,17,20,16,,68,Pass,Not Eligible,Normal,Top,18
+1430,Neha Rao,11,13,9,1,,98,Fail,Not Eligible,Weak,Normal,11
+1431,Shaurya Malhotra C.,13,8,12,0,,100,Pass,Eligible,Normal,Normal,11
+1432,Pari Ahuja P.,4,0,2,0,,100,Fail,Not Eligible,Weak,Normal,2
+1433,Manpreet Iyer,17,19,16,3,,94,Pass,Eligible,Normal,Top,17.33333333
+1434,Mandeep Bajaj B.,0,4,0,3,,94,Fail,Not Eligible,Weak,Normal,1.333333333
+1435,Riya Bansal,20,17,20,5,,90,Pass,Eligible,Normal,Top,19
+1436,Reyansh Anand C.,17,15,17,1,,98,Pass,Eligible,Normal,Top,16.33333333
+1437,Pooja Kaur C.,18,17,20,1,,98,Pass,Eligible,Normal,Top,18.33333333
+1438,Ira Mehta,14,12,11,8,,84,Pass,Eligible,Normal,Normal,12.33333333
+1439,Karan Thomas,16,10,11,9,,82,Pass,Eligible,Normal,Normal,12.33333333
+1440,Meera Gill,9,8,4,3,,94,Fail,Not Eligible,Weak,Normal,7
+1441,Myra Brar R.,8,10,6,3,,94,Fail,Not Eligible,Weak,Normal,8
+1442,Aadhya Saxena,14,11,16,2,,96,Pass,Eligible,Normal,Top,13.66666667
+1443,Atharv Bansal S.,11,14,16,5,,90,Pass,Eligible,Normal,Top,13.66666667
+1444,Baljit Patel,3,6,4,11,,78,Fail,Not Eligible,Weak,Normal,4.333333333
+1445,Karan Reddy,14,8,12,6,,88,Pass,Eligible,Normal,Normal,11.33333333
+1446,Baljit Singh,11,7,11,15,,70,Pass,Not Eligible,Normal,Normal,9.666666667
+1447,Neha Mirza,14,18,19,0,,100,Pass,Eligible,Normal,Top,17
+1448,Aditya Kaur,4,4,6,17,,66,Fail,Not Eligible,Weak,Normal,4.666666667
+1449,Amit Thomas K.,12,15,14,5,,90,Pass,Eligible,Normal,Normal,13.66666667
+1450,Kabir Ansari,16,16,13,7,,86,Pass,Eligible,Normal,Normal,15
+1451,Yusuf Ansari K.,10,7,6,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+1452,Shaurya Aggarwal,20,20,19,0,,100,Pass,Eligible,Normal,Top,19.66666667
+1453,Baljit Kohli,2,3,4,3,,94,Fail,Not Eligible,Weak,Normal,3
+1454,Sumit Sheikh,12,12,10,0,,100,Pass,Eligible,Normal,Normal,11.33333333
+1455,Vihaan Hussain,16,20,14,2,,96,Pass,Eligible,Normal,Normal,16.66666667
+1456,Aisha Puri S.,10,11,14,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+1457,Imran Bajaj P.,7,9,5,0,,100,Fail,Not Eligible,Weak,Normal,7
+1458,Mandeep Sheikh B.,1,8,8,8,,84,Fail,Not Eligible,Weak,Normal,5.666666667
+1459,Shaurya Gupta,11,10,14,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+1460,Lakshmi Gupta A.,11,18,14,2,,96,Pass,Eligible,Normal,Normal,14.33333333
+1461,Manpreet Joshi K.,16,18,13,14,,72,Pass,Not Eligible,Normal,Normal,15.66666667
+1462,Jaspreet Saxena,13,15,17,0,,100,Pass,Eligible,Normal,Top,15
+1463,Gurpreet Sheikh C.,0,4,6,1,,98,Fail,Not Eligible,Weak,Normal,3.333333333
+1464,Ishaan Khan,13,6,8,0,,100,Fail,Not Eligible,Weak,Normal,9
+1465,Reyansh Chopra,11,17,13,4,,92,Pass,Eligible,Normal,Normal,13.66666667
+1466,Diya Patel,11,11,8,3,,94,Fail,Not Eligible,Weak,Normal,10
+1467,Ananya Ahuja,10,7,8,5,,90,Fail,Not Eligible,Weak,Normal,8.333333333
+1468,Pooja Shah P.,7,6,6,26,,48,Fail,Not Eligible,Weak,Normal,6.333333333
+1469,Pooja Ansari B.,12,14,11,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1470,Reyansh Bansal S.,6,8,3,16,,68,Fail,Not Eligible,Weak,Normal,5.666666667
+1471,Siddharth Kapoor,13,15,16,0,,100,Pass,Eligible,Normal,Top,14.66666667
+1472,Amit Malhotra,16,18,17,0,,100,Pass,Eligible,Normal,Top,17
+1473,Zoya Rao,9,13,8,7,,86,Fail,Not Eligible,Weak,Normal,10
+1474,Shaurya Nair,14,13,16,0,,100,Pass,Eligible,Normal,Top,14.33333333
+1475,Aarohi Sheikh,7,5,2,0,,100,Fail,Not Eligible,Weak,Normal,4.666666667
+1476,Lakshmi Ahuja,8,11,14,4,,92,Pass,Eligible,Normal,Normal,11
+1477,Noor Gill,6,13,8,5,,90,Fail,Not Eligible,Weak,Normal,9
+1478,Reyansh Ahuja,13,12,8,12,,76,Fail,Not Eligible,Weak,Normal,11
+1479,Amit Saini,12,13,16,1,,98,Pass,Eligible,Normal,Top,13.66666667
+1480,Aarohi Dhillon,9,8,8,15,,70,Fail,Not Eligible,Weak,Normal,8.333333333
+1481,Jaspreet Hussain,16,14,15,2,,96,Pass,Eligible,Normal,Top,15
+1482,Pari Malhotra,8,3,2,6,,88,Fail,Not Eligible,Weak,Normal,4.333333333
+1483,Krishna Joshi P.,19,20,16,16,,68,Pass,Not Eligible,Normal,Top,18.33333333
+1484,Neha Mirza P.,16,12,17,3,,94,Pass,Eligible,Normal,Top,15
+1485,Akash Mirza,16,12,13,12,,76,Pass,Eligible,Normal,Normal,13.66666667
+1486,Tanya Sharma,9,9,13,6,,88,Pass,Eligible,Normal,Normal,10.33333333
+1487,Siddharth D'Souza,7,2,8,16,,68,Fail,Not Eligible,Weak,Normal,5.666666667
+1488,Akash Fernandes P.,1,1,0,2,,96,Fail,Not Eligible,Weak,Normal,0.666666667
+1489,Atharv Jain C.,16,14,16,17,,66,Pass,Not Eligible,Normal,Top,15.33333333
+1490,Myra Mirza,8,14,8,1,,98,Fail,Not Eligible,Weak,Normal,10
+1491,Harpreet Saxena,13,13,12,12,,76,Pass,Eligible,Normal,Normal,12.66666667
+1492,Rehan Ansari,13,8,14,11,,78,Pass,Eligible,Normal,Normal,11.66666667
+1493,Sana Aggarwal A.,7,8,8,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+1494,Aarohi Thomas,14,18,17,0,,100,Pass,Eligible,Normal,Top,16.33333333
+1495,Neha Aggarwal,11,15,10,12,,76,Pass,Eligible,Normal,Normal,12
+1496,Arjun Shah,19,16,16,3,,94,Pass,Eligible,Normal,Top,17
+1497,Anika Chopra C.,12,9,8,22,,56,Fail,Not Eligible,Weak,Normal,9.666666667
+1498,Nikhil Sidhu,11,11,12,6,,88,Pass,Eligible,Normal,Normal,11.33333333
+1499,Arjun Khanna,13,15,14,0,,100,Pass,Eligible,Normal,Normal,14
+1500,Priya Sandhu,9,8,4,0,,100,Fail,Not Eligible,Weak,Normal,7
+1501,Rohan Chaudhary,17,20,20,3,,94,Pass,Eligible,Normal,Top,19
+1502,Zoya Mirza R.,6,9,10,3,,94,Pass,Eligible,Normal,Normal,8.333333333
+1503,Rehan D'Souza,11,11,7,0,,100,Fail,Not Eligible,Weak,Normal,9.666666667
+1504,Aarohi Jain,5,7,2,5,,90,Fail,Not Eligible,Weak,Normal,4.666666667
+1505,Myra Brar P.,10,11,14,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+1506,Neha Yadav,8,5,10,1,,98,Pass,Eligible,Normal,Normal,7.666666667
+1507,Diya Lal A.,18,20,18,3,,94,Pass,Eligible,Normal,Top,18.66666667
+1508,Farhan Singh,3,5,2,1,,98,Fail,Not Eligible,Weak,Normal,3.333333333
+1509,Sana Bajaj,7,8,10,0,,100,Pass,Eligible,Normal,Normal,8.333333333
+1510,Rohan Shah K.,7,9,5,9,,82,Fail,Not Eligible,Weak,Normal,7
+1511,Ira Sandhu P.,7,8,8,2,,96,Fail,Not Eligible,Weak,Normal,7.666666667
+1512,Aditya Jain,17,13,15,0,,100,Pass,Eligible,Normal,Top,15
+1513,Anika Tiwari,16,19,14,1,,98,Pass,Eligible,Normal,Normal,16.33333333
+1514,Arjun Mehta,11,10,10,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+1515,Diya Anand A.,9,10,10,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+1516,Ishaan Khan A.,15,17,14,2,,96,Pass,Eligible,Normal,Normal,15.33333333
+1517,Tanya Saini,12,12,11,5,,90,Pass,Eligible,Normal,Normal,11.66666667
+1518,Karan Bajaj K.,3,3,1,4,,92,Fail,Not Eligible,Weak,Normal,2.333333333
+1519,Mandeep Kaur,20,19,18,6,,88,Pass,Eligible,Normal,Top,19
+1520,Rehan Singh A.,15,15,15,6,,88,Pass,Eligible,Normal,Top,15
+1521,Lakshmi Iyer,7,8,10,3,,94,Pass,Eligible,Normal,Normal,8.333333333
+1522,Ananya Fernandes,14,15,16,11,,78,Pass,Eligible,Normal,Top,15
+1523,Kavya Qureshi R.,15,17,20,13,,74,Pass,Not Eligible,Normal,Top,17.33333333
+1524,Simran Verma,13,15,12,1,,98,Pass,Eligible,Normal,Normal,13.33333333
+1525,Baljit Mehta S.,17,16,20,5,,90,Pass,Eligible,Normal,Top,17.66666667
+1526,Yusuf Jain A.,9,14,16,2,,96,Pass,Eligible,Normal,Top,13
+1527,Deepika Ahuja,7,5,4,4,,92,Fail,Not Eligible,Weak,Normal,5.333333333
+1528,Rajveer Sheikh,10,17,16,3,,94,Pass,Eligible,Normal,Top,14.33333333
+1529,Meera Bhatia C.,13,11,16,0,,100,Pass,Eligible,Normal,Top,13.33333333
+1530,Rahul Gupta P.,12,14,9,5,,90,Fail,Not Eligible,Weak,Normal,11.66666667
+1531,Noor Tiwari,17,10,12,22,,56,Pass,Not Eligible,Normal,Normal,13
+1532,Karan Puri,7,6,8,5,,90,Fail,Not Eligible,Weak,Normal,7
+1533,Anika Bansal A.,19,18,20,11,,78,Pass,Eligible,Normal,Top,19
+1534,Aadhya Bansal A.,11,5,9,1,,98,Fail,Not Eligible,Weak,Normal,8.333333333
+1535,Diya Nair,13,8,12,14,,72,Pass,Not Eligible,Normal,Normal,11
+1536,Ananya Qureshi,14,16,14,8,,84,Pass,Eligible,Normal,Normal,14.66666667
+1537,Rahul Bansal,14,13,12,2,,96,Pass,Eligible,Normal,Normal,13
+1538,Meera Thomas,17,18,16,11,,78,Pass,Eligible,Normal,Top,17
+1539,Krishna Aggarwal B.,2,3,6,14,,72,Fail,Not Eligible,Weak,Normal,3.666666667
+1540,Kabir Ansari C.,10,13,10,10,,80,Pass,Eligible,Normal,Normal,11
+1541,Aisha Gill R.,7,12,8,3,,94,Fail,Not Eligible,Weak,Normal,9
+1542,Sumit Gill,8,15,10,6,,88,Pass,Eligible,Normal,Normal,11
+1543,Zoya Sharma,5,5,1,7,,86,Fail,Not Eligible,Weak,Normal,3.666666667
+1544,Sumit Gupta B.,7,6,6,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+1545,Amit Anand A.,15,9,16,6,,88,Pass,Eligible,Normal,Top,13.33333333
+1546,Myra Hussain,8,10,7,3,,94,Fail,Not Eligible,Weak,Normal,8.333333333
+1547,Baljit Sidhu S.,11,12,8,3,,94,Fail,Not Eligible,Weak,Normal,10.33333333
+1548,Diya Qureshi,16,12,10,8,,84,Pass,Eligible,Normal,Normal,12.66666667
+1549,Ishaan Puri C.,19,17,14,12,,76,Pass,Eligible,Normal,Normal,16.66666667
+1550,Aarav Rao K.,17,15,17,5,,90,Pass,Eligible,Normal,Top,16.33333333
+1551,Rahul Mirza K.,6,12,7,23,,54,Fail,Not Eligible,Weak,Normal,8.333333333
+1552,Rahul Singh,4,6,2,4,,92,Fail,Not Eligible,Weak,Normal,4
+1553,Shaurya Saini,17,18,16,2,,96,Pass,Eligible,Normal,Top,17
+1554,Myra Anand,5,9,5,11,,78,Fail,Not Eligible,Weak,Normal,6.333333333
+1555,Akash Chopra,6,9,10,5,,90,Pass,Eligible,Normal,Normal,8.333333333
+1556,Rehan Mishra S.,11,6,4,9,,82,Fail,Not Eligible,Weak,Normal,7
+1557,Reyansh Lal,9,12,14,8,,84,Pass,Eligible,Normal,Normal,11.66666667
+1558,Shaurya Kohli K.,10,8,7,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+1559,Atharv Nair S.,9,12,12,4,,92,Pass,Eligible,Normal,Normal,11
+1560,Amit Arora,12,13,14,2,,96,Pass,Eligible,Normal,Normal,13
+1561,Gurpreet Puri,9,5,9,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+1562,Komal Sandhu,11,9,7,1,,98,Fail,Not Eligible,Weak,Normal,9
+1563,Arjun Reddy,13,15,12,12,,76,Pass,Eligible,Normal,Normal,13.33333333
+1564,Aditya Khanna,10,9,10,3,,94,Pass,Eligible,Normal,Normal,9.666666667
+1565,Imran Sethi,18,19,18,0,,100,Pass,Eligible,Normal,Top,18.33333333
+1566,Atharv Kaur,12,8,12,6,,88,Pass,Eligible,Normal,Normal,10.66666667
+1567,Pooja Brar,9,4,10,9,,82,Pass,Eligible,Normal,Normal,7.666666667
+1568,Yusuf Joshi A.,14,17,14,0,,100,Pass,Eligible,Normal,Normal,15
+1569,Vihaan Sharma P.,17,12,18,6,,88,Pass,Eligible,Normal,Top,15.66666667
+1570,Tanya Bhatia,10,8,12,2,,96,Pass,Eligible,Normal,Normal,10
+1571,Myra Sidhu,12,10,9,0,,100,Fail,Not Eligible,Weak,Normal,10.33333333
+1572,Sumit Gupta P.,8,3,10,0,,100,Pass,Eligible,Normal,Normal,7
+1573,Priya Brar,9,8,12,1,,98,Pass,Eligible,Normal,Normal,9.666666667
+1574,Rahul Brar,2,4,0,3,,94,Fail,Not Eligible,Weak,Normal,2
+1575,Atharv D'Souza B.,10,8,13,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+1576,Vihaan Sheikh K.,12,13,14,8,,84,Pass,Eligible,Normal,Normal,13
+1577,Mohammed Mehta,11,13,9,0,,100,Fail,Not Eligible,Weak,Normal,11
+1578,Anika Anand,9,7,4,1,,98,Fail,Not Eligible,Weak,Normal,6.666666667
+1579,Mohammed Puri,11,14,12,4,,92,Pass,Eligible,Normal,Normal,12.33333333
+1580,Amit Gupta,11,13,9,18,,64,Fail,Not Eligible,Weak,Normal,11
+1581,Baljit Gupta,2,1,2,0,,100,Fail,Not Eligible,Weak,Normal,1.666666667
+1582,Saanvi Sharma,8,9,10,3,,94,Pass,Eligible,Normal,Normal,9
+1583,Pari Fernandes,6,5,6,2,,96,Fail,Not Eligible,Weak,Normal,5.666666667
+1584,Tanya Jain,11,18,12,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+1585,Farhan Ahuja,0,3,0,0,,100,Fail,Not Eligible,Weak,Normal,1
+1586,Riya Malhotra,15,10,12,10,,80,Pass,Eligible,Normal,Normal,12.33333333
+1587,Reyansh Lal R.,18,20,20,2,,96,Pass,Eligible,Normal,Top,19.33333333
+1588,Atharv Arora C.,19,20,16,11,,78,Pass,Eligible,Normal,Top,18.33333333
+1589,Deepika Mirza,10,6,6,4,,92,Fail,Not Eligible,Weak,Normal,7.333333333
+1590,Gurpreet Singh,16,9,10,7,,86,Pass,Eligible,Normal,Normal,11.66666667
+1591,Saanvi Sethi,14,20,14,3,,94,Pass,Eligible,Normal,Normal,16
+1592,Mohammed Saxena,4,3,4,4,,92,Fail,Not Eligible,Weak,Normal,3.666666667
+1593,Aarohi Malhotra,17,17,20,19,,62,Pass,Not Eligible,Normal,Top,18
+1594,Lakshmi Sidhu,16,12,11,17,,66,Pass,Not Eligible,Normal,Normal,13
+1595,Gurpreet Gupta,9,7,11,2,,96,Pass,Eligible,Normal,Normal,9
+1596,Sana Thakur,13,15,11,5,,90,Pass,Eligible,Normal,Normal,13
+1597,Simran Sidhu,13,7,6,6,,88,Fail,Not Eligible,Weak,Normal,8.666666667
+1598,Siddharth Sheikh,20,20,16,0,,100,Pass,Eligible,Normal,Top,18.66666667
+1599,Ishaan Saxena K.,11,13,14,10,,80,Pass,Eligible,Normal,Normal,12.66666667
+1600,Nikhil Malhotra C.,15,18,20,11,,78,Pass,Eligible,Normal,Top,17.66666667
+1601,Riya Singh,17,19,17,2,,96,Pass,Eligible,Normal,Top,17.66666667
+1602,Vihaan Bansal,14,18,15,6,,88,Pass,Eligible,Normal,Top,15.66666667
+1603,Harpreet Kaur,9,14,10,5,,90,Pass,Eligible,Normal,Normal,11
+1604,Pari Kohli,10,15,8,13,,74,Fail,Not Eligible,Weak,Normal,11
+1605,Anika Brar K.,9,14,12,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+1606,Kabir Malhotra,12,11,12,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1607,Saanvi Hussain,5,7,4,8,,84,Fail,Not Eligible,Weak,Normal,5.333333333
+1608,Krishna Brar C.,16,13,12,1,,98,Pass,Eligible,Normal,Normal,13.66666667
+1609,Sneha Chaudhary K.,6,6,7,12,,76,Fail,Not Eligible,Weak,Normal,6.333333333
+1610,Baljit Ahuja S.,7,14,10,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+1611,Nikhil Bajaj,12,10,7,0,,100,Fail,Not Eligible,Weak,Normal,9.666666667
+1612,Riya Shah,9,10,6,7,,86,Fail,Not Eligible,Weak,Normal,8.333333333
+1613,Akash Sandhu,11,9,13,5,,90,Pass,Eligible,Normal,Normal,11
+1614,Rajveer Singh A.,16,17,18,5,,90,Pass,Eligible,Normal,Top,17
+1615,Deepika Joshi,7,8,4,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1616,Anika Verma,9,10,14,8,,84,Pass,Eligible,Normal,Normal,11
+1617,Shaurya Sheikh,0,2,2,2,,96,Fail,Not Eligible,Weak,Normal,1.333333333
+1618,Manpreet Brar P.,15,13,11,13,,74,Pass,Not Eligible,Normal,Normal,13
+1619,Riya Brar C.,15,16,18,1,,98,Pass,Eligible,Normal,Top,16.33333333
+1620,Nikhil Sheikh R.,17,17,14,26,,48,Pass,Not Eligible,Normal,Normal,16
+1621,Zoya Singh,12,9,14,6,,88,Pass,Eligible,Normal,Normal,11.66666667
+1622,Jasleen Puri,9,15,16,4,,92,Pass,Eligible,Normal,Top,13.33333333
+1623,Vivaan Khan C.,16,16,20,2,,96,Pass,Eligible,Normal,Top,17.33333333
+1624,Rohan Chaudhary A.,8,12,12,11,,78,Pass,Eligible,Normal,Normal,10.66666667
+1625,Sumit Hussain,11,11,15,1,,98,Pass,Eligible,Normal,Top,12.33333333
+1626,Noor Khan,6,7,8,5,,90,Fail,Not Eligible,Weak,Normal,7
+1627,Arjun Sandhu A.,13,18,16,2,,96,Pass,Eligible,Normal,Top,15.66666667
+1628,Baljit Brar,10,16,15,1,,98,Pass,Eligible,Normal,Top,13.66666667
+1629,Sumit Gill S.,20,18,20,18,,64,Pass,Not Eligible,Normal,Top,19.33333333
+1630,Kabir Gill C.,16,13,16,1,,98,Pass,Eligible,Normal,Top,15
+1631,Komal Patel P.,16,16,20,0,,100,Pass,Eligible,Normal,Top,17.33333333
+1632,Pari Reddy A.,12,11,14,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1633,Deepika Bajaj,16,12,16,0,,100,Pass,Eligible,Normal,Top,14.66666667
+1634,Meera Patel,16,17,14,1,,98,Pass,Eligible,Normal,Normal,15.66666667
+1635,Fatima Rao,8,12,10,5,,90,Pass,Eligible,Normal,Normal,10
+1636,Diya Malhotra,14,12,10,0,,100,Pass,Eligible,Normal,Normal,12
+1637,Rehan Anand,12,11,8,0,,100,Fail,Not Eligible,Weak,Normal,10.33333333
+1638,Sana Saini,16,12,16,0,,100,Pass,Eligible,Normal,Top,14.66666667
+1639,Farhan Verma,9,4,6,5,,90,Fail,Not Eligible,Weak,Normal,6.333333333
+1640,Ira Bansal,16,17,14,0,,100,Pass,Eligible,Normal,Normal,15.66666667
+1641,Arjun Nair R.,3,3,4,25,,50,Fail,Not Eligible,Weak,Normal,3.333333333
+1642,Harpreet Thakur P.,10,5,6,3,,94,Fail,Not Eligible,Weak,Normal,7
+1643,Ananya Kaur B.,8,11,8,1,,98,Fail,Not Eligible,Weak,Normal,9
+1644,Anika Kaur,6,4,6,0,,100,Fail,Not Eligible,Weak,Normal,5.333333333
+1645,Krishna Thomas,10,14,11,15,,70,Pass,Not Eligible,Normal,Normal,11.66666667
+1646,Aarohi Hussain,10,9,12,6,,88,Pass,Eligible,Normal,Normal,10.33333333
+1647,Gurpreet Brar P.,19,18,18,5,,90,Pass,Eligible,Normal,Top,18.33333333
+1648,Noor Hussain C.,8,5,6,0,,100,Fail,Not Eligible,Weak,Normal,6.333333333
+1649,Karan Thomas K.,8,7,8,4,,92,Fail,Not Eligible,Weak,Normal,7.666666667
+1650,Mandeep Ahuja,13,12,14,2,,96,Pass,Eligible,Normal,Normal,13
+1651,Amit Kapoor,4,3,6,1,,98,Fail,Not Eligible,Weak,Normal,4.333333333
+1652,Aisha Ansari,15,15,17,0,,100,Pass,Eligible,Normal,Top,15.66666667
+1653,Kabir Bansal K.,10,12,12,2,,96,Pass,Eligible,Normal,Normal,11.33333333
+1654,Deepika Bansal,5,4,6,5,,90,Fail,Not Eligible,Weak,Normal,5
+1655,Komal Arora,12,12,16,0,,100,Pass,Eligible,Normal,Top,13.33333333
+1656,Aadhya Anand,15,20,16,0,,100,Pass,Eligible,Normal,Top,17
+1657,Diya Hussain,8,2,7,5,,90,Fail,Not Eligible,Weak,Normal,5.666666667
+1658,Neha Bansal S.,5,5,4,0,,100,Fail,Not Eligible,Weak,Normal,4.666666667
+1659,Gurpreet Aggarwal A.,13,19,14,4,,92,Pass,Eligible,Normal,Normal,15.33333333
+1660,Rajveer Ahuja,9,7,8,0,,100,Fail,Not Eligible,Weak,Normal,8
+1661,Farhan Kohli,19,18,20,0,,100,Pass,Eligible,Normal,Top,19
+1662,Manpreet Bhatia,8,12,6,0,,100,Fail,Not Eligible,Weak,Normal,8.666666667
+1663,Ishaan Sandhu,14,12,15,0,,100,Pass,Eligible,Normal,Top,13.66666667
+1664,Deepika Bansal K.,9,4,8,1,,98,Fail,Not Eligible,Weak,Normal,7
+1665,Riya Aggarwal,15,19,14,0,,100,Pass,Eligible,Normal,Normal,16
+1666,Aditya Sharma,1,0,2,9,,82,Fail,Not Eligible,Weak,Normal,1
+1667,Mohammed Malhotra,14,19,12,13,,74,Pass,Not Eligible,Normal,Normal,15
+1668,Yusuf Mehta,19,16,14,0,,100,Pass,Eligible,Normal,Normal,16.33333333
+1669,Saanvi Kapoor,14,13,14,5,,90,Pass,Eligible,Normal,Normal,13.66666667
+1670,Rehan Patel P.,18,15,14,1,,98,Pass,Eligible,Normal,Normal,15.66666667
+1671,Reyansh Fernandes,4,7,2,3,,94,Fail,Not Eligible,Weak,Normal,4.333333333
+1672,Siddharth Kohli,7,10,8,1,,98,Fail,Not Eligible,Weak,Normal,8.333333333
+1673,Meera Chaudhary,11,9,11,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+1674,Yusuf Yadav,17,14,12,0,,100,Pass,Eligible,Normal,Normal,14.33333333
+1675,Gurpreet Mehta,13,15,13,3,,94,Pass,Eligible,Normal,Normal,13.66666667
+1676,Myra Reddy,20,20,20,9,,82,Pass,Eligible,Normal,Top,20
+1677,Lakshmi Chopra,13,14,10,12,,76,Pass,Eligible,Normal,Normal,12.33333333
+1678,Rahul Saini,6,9,12,1,,98,Pass,Eligible,Normal,Normal,9
+1679,Priya Iyer A.,10,8,7,3,,94,Fail,Not Eligible,Weak,Normal,8.333333333
+1680,Ishaan D'Souza,11,13,8,11,,78,Fail,Not Eligible,Weak,Normal,10.66666667
+1681,Kabir Tiwari,18,19,18,0,,100,Pass,Eligible,Normal,Top,18.33333333
+1682,Navjot Malhotra C.,13,12,10,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1683,Neha Jain C.,12,11,14,6,,88,Pass,Eligible,Normal,Normal,12.33333333
+1684,Neha Iyer,12,12,14,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+1685,Gurpreet Bhatia K.,11,10,10,0,,100,Pass,Eligible,Normal,Normal,10.33333333
+1686,Fatima Gupta,13,12,12,0,,100,Pass,Eligible,Normal,Normal,12.33333333
+1687,Ishaan Tiwari,14,14,16,2,,96,Pass,Eligible,Normal,Top,14.66666667
+1688,Rahul Thomas,20,17,20,1,,98,Pass,Eligible,Normal,Top,19
+1689,Farhan Reddy,11,10,6,0,,100,Fail,Not Eligible,Weak,Normal,9
+1690,Simran Sheikh,15,17,16,9,,82,Pass,Eligible,Normal,Top,16
+1691,Pooja Yadav,13,13,14,11,,78,Pass,Eligible,Normal,Normal,13.33333333
+1692,Reyansh Sharma R.,17,19,19,0,,100,Pass,Eligible,Normal,Top,18.33333333
+1693,Ananya Kapoor B.,9,9,12,4,,92,Pass,Eligible,Normal,Normal,10
+1694,Gurpreet Yadav,4,1,0,8,,84,Fail,Not Eligible,Weak,Normal,1.666666667
+1695,Baljit Mirza C.,12,12,9,0,,100,Fail,Not Eligible,Weak,Normal,11
+1696,Zoya D'Souza C.,7,10,10,22,,56,Pass,Not Eligible,Normal,Normal,9
+1697,Ananya Khan,5,9,7,6,,88,Fail,Not Eligible,Weak,Normal,7
+1698,Fatima Bhatia,15,15,12,1,,98,Pass,Eligible,Normal,Normal,14
+1699,Jaspreet Thomas,10,9,8,2,,96,Fail,Not Eligible,Weak,Normal,9
+1700,Aarav Yadav,11,12,12,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+1701,Krishna Iyer,12,15,18,11,,78,Pass,Eligible,Normal,Top,15
+1702,Kavya Bhatia,8,10,10,10,,80,Pass,Eligible,Normal,Normal,9.333333333
+1703,Priya Bajaj K.,13,11,16,6,,88,Pass,Eligible,Normal,Top,13.33333333
+1704,Imran Thakur,7,12,12,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+1705,Farhan Khanna C.,14,10,15,5,,90,Pass,Eligible,Normal,Top,13
+1706,Jaspreet Saxena P.,13,10,12,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+1707,Vihaan Saxena,12,10,7,3,,94,Fail,Not Eligible,Weak,Normal,9.666666667
+1708,Arjun Brar C.,14,8,7,1,,98,Fail,Not Eligible,Weak,Normal,9.666666667
+1709,Aarohi Saxena,16,17,14,15,,70,Pass,Not Eligible,Normal,Normal,15.66666667
+1710,Komal Tiwari,5,6,8,4,,92,Fail,Not Eligible,Weak,Normal,6.333333333
+1711,Krishna Saxena,11,11,13,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1712,Fatima Singh,15,16,16,0,,100,Pass,Eligible,Normal,Top,15.66666667
+1713,Neha Mirza C.,15,11,13,0,,100,Pass,Eligible,Normal,Normal,13
+1714,Navjot Iyer,8,9,6,1,,98,Fail,Not Eligible,Weak,Normal,7.666666667
+1715,Rehan Qureshi,12,11,8,0,,100,Fail,Not Eligible,Weak,Normal,10.33333333
+1716,Kavya Sheikh C.,13,13,16,2,,96,Pass,Eligible,Normal,Top,14
+1717,Riya Sandhu,17,12,16,0,,100,Pass,Eligible,Normal,Top,15
+1718,Atharv Thakur,9,9,13,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+1719,Jasleen Puri P.,16,15,14,2,,96,Pass,Eligible,Normal,Normal,15
+1720,Arjun Dhillon,14,15,18,9,,82,Pass,Eligible,Normal,Top,15.66666667
+1721,Krishna Mehta C.,13,11,12,4,,92,Pass,Eligible,Normal,Normal,12
+1722,Pooja Arora,9,2,2,6,,88,Fail,Not Eligible,Weak,Normal,4.333333333
+1723,Akash Jain,9,15,10,4,,92,Pass,Eligible,Normal,Normal,11.33333333
+1724,Gurpreet Patel B.,12,8,10,4,,92,Pass,Eligible,Normal,Normal,10
+1725,Meera Sharma S.,2,2,0,0,,100,Fail,Not Eligible,Weak,Normal,1.333333333
+1726,Noor Kaur,13,9,10,1,,98,Pass,Eligible,Normal,Normal,10.66666667
+1727,Harpreet Verma S.,4,7,8,3,,94,Fail,Not Eligible,Weak,Normal,6.333333333
+1728,Kabir Yadav,14,15,14,8,,84,Pass,Eligible,Normal,Normal,14.33333333
+1729,Akash Sidhu,15,13,10,1,,98,Pass,Eligible,Normal,Normal,12.66666667
+1730,Aisha D'Souza R.,5,5,9,6,,88,Fail,Not Eligible,Weak,Normal,6.333333333
+1731,Manpreet Iyer K.,5,11,9,5,,90,Fail,Not Eligible,Weak,Normal,8.333333333
+1732,Priya Ahuja,14,9,14,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1733,Neha Shah,17,18,14,4,,92,Pass,Eligible,Normal,Normal,16.33333333
+1734,Vivaan Ansari,14,15,10,11,,78,Pass,Eligible,Normal,Normal,13
+1735,Aarohi Patel K.,12,13,14,3,,94,Pass,Eligible,Normal,Normal,13
+1736,Yusuf Jain B.,7,12,12,3,,94,Pass,Eligible,Normal,Normal,10.33333333
+1737,Kabir Ansari B.,7,11,7,1,,98,Fail,Not Eligible,Weak,Normal,8.333333333
+1738,Lakshmi Khan,16,19,14,12,,76,Pass,Eligible,Normal,Normal,16.33333333
+1739,Sumit Chaudhary,10,6,12,7,,86,Pass,Eligible,Normal,Normal,9.333333333
+1740,Jaspreet Mishra,13,16,16,4,,92,Pass,Eligible,Normal,Top,15
+1741,Imran Gill,14,10,11,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+1742,Ishaan Aggarwal,14,15,16,7,,86,Pass,Eligible,Normal,Top,15
+1743,Deepika Thomas S.,10,14,14,12,,76,Pass,Eligible,Normal,Normal,12.66666667
+1744,Aditya Thakur C.,17,16,14,2,,96,Pass,Eligible,Normal,Normal,15.66666667
+1745,Anika Anand R.,16,14,18,2,,96,Pass,Eligible,Normal,Top,16
+1746,Amit Kohli,4,2,2,1,,98,Fail,Not Eligible,Weak,Normal,2.666666667
+1747,Kavya Mirza,9,13,15,8,,84,Pass,Eligible,Normal,Top,12.33333333
+1748,Rohan Malhotra P.,11,11,10,0,,100,Pass,Eligible,Normal,Normal,10.66666667
+1749,Atharv Sharma C.,15,9,13,1,,98,Pass,Eligible,Normal,Normal,12.33333333
+1750,Meera Thomas R.,7,9,7,8,,84,Fail,Not Eligible,Weak,Normal,7.666666667
+1751,Baljit Chaudhary P.,9,6,4,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1752,Amit Ahuja S.,13,13,11,7,,86,Pass,Eligible,Normal,Normal,12.33333333
+1753,Saanvi Singh,15,18,18,0,,100,Pass,Eligible,Normal,Top,17
+1754,Aisha Saxena,17,14,18,6,,88,Pass,Eligible,Normal,Top,16.33333333
+1755,Vihaan Joshi,14,12,17,13,,74,Pass,Not Eligible,Normal,Top,14.33333333
+1756,Simran Chopra,11,7,13,5,,90,Pass,Eligible,Normal,Normal,10.33333333
+1757,Shaurya Bajaj,1,0,0,2,,96,Fail,Not Eligible,Weak,Normal,0.333333333
+1758,Ananya Iyer C.,16,9,10,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+1759,Aisha Thomas,5,7,9,0,,100,Fail,Not Eligible,Weak,Normal,7
+1760,Baljit Thakur,20,14,18,19,,62,Pass,Not Eligible,Normal,Top,17.33333333
+1761,Sneha Anand R.,11,13,10,1,,98,Pass,Eligible,Normal,Normal,11.33333333
+1762,Vivaan Singh A.,10,14,11,5,,90,Pass,Eligible,Normal,Normal,11.66666667
+1763,Neha Chaudhary,7,5,2,0,,100,Fail,Not Eligible,Weak,Normal,4.666666667
+1764,Farhan Iyer,20,20,16,4,,92,Pass,Eligible,Normal,Top,18.66666667
+1765,Aditya Ahuja,12,14,17,0,,100,Pass,Eligible,Normal,Top,14.33333333
+1766,Kavya Kaur P.,4,6,4,2,,96,Fail,Not Eligible,Weak,Normal,4.666666667
+1767,Aliya Mehta,9,11,12,6,,88,Pass,Eligible,Normal,Normal,10.66666667
+1768,Vivaan Sharma,16,12,10,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+1769,Atharv Sidhu B.,12,10,11,0,,100,Pass,Eligible,Normal,Normal,11
+1770,Priya Chaudhary R.,12,12,9,1,,98,Fail,Not Eligible,Weak,Normal,11
+1771,Manpreet Reddy,4,4,7,6,,88,Fail,Not Eligible,Weak,Normal,5
+1772,Anika Lal P.,11,11,15,11,,78,Pass,Eligible,Normal,Top,12.33333333
+1773,Pari Sheikh P.,10,13,12,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+1774,Aliya Patel S.,12,10,11,6,,88,Pass,Eligible,Normal,Normal,11
+1775,Karan Kaur,4,2,2,5,,90,Fail,Not Eligible,Weak,Normal,2.666666667
+1776,Sumit Fernandes,17,14,12,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+1777,Vivaan Tiwari,14,8,7,1,,98,Fail,Not Eligible,Weak,Normal,9.666666667
+1778,Jasleen Ahuja K.,13,18,18,2,,96,Pass,Eligible,Normal,Top,16.33333333
+1779,Rahul Reddy K.,10,13,8,3,,94,Fail,Not Eligible,Weak,Normal,10.33333333
+1780,Aarohi Verma,17,17,17,8,,84,Pass,Eligible,Normal,Top,17
+1781,Rajveer Reddy,15,14,16,7,,86,Pass,Eligible,Normal,Top,15
+1782,Rehan D'Souza S.,5,5,9,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1783,Meera Mirza C.,18,20,20,1,,98,Pass,Eligible,Normal,Top,19.33333333
+1784,Ira Dhillon,6,3,2,11,,78,Fail,Not Eligible,Weak,Normal,3.666666667
+1785,Diya Mirza,11,17,14,2,,96,Pass,Eligible,Normal,Normal,14
+1786,Priya Gupta,12,11,12,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+1787,Ananya Ansari,11,14,14,9,,82,Pass,Eligible,Normal,Normal,13
+1788,Sana Nair,6,9,4,2,,96,Fail,Not Eligible,Weak,Normal,6.333333333
+1789,Riya Gupta C.,1,5,0,4,,92,Fail,Not Eligible,Weak,Normal,2
+1790,Krishna Tiwari,14,17,16,15,,70,Pass,Not Eligible,Normal,Top,15.66666667
+1791,Kavya Nair,10,14,10,1,,98,Pass,Eligible,Normal,Normal,11.33333333
+1792,Kabir Shah S.,20,15,16,0,,100,Pass,Eligible,Normal,Top,17
+1793,Vivaan Nair,9,9,5,4,,92,Fail,Not Eligible,Weak,Normal,7.666666667
+1794,Rahul Mehta R.,3,4,0,5,,90,Fail,Not Eligible,Weak,Normal,2.333333333
+1795,Sana Khanna,8,11,6,0,,100,Fail,Not Eligible,Weak,Normal,8.333333333
+1796,Vihaan Yadav B.,10,12,13,0,,100,Pass,Eligible,Normal,Normal,11.66666667
+1797,Neha Saxena B.,16,18,19,11,,78,Pass,Eligible,Normal,Top,17.66666667
+1798,Anika Chaudhary,11,8,8,2,,96,Fail,Not Eligible,Weak,Normal,9
+1799,Aadhya Shah,13,11,13,3,,94,Pass,Eligible,Normal,Normal,12.33333333
+1800,Deepika D'Souza,12,12,11,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1801,Rajveer Gupta R.,13,8,8,15,,70,Fail,Not Eligible,Weak,Normal,9.666666667
+1802,Rahul Kohli,8,11,12,3,,94,Pass,Eligible,Normal,Normal,10.33333333
+1803,Shaurya Bhatia,15,17,20,2,,96,Pass,Eligible,Normal,Top,17.33333333
+1804,Diya Iyer,9,6,6,1,,98,Fail,Not Eligible,Weak,Normal,7
+1805,Zoya Lal,14,12,12,2,,96,Pass,Eligible,Normal,Normal,12.66666667
+1806,Noor Sandhu,10,8,10,4,,92,Pass,Eligible,Normal,Normal,9.333333333
+1807,Vihaan Saini R.,11,10,10,4,,92,Pass,Eligible,Normal,Normal,10.33333333
+1808,Aisha Patel,13,11,14,5,,90,Pass,Eligible,Normal,Normal,12.66666667
+1809,Nikhil Patel,5,7,3,0,,100,Fail,Not Eligible,Weak,Normal,5
+1810,Sneha Jain B.,8,10,8,11,,78,Fail,Not Eligible,Weak,Normal,8.666666667
+1811,Noor Dhillon A.,17,18,20,6,,88,Pass,Eligible,Normal,Top,18.33333333
+1812,Atharv Gupta,18,17,14,5,,90,Pass,Eligible,Normal,Normal,16.33333333
+1813,Vihaan Patel,6,8,8,0,,100,Fail,Not Eligible,Weak,Normal,7.333333333
+1814,Pooja Sethi,9,11,7,2,,96,Fail,Not Eligible,Weak,Normal,9
+1815,Aisha Arora,9,3,3,6,,88,Fail,Not Eligible,Weak,Normal,5
+1816,Aarohi Sidhu K.,10,11,12,1,,98,Pass,Eligible,Normal,Normal,11
+1817,Harpreet Sheikh,16,17,14,0,,100,Pass,Eligible,Normal,Normal,15.66666667
+1818,Arjun Bajaj,15,15,18,2,,96,Pass,Eligible,Normal,Top,16
+1819,Kavya Nair P.,14,8,10,1,,98,Pass,Eligible,Normal,Normal,10.66666667
+1820,Myra Mehta,9,12,14,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+1821,Sana Brar C.,8,8,4,8,,84,Fail,Not Eligible,Weak,Normal,6.666666667
+1822,Tanya Thomas,13,17,19,1,,98,Pass,Eligible,Normal,Top,16.33333333
+1823,Noor Thakur C.,11,14,12,3,,94,Pass,Eligible,Normal,Normal,12.33333333
+1824,Rahul Joshi,13,14,10,12,,76,Pass,Eligible,Normal,Normal,12.33333333
+1825,Nikhil Tiwari,16,17,14,0,,100,Pass,Eligible,Normal,Normal,15.66666667
+1826,Fatima Gupta P.,15,13,10,3,,94,Pass,Eligible,Normal,Normal,12.66666667
+1827,Aisha Verma,10,11,14,3,,94,Pass,Eligible,Normal,Normal,11.66666667
+1828,Imran Dhillon,13,11,9,2,,96,Fail,Not Eligible,Weak,Normal,11
+1829,Neha Aggarwal C.,12,10,12,8,,84,Pass,Eligible,Normal,Normal,11.33333333
+1830,Tanya Rao,15,10,14,0,,100,Pass,Eligible,Normal,Normal,13
+1831,Myra Tiwari K.,11,5,9,11,,78,Fail,Not Eligible,Weak,Normal,8.333333333
+1832,Vivaan Brar A.,10,12,12,1,,98,Pass,Eligible,Normal,Normal,11.33333333
+1833,Navjot Khan,17,11,13,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+1834,Ira Rao R.,4,6,8,0,,100,Fail,Not Eligible,Weak,Normal,6
+1835,Aisha Nair R.,11,6,12,9,,82,Pass,Eligible,Normal,Normal,9.666666667
+1836,Tanya Reddy,9,14,8,3,,94,Fail,Not Eligible,Weak,Normal,10.33333333
+1837,Jasleen Reddy,13,11,14,4,,92,Pass,Eligible,Normal,Normal,12.66666667
+1838,Siddharth Qureshi C.,10,14,10,10,,80,Pass,Eligible,Normal,Normal,11.33333333
+1839,Imran Rao,16,18,18,3,,94,Pass,Eligible,Normal,Top,17.33333333
+1840,Aadhya Singh,5,4,4,2,,96,Fail,Not Eligible,Weak,Normal,4.333333333
+1841,Kavya Bansal B.,10,11,8,2,,96,Fail,Not Eligible,Weak,Normal,9.666666667
+1842,Priya Hussain,8,13,14,4,,92,Pass,Eligible,Normal,Normal,11.66666667
+1843,Akash Yadav A.,13,12,8,4,,92,Fail,Not Eligible,Weak,Normal,11
+1844,Pari Mishra R.,15,18,18,8,,84,Pass,Eligible,Normal,Top,17
+1845,Neha Gill,11,10,12,5,,90,Pass,Eligible,Normal,Normal,11
+1846,Vivaan Chopra,13,15,13,4,,92,Pass,Eligible,Normal,Normal,13.66666667
+1847,Mohammed Puri B.,13,13,11,4,,92,Pass,Eligible,Normal,Normal,12.33333333
+1848,Aarav Thomas,7,12,6,7,,86,Fail,Not Eligible,Weak,Normal,8.333333333
+1849,Myra Khanna S.,9,16,12,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1850,Rohan Joshi S.,11,12,10,1,,98,Pass,Eligible,Normal,Normal,11
+1851,Mohammed Saini,12,9,6,0,,100,Fail,Not Eligible,Weak,Normal,9
+1852,Aarav Fernandes,15,11,17,2,,96,Pass,Eligible,Normal,Top,14.33333333
+1853,Gurpreet Gupta B.,13,10,8,1,,98,Fail,Not Eligible,Weak,Normal,10.33333333
+1854,Shaurya Ahuja R.,12,10,11,9,,82,Pass,Eligible,Normal,Normal,11
+1855,Vihaan Kapoor P.,10,6,4,6,,88,Fail,Not Eligible,Weak,Normal,6.666666667
+1856,Manpreet Anand,2,1,4,1,,98,Fail,Not Eligible,Weak,Normal,2.333333333
+1857,Mandeep Chopra,14,8,11,1,,98,Pass,Eligible,Normal,Normal,11
+1858,Rohan Singh C.,9,10,12,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+1859,Krishna Rao K.,9,11,14,1,,98,Pass,Eligible,Normal,Normal,11.33333333
+1860,Aarav Aggarwal,12,12,13,7,,86,Pass,Eligible,Normal,Normal,12.33333333
+1861,Komal Singh K.,13,12,16,2,,96,Pass,Eligible,Normal,Top,13.66666667
+1862,Baljit Singh R.,19,20,18,8,,84,Pass,Eligible,Normal,Top,19
+1863,Krishna Singh,9,8,6,0,,100,Fail,Not Eligible,Weak,Normal,7.666666667
+1864,Jasleen Chaudhary,11,9,6,7,,86,Fail,Not Eligible,Weak,Normal,8.666666667
+1865,Ananya Sandhu,8,6,8,5,,90,Fail,Not Eligible,Weak,Normal,7.333333333
+1866,Mandeep Sandhu,18,11,14,5,,90,Pass,Eligible,Normal,Normal,14.33333333
+1867,Lakshmi Sethi S.,9,6,8,3,,94,Fail,Not Eligible,Weak,Normal,7.666666667
+1868,Harpreet Jain,13,9,8,2,,96,Fail,Not Eligible,Weak,Normal,10
+1869,Vihaan Ahuja B.,14,9,10,1,,98,Pass,Eligible,Normal,Normal,11
+1870,Yusuf Kaur,6,11,12,0,,100,Pass,Eligible,Normal,Normal,9.666666667
+1871,Zoya Bhatia,6,7,8,0,,100,Fail,Not Eligible,Weak,Normal,7
+1872,Shaurya Brar,11,12,16,1,,98,Pass,Eligible,Normal,Top,13
+1873,Noor Saini,8,13,10,8,,84,Pass,Eligible,Normal,Normal,10.33333333
+1874,Komal Saini P.,12,11,14,3,,94,Pass,Eligible,Normal,Normal,12.33333333
+1875,Rehan Arora R.,8,8,12,6,,88,Pass,Eligible,Normal,Normal,9.333333333
+1876,Harpreet Sharma,2,5,2,0,,100,Fail,Not Eligible,Weak,Normal,3
+1877,Vihaan Sharma C.,8,15,14,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1878,Aditya Thakur K.,10,7,6,2,,96,Fail,Not Eligible,Weak,Normal,7.666666667
+1879,Navjot Rao,9,11,10,8,,84,Pass,Eligible,Normal,Normal,10
+1880,Yusuf Brar,13,12,14,4,,92,Pass,Eligible,Normal,Normal,13
+1881,Priya Mishra,4,3,2,0,,100,Fail,Not Eligible,Weak,Normal,3
+1882,Karan Tiwari,7,9,5,0,,100,Fail,Not Eligible,Weak,Normal,7
+1883,Jaspreet Bajaj,10,9,12,1,,98,Pass,Eligible,Normal,Normal,10.33333333
+1884,Arjun Rao,6,5,4,0,,100,Fail,Not Eligible,Weak,Normal,5
+1885,Harpreet Sharma C.,18,20,20,2,,96,Pass,Eligible,Normal,Top,19.33333333
+1886,Harpreet Bansal,16,20,15,1,,98,Pass,Eligible,Normal,Top,17
+1887,Priya Ahuja S.,7,12,10,3,,94,Pass,Eligible,Normal,Normal,9.666666667
+1888,Noor Anand,18,14,14,14,,72,Pass,Not Eligible,Normal,Normal,15.33333333
+1889,Imran Tiwari,11,13,15,5,,90,Pass,Eligible,Normal,Top,13
+1890,Ananya Mirza A.,5,6,6,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+1891,Riya Lal R.,10,13,10,2,,96,Pass,Eligible,Normal,Normal,11
+1892,Kabir D'Souza,12,14,16,2,,96,Pass,Eligible,Normal,Top,14
+1893,Rohan Sharma P.,10,11,14,12,,76,Pass,Eligible,Normal,Normal,11.66666667
+1894,Mandeep Tiwari,10,13,14,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1895,Pooja Hussain,12,7,12,29,,42,Pass,Not Eligible,Normal,Normal,10.33333333
+1896,Amit Dhillon K.,15,20,20,8,,84,Pass,Eligible,Normal,Top,18.33333333
+1897,Vivaan Saini,18,18,16,0,,100,Pass,Eligible,Normal,Top,17.33333333
+1898,Imran Kaur,10,16,9,1,,98,Fail,Not Eligible,Weak,Normal,11.66666667
+1899,Sana Puri,12,6,10,9,,82,Pass,Eligible,Normal,Normal,9.333333333
+1900,Sana Bansal R.,18,20,20,0,,100,Pass,Eligible,Normal,Top,19.33333333
+1901,Nikhil Gill,3,3,2,8,,84,Fail,Not Eligible,Weak,Normal,2.666666667
+1902,Simran Shah R.,14,12,11,2,,96,Pass,Eligible,Normal,Normal,12.33333333
+1903,Diya Anand B.,12,6,9,1,,98,Fail,Not Eligible,Weak,Normal,9
+1904,Aarohi Kaur C.,8,5,10,0,,100,Pass,Eligible,Normal,Normal,7.666666667
+1905,Aliya Malhotra,11,8,8,7,,86,Fail,Not Eligible,Weak,Normal,9
+1906,Karan Qureshi C.,13,10,10,1,,98,Pass,Eligible,Normal,Normal,11
+1907,Akash Ansari S.,12,14,9,2,,96,Fail,Not Eligible,Weak,Normal,11.66666667
+1908,Aadhya Nair,17,16,18,2,,96,Pass,Eligible,Normal,Top,17
+1909,Imran Iyer C.,12,13,16,1,,98,Pass,Eligible,Normal,Top,13.66666667
+1910,Gurpreet Khanna,11,11,12,7,,86,Pass,Eligible,Normal,Normal,11.33333333
+1911,Jaspreet Sidhu,13,11,14,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+1912,Baljit Reddy,8,8,9,5,,90,Fail,Not Eligible,Weak,Normal,8.333333333
+1913,Akash Saxena,14,17,16,0,,100,Pass,Eligible,Normal,Top,15.66666667
+1914,Deepika Reddy,17,17,20,1,,98,Pass,Eligible,Normal,Top,18
+1915,Rehan Kaur P.,8,13,12,2,,96,Pass,Eligible,Normal,Normal,11
+1916,Ira Khan P.,6,10,5,4,,92,Fail,Not Eligible,Weak,Normal,7
+1917,Yusuf Sharma,13,11,10,12,,76,Pass,Eligible,Normal,Normal,11.33333333
+1918,Saanvi Joshi K.,17,14,12,2,,96,Pass,Eligible,Normal,Normal,14.33333333
+1919,Jasleen Dhillon,8,8,11,8,,84,Pass,Eligible,Normal,Normal,9
+1920,Ananya Thomas C.,9,9,12,5,,90,Pass,Eligible,Normal,Normal,10
+1921,Saanvi Gupta,20,20,17,2,,96,Pass,Eligible,Normal,Top,19
+1922,Deepika Tiwari P.,10,6,6,3,,94,Fail,Not Eligible,Weak,Normal,7.333333333
+1923,Rehan Chopra,20,19,18,0,,100,Pass,Eligible,Normal,Top,19
+1924,Myra Mehta A.,3,2,4,3,,94,Fail,Not Eligible,Weak,Normal,3
+1925,Mohammed Dhillon A.,8,10,9,0,,100,Fail,Not Eligible,Weak,Normal,9
+1926,Siddharth Reddy K.,6,8,5,5,,90,Fail,Not Eligible,Weak,Normal,6.333333333
+1927,Sana Lal,7,5,9,3,,94,Fail,Not Eligible,Weak,Normal,7
+1928,Priya Sheikh B.,15,17,19,6,,88,Pass,Eligible,Normal,Top,17
+1929,Lakshmi Singh,7,11,10,11,,78,Pass,Eligible,Normal,Normal,9.333333333
+1930,Aisha Mirza R.,17,16,18,3,,94,Pass,Eligible,Normal,Top,17
+1931,Aarohi Aggarwal,3,5,2,7,,86,Fail,Not Eligible,Weak,Normal,3.333333333
+1932,Anika Saini C.,3,0,4,12,,76,Fail,Not Eligible,Weak,Normal,2.333333333
+1933,Sumit Rao,11,13,14,0,,100,Pass,Eligible,Normal,Normal,12.66666667
+1934,Ira Ansari,12,16,12,1,,98,Pass,Eligible,Normal,Normal,13.33333333
+1935,Ira Mirza,12,10,9,2,,96,Fail,Not Eligible,Weak,Normal,10.33333333
+1936,Jaspreet Singh K.,13,7,11,5,,90,Pass,Eligible,Normal,Normal,10.33333333
+1937,Ishaan Ansari,13,14,14,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+1938,Simran Ahuja R.,6,2,7,5,,90,Fail,Not Eligible,Weak,Normal,5
+1939,Nikhil Gill K.,11,9,13,3,,94,Pass,Eligible,Normal,Normal,11
+1940,Deepika Chaudhary,10,9,14,17,,66,Pass,Not Eligible,Normal,Normal,11
+1941,Shaurya Nair K.,9,4,4,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+1942,Rehan Hussain,12,11,10,3,,94,Pass,Eligible,Normal,Normal,11
+1943,Jasleen Thomas,15,15,11,0,,100,Pass,Eligible,Normal,Normal,13.66666667
+1944,Gurpreet Dhillon,7,4,6,1,,98,Fail,Not Eligible,Weak,Normal,5.666666667
+1945,Myra Mirza C.,11,10,10,2,,96,Pass,Eligible,Normal,Normal,10.33333333
+1946,Aarav Sidhu,10,11,6,4,,92,Fail,Not Eligible,Weak,Normal,9
+1947,Aarohi Thomas A.,5,4,8,0,,100,Fail,Not Eligible,Weak,Normal,5.666666667
+1948,Meera Shah R.,11,13,12,2,,96,Pass,Eligible,Normal,Normal,12
+1949,Riya Sheikh P.,15,16,18,0,,100,Pass,Eligible,Normal,Top,16.33333333
+1950,Pari Saini A.,17,16,18,3,,94,Pass,Eligible,Normal,Top,17
+1951,Meera Malhotra,7,10,10,0,,100,Pass,Eligible,Normal,Normal,9
+1952,Tanya Mishra,19,14,18,16,,68,Pass,Not Eligible,Normal,Top,17
+1953,Farhan Iyer P.,12,15,12,5,,90,Pass,Eligible,Normal,Normal,13
+1954,Harpreet Reddy,18,17,18,6,,88,Pass,Eligible,Normal,Top,17.66666667
+1955,Deepika Nair,11,12,10,5,,90,Pass,Eligible,Normal,Normal,11
+1956,Diya Sharma,18,17,14,7,,86,Pass,Eligible,Normal,Normal,16.33333333
+1957,Nikhil Patel C.,13,12,10,1,,98,Pass,Eligible,Normal,Normal,11.66666667
+1958,Aarav Hussain,16,16,13,4,,92,Pass,Eligible,Normal,Normal,15
+1959,Meera Hussain P.,16,15,20,2,,96,Pass,Eligible,Normal,Top,17
+1960,Rehan Sethi,4,8,7,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+1961,Aisha Sidhu,16,15,20,5,,90,Pass,Eligible,Normal,Top,17
+1962,Akash Ahuja,17,20,14,5,,90,Pass,Eligible,Normal,Normal,17
+1963,Baljit Malhotra,7,5,5,6,,88,Fail,Not Eligible,Weak,Normal,5.666666667
+1964,Jaspreet Saini,7,8,8,3,,94,Fail,Not Eligible,Weak,Normal,7.666666667
+1965,Riya Verma B.,9,12,12,27,,46,Pass,Not Eligible,Normal,Normal,11
+1966,Aarav Fernandes C.,11,13,11,2,,96,Pass,Eligible,Normal,Normal,11.66666667
+1967,Manpreet Patel K.,2,7,4,1,,98,Fail,Not Eligible,Weak,Normal,4.333333333
+1968,Shaurya Kohli C.,4,4,6,3,,94,Fail,Not Eligible,Weak,Normal,4.666666667
+1969,Aarohi Fernandes,12,14,14,4,,92,Pass,Eligible,Normal,Normal,13.33333333
+1970,Nikhil Mirza,20,20,20,3,,94,Pass,Eligible,Normal,Top,20
+1971,Priya Rao,15,15,18,0,,100,Pass,Eligible,Normal,Top,16
+1972,Yusuf Nair,8,8,4,3,,94,Fail,Not Eligible,Weak,Normal,6.666666667
+1973,Myra Fernandes K.,5,10,10,18,,64,Pass,Not Eligible,Normal,Normal,8.333333333
+1974,Sneha Iyer,8,2,4,0,,100,Fail,Not Eligible,Weak,Normal,4.666666667
+1975,Jasleen Jain,19,19,15,1,,98,Pass,Eligible,Normal,Top,17.66666667
+1976,Siddharth Joshi P.,13,14,10,15,,70,Pass,Not Eligible,Normal,Normal,12.33333333
+1977,Aarav D'Souza,6,10,12,9,,82,Pass,Eligible,Normal,Normal,9.333333333
+1978,Anika Thomas,10,6,6,3,,94,Fail,Not Eligible,Weak,Normal,7.333333333
+1979,Komal Iyer,7,9,11,3,,94,Pass,Eligible,Normal,Normal,9
+1980,Akash Anand,15,14,12,18,,64,Pass,Not Eligible,Normal,Normal,13.66666667
+1981,Simran Ansari A.,17,12,14,3,,94,Pass,Eligible,Normal,Normal,14.33333333
+1982,Vihaan Sharma R.,1,6,8,27,,46,Fail,Not Eligible,Weak,Normal,5
+1983,Yusuf Ahuja,14,19,14,6,,88,Pass,Eligible,Normal,Normal,15.66666667
+1984,Mandeep Ansari P.,15,9,15,3,,94,Pass,Eligible,Normal,Top,13
+1985,Meera Mehta C.,16,10,14,2,,96,Pass,Eligible,Normal,Normal,13.33333333
+1986,Rehan Jain,6,7,8,7,,86,Fail,Not Eligible,Weak,Normal,7
+1987,Ishaan Shah S.,14,8,9,2,,96,Fail,Not Eligible,Weak,Normal,10.33333333
+1988,Nikhil Arora B.,17,20,18,1,,98,Pass,Eligible,Normal,Top,18.33333333
+1989,Myra Ansari R.,20,19,20,2,,96,Pass,Eligible,Normal,Top,19.66666667
+1990,Pooja Sidhu,15,19,17,4,,92,Pass,Eligible,Normal,Top,17
+1991,Mandeep Gupta,11,8,8,10,,80,Fail,Not Eligible,Weak,Normal,9
+1992,Baljit Saini R.,8,9,6,4,,92,Fail,Not Eligible,Weak,Normal,7.666666667
+1993,Saanvi Chaudhary,8,8,6,4,,92,Fail,Not Eligible,Weak,Normal,7.333333333
+1994,Sana Ahuja C.,7,4,2,9,,82,Fail,Not Eligible,Weak,Normal,4.333333333
+1995,Rajveer Chopra B.,11,13,16,2,,96,Pass,Eligible,Normal,Top,13.33333333
+1996,Jasleen Joshi C.,12,8,14,1,,98,Pass,Eligible,Normal,Normal,11.33333333
+1997,Anika Ahuja S.,20,20,20,0,,100,Pass,Eligible,Normal,Top,20
+1998,Fatima Ahuja,6,6,7,1,,98,Fail,Not Eligible,Weak,Normal,6.333333333
+1999,Karan Rao B.,13,7,9,2,,96,Fail,Not Eligible,Weak,Normal,9.666666667
+2000,Riya Kohli,20,15,20,11,,78,Pass,Eligible,Normal,Top,18.33333333
